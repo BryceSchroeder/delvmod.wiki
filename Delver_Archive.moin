@@ -4,7 +4,7 @@ The Delver Archive (DelvTechWiki's name for it, the file format is not publicly 
 
 The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for resource sizes and offsets throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes. 
 
-Why Cythera does not make more extensive use of the native Macintosh resource fork for this purpose is unclear. It does not appear that it has any resources that exceed the limitations of that system, and there is no particular reason to think that the encryption system could not have been layered on top of a conventional resource fork. Certainly, most Mac-native games of the era used the resource fork extensively for the kinds of things Cythera does with the Delver Archive.
+Why Cythera does not make more extensive use of the native Macintosh resource fork for this purpose is unclear. Delver was probably not intended to be readily portable to systems other than the Macintosh. It does not appear that it has any resources that exceed the limitations of that system, and there is no particular reason to think that the encryption system could not have been layered on top of a conventional resource fork. Certainly, most Mac-native games of the era used the resource fork extensively for the kinds of things Cythera does with the Delver Archive.
 
 Delver Archives are used by Cythera for the [[Cythera Data]] file itself, patches made with [[Magpie]] (of which the [[Pumpkin Patch]] is the only first-party example), and for Cythera's [[Cythera player file|saved game]]s.
 
@@ -87,10 +87,31 @@ Narthex performs encryption and decryption when it thinks it ought to. Since (no
 The encryption key consists of three parameters, which we call key_0, m, and b. The key used for a resource is derived from the resource ID thusly: 
 
 {{{
-uint32 key_0;
-uint16 m, b;
+uint16 key_0, m, b;
 
 key_0 = resource_id ^ (resource_id >> 8);
 m = ((resource_id & 0x3F) << 2) | 1;
 b = resource_id >> 6;
 }}}
+
+The purpose of bitwise ORing m with 1 is likely to avoid the case of m=0, which would cause degenerate behavior of the algorithm described below.
+
+=== Algorithm ===
+
+The algorithm essentially combines the output of a pseudorandom number generator with the cleartext to yield the ciphertext. It does this byte-by-byte and there is no padding or salts. This implies that a one-byte change to the cleartext at an offset ''n'' will result in a one-byte change to the ciphertext at offset ''n'', and that the ciphertext is exactly as long as the plaintext. For these and other reasons, such as the cryptographic insufficiency of extremely elementary PRNG used, this algorithm is not secure. That being said, it did seem to have successfully secured Cythera against miscreants attempting to bypass its registration checks for the whole duration of its commercial viability, and the data file is first known to have been decrypted in 2014, some 15 years after the release of the game. 
+
+In any case, even if a stronger algorithm not susceptible to trivial attacks had been used, it is not truly possible to secure a game's data file by encrypting it -  by necessity the encryption key must be provided to the user along with the algorithm for decrypting it, in order that the game can decrypt the data and play it. The best that can be hoped for is to make the key and algorithm inconvenient to retrieve by hiding them in the executable.
+
+The algorithm used is described below. key0, m, and b come from the code segment above.
+
+{{{
+uint8 *cleartext, *ciphertext;
+uint16 key = key_0;
+
+for (int i = 0; i < data_length; ++i) {
+    key = key*m + b;
+    cleartext[i] = ciphertext[i] ^ key;
+}
+}}}
+
+As the algorithm is completely symmetrical, exactly the same code can be employed to encrypt the cleartext.
