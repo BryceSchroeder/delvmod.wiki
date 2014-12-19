@@ -1,6 +1,27 @@
 "[[Cythera]] Data" is the main data file of Cythera. It is a [[Delver Archive]].
 
-== Contents ==
+== Resource Fork Contents ==
+Many of the resource types in the data file appear to be for the use of the original delver editor, rather than for the use of the game itself, and can even be deleted without apparent consequence. 
+
+ * [[Cythera Data clut]] - Contains the color palette for Cythera
+ * [[Cythera Data nrct]] - Contains 
+ * [[Cythera Data sfnt]] - Font related
+ * [[Cythera Data vers]] - Contains version information (the Cythera 1.0.4 data file is marked as version 1.0.3.)
+ * [[Cythera Data TMPL]] - Contains ResEdit templates for editing TxSt and TxCl resources 
+ * [[Cythera Data STR#]] - Contains various arrays of strings, e.g. the game credits.
+ * [[Cythera Data RMAP]] - Contains 
+ * [[Cythera Data NFNT]] - Contains bitmapped fonts (for the Seldane typeface, apparently)
+ * [[Cythera Data FOND]] - Contains font information
+ * [[Cythera Data PORT]] - Contains 
+ * [[Cythera Data eBRS]] - Contains [[Delver editor brush||brushes]] for the editor. Appears to be dispensable.
+ * [[Cythera Data eSTM]] - Contains [[Delver editor stamp||stamps]] for the editor. Appears to be dispensable.
+ * [[Cythera Data MSta]] - Contains what may be mission/quest completion logic templates for the editor
+ * [[Cythera Data LINF]] - Contains 
+ * [[Cythera Data FILT]] - Contains 
+ * [[Cythera Data DATA]] - Contains data of unknown significance; some resources have intelligible strings.
+ * [[Cythera Data TxSt]] - Contains some stuff that may be related to interface formatting.
+
+== Data Fork (Delver Archive) Contents ==
 Broadly, this file contains most of Cythera's content, such as maps, scripts, sprites, and dialogue. 
 
  * [[Cythera Data Subindex   0]] - Contains 
