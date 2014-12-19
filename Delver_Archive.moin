@@ -2,17 +2,22 @@
 
 The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption protects some parts of the file from casual examination; it must be admitted that despite its cryptographic weakness, it was nonetheless apparently sufficient to secure it throughout Cythera's period of commercial viability.
 
-The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for resource sizes and offsets throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes.
+The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for resource sizes and offsets throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes. 
+
+Why Cythera does not make more extensive use of the native Macintosh resource fork for this purpose is unclear. It does not appear that it has any resources that exceed the limitations of that system, and there is no particular reason to think that the encryption system could not have been layered on top of a conventional resource fork. Certainly, most Mac-native games of the era used the resource fork extensively for the kinds of things Cythera does with the Delver Archive.
 
 Delver Archives are used by Cythera for the [[Cythera Data]] file itself, patches made with [[Magpie]] (of which the [[Pumpkin Patch]] is the only first-party example), and for Cythera's [[Cythera player file|saved game]]s.
 
-[[Bryce]] wrote [[Narthex]], a python-based tool for examining Delver Archives.
+In 2014, [[Bryce]] wrote [[Narthex]], a python-based tool for examining Delver Archives.
 
-== Format Details ==
-The format uses big-endian as its byte order. All values should be assumed to use this unless otherwise specified.
+== Concepts ==
+The file is segmented into numerous parts we call here "resources." A resource might represent something like an AI script or a sound effect. Resources can be retrieved from the archive by Cythera using a 16-bit (i.e. short int) number which we will term a "resource ID," or "resid", the existence of which is inferred by analogy with the Mac OS Resource Manager and from other evidence.
+
+== File Format Details ==
+The format uses big-endian (most significant byte first) as its byte order, like the classic Macintosh. All values should be assumed to use big-endian unless otherwise specified. All offsets are absolute, i.e. from the beginning of the file, unless otherwise specified.
 
 === Header ===
-The header consists of the first 128 bytes of the file. All bytes are zero in all files examined so far, except for what is explained below.
+The header consists of the first 136 bytes of the file. All bytes are zero in all files examined so far, except for what is explained below. 
 
 The header begins with a pascal-string (i.e. a one-byte integer for the length of the string, followed by one-byte ASCII characters - as opposed to a null-terminated C-string of indefinite length). This string gives the title of the game associated with the file, which is "Cythera: Fate of Alaric" for all known Cythera-related Delver Archives. 
 
@@ -27,4 +32,20 @@ It is possible that 0x84 represents the length of the master index, because that
 
 The bytes from offset 0x01 - 0x040 can readily be explained by leaving space for the title pascal-string, but why the rest of the header has so much padding is unclear. Perhaps some of the zeros represent variables that happen to be zero, but there is no convenient way to know and it seems to be of no immediate practical importance.
 
-}}}
+Narthex preserves the mystery integers when copying a Delver Archive, but as of this writing, the necessity of doing so has not been explored.
+
+== Master Index ==
+The master index immediately follows the header, with its first record beginning at offset 0x88. (The structure itself might be said to begins at 0x80, if you interpret the fourth and fifth mystery integers above as being part of the master index, describing its offset and length.)
+
+Each master index record consists of two four-byte integers, which are the length and offset of a subindex page. There are 256 entries. If the length and offset are zero (which will be the case most of the time, as the index is sparely populated), then there is no corresponding subindex page.
+
+As an example, at offset 0x108 in the Cythera Data file, the record {0x0054C226 0x00000800} is stored, describing a subindex found at file offset 0x54C226 of length 2048. In all known archives, all subindex pages have length 2048, and Narthex always chooses this size of subindex page when it writes a Delver Archive. It is not known if Cythera would tolerate other sizes. Having more than 256 resources on a subindex page (corresponding to a subindex page length of 2048 / 0x800) would probably break the resource ID system, though.
+
+== Data ==
+
+Immediately following the master index is the actual data of each resource. In the original Cythera data file, the resources are mostly packed tightly together, one after another, and usually - but not entirely - in order of their resource ID. There is no delimiter separating resources; the subindex pages are relied upon for determining which data goes with which resource ID. "Cythera Data" contains various data that is not pointed to by any subindex page entry, and appears to represent older versions of some resources.
+
+The formats of each kind of resource is discussed separately, on the pages of the various known Delver Archives: [[Cythera Data]], [[Pumpkin Patch]], and [[Cythera player file]].
+
+
+== Subindex Pages ==
