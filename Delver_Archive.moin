@@ -38,20 +38,59 @@ The bytes from offset 0x01 - 0x040 can readily be explained by leaving space for
 
 Narthex preserves the mystery integers when copying a Delver Archive, but as of this writing, the necessity of doing so has not been explored.
 
-== Master Index ==
+=== Master Index ===
 The master index immediately follows the header, with its first record beginning at offset 0x88. (The structure itself might be said to begins at 0x80, if you interpret the fourth and fifth mystery integers above as being part of the master index, describing its offset and length.)
 
 Each master index record consists of two four-byte integers, which are the length and offset of a subindex page. There are 256 entries. If the length and offset are zero (which will be the case most of the time, as the index is sparely populated), then there is no corresponding subindex page.
 
 As an example, at offset 0x108 in the Cythera Data file, the record {0x0054C226 0x00000800} is stored, describing a subindex found at file offset 0x54C226 of length 2048. In all known archives, all subindex pages have length 2048, and Narthex always chooses this size of subindex page when it writes a Delver Archive. It is not known if Cythera would tolerate other sizes. Having more than 256 resources on a subindex page (corresponding to a subindex page length of 2048 / 0x800) would probably break the resource ID system, though.
 
-== Data ==
+=== Data ===
 
 Immediately following the master index is the actual data of each resource. In the original Cythera data file, the resources are mostly packed tightly together, one after another, and usually - but not entirely - in order of their resource ID. There is no delimiter separating resources; the subindex pages are relied upon for determining which data goes with which resource ID. "Cythera Data" contains various data that is not pointed to by any subindex page entry, and appears to represent older versions of some resources.
 
 The formats of each kind of resource is discussed separately, on the pages of the various known Delver Archives: [[Cythera Data]], [[Pumpkin Patch]], and [[Cythera player file]].
 
+Narthex closely packs resources and does not copy any data that is not pointed to by an index (apart from the header and master index themselves, obviously). Cythera does not seem to mind using a data file that has been "optimized" by Narthex in this way.
 
-== Subindex Pages ==
 
-A subindex page describes the individual resources.
+=== Subindex Pages ===
+
+A subindex page describes the individual resources. It consists of 8 byte resource records, each directly following the next (i.e. it is an array of these records.) The record consists of two four-byte integers. The first describes the offset in the file of the resource. The second describes the length of the resource. Note that the resource ID is implicit in the array index, and is not explicitly stored; this is an important difference with the data format of the Macintosh resource fork, if you are familiar with it.
+
+== Calculating Resource IDs ==
+
+The resource ID is interchangeable with the index of resource in its subindex and the index of that subindex in the master index, according to these relationships:
+
+{{{
+
+resource_id = 256*(master_index + 1) + sub_index;
+
+master_index = resource_id/256 - 1
+
+sub_index = resource & 0xFF /* Bitwise AND */
+
+}}}
+
+Resource IDs appear to be sixteen-bit quantities, having values in the range of 0 to 65,536 (0xFFFF). Thus, there is a limit of 256 resources per subindex, and 256 subindices.
+
+== Encryption ==
+
+The argument could be made that since it is not marked in any way in the Delver Archive, the format is entirely agnostic to the format of the resources, including any encryption or compression that might be applied to them. However, the same form of encryption appears to be applied to all encrypted resources in "Cythera Data", and the parameters of that encryption are related to the resource IDs described above. Therefore, it is described here.
+
+The encryption algorithm used is very simple, and susceptible to a brute force attack, but that is not necessary since a clear pattern emerges between the key used to encrypt a resource and its resource ID. (Or, originally and equivalently, to its master index and sub index, which are interchangeable with the resource ID.)
+
+Narthex performs encryption and decryption when it thinks it ought to. Since (not to belabor the point) the archive format does not mark if a resource is encrypted or not, Narthex is just guessing, but it turns out that it's really good at guessing, thanks to the ideas of some guy named Shannon.
+
+=== Key ===
+
+The encryption key consists of three parameters, which we call key_0, m, and b. The key used for a resource is derived from the resource ID thusly: 
+
+{{{
+uint32 key_0;
+uint16 m, b;
+
+key_0 = resource_id ^ (resource_id >> 8);
+m = ((resource_id & 0x3F) << 2) | 1;
+b = resource_id >> 6;
+}}}
