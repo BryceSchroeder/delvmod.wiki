@@ -7,3 +7,24 @@ The design is broadly similar to the resource fork familiar to all classic Mac p
 Delver Archives are used by Cythera for the [[Cythera Data]] file itself, patches made with [[Magpie]] (of which the [[Pumpkin Patch]] is the only first-party example), and for Cythera's [[Cythera player file|saved game]]s.
 
 [[Bryce]] wrote [[Narthex]], a python-based tool for examining Delver Archives.
+
+== Format Details ==
+The format uses big-endian as its byte order. All values should be assumed to use this unless otherwise specified.
+
+=== Header ===
+The header consists of the first 128 bytes of the file. All bytes are zero in all files examined so far, except for what is explained below.
+
+The header begins with a pascal-string (i.e. a one-byte integer for the length of the string, followed by one-byte ASCII characters - as opposed to a null-terminated C-string of indefinite length). This string gives the title of the game associated with the file, which is "Cythera: Fate of Alaric" for all known Cythera-related Delver Archives. 
+
+The Mystery Integers:
+ * At offset 0x3D, what is presumptively a long integer is stored, with the value 0x00000013 in all known Delver Archives.
+ * At offset 0x41, the presumptive short integer 0x0002 in all known archives.
+ * At offset 0x48, a byte, with value 0x02, in all known archives.
+ * At offset 0x80, a presumptive long integer, value 0x00000080 in all known archives.  
+ * At offset 0x84, a presumptive long integer, value 0x00000800 in all known archives.
+
+It is possible that 0x84 represents the length of the master index, because that index is indeed 2048 bytes long. If that is the case, one might well expect 0x80's long integer to point to the beginning of that table... but it points to itself instead. 
+
+The bytes from offset 0x01 - 0x040 can readily be explained by leaving space for the title pascal-string, but why the rest of the header has so much padding is unclear. Perhaps some of the zeros represent variables that happen to be zero, but there is no convenient way to know and it seems to be of no immediate practical importance.
+
+}}}
