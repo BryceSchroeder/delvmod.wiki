@@ -1,4 +1,6 @@
 Narthex is a tool for manipulating [[Delver Archives]], used by [[Cythera]] for a variety of purposes. The tool is a command-line program for UNIX-like systems such as OS X and GNU/Linux. Its usage is documented in a lengthy comment block at the top of the file, and with the python help() system, although somewhat inconsistently.
 
+Currently, [[Bryce]] is working on the [[Incompatible Scenario]] error, which appears to prevent Cythera from using modified scenarios. 
+
 
 {{attachment:narthex.py}}
