@@ -1,1 +1,7 @@
-The Delver Archive 
+== General Nature ==
+
+The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption protects some parts of the file from casual examination; it must be admitted that despite its cryptographic weakness, it was nonetheless apparently sufficient to secure it throughout Cythera's period of commercial viability.
+
+The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for object sizes throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes.
+
+Delver Archives are used by Cythera for the [[Cythera Data]] file itself, patches made with [[Magpie]] (of which the [[Pumpkin Patch]] is the only first-party example), and for Cythera's [[Cythera player file|saved game]]s.
