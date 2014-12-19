@@ -1,3 +1,6 @@
-Although a [[Cythera Data]] file produced by [[Narthex]] will run, even though it is not an exact copy of the original (Narthex omits various debris that is present in the original file but not pointed to by any [[Delver Archive|subindex resource record]]), preliminary experiments with modifying the data file have not been successful, causing Cythera to quit with an error message about an incompatible scenario.
+Although a [[Cythera Data]] file produced by [[Narthex]] will run, even though it is not an exact copy of the original (Narthex omits various debris that is present in the original file but not pointed to by any [[Delver Archive|subindex resource record]]), preliminary experiments with modifying the data file have not been successful.
 
-This is most likely due to a bug in Narthex, but the possibility of a deliberate checksum exists. Examination of the behavior of the [[Magpie]] Cythera-patching utility would be useful in determining if the hypothetical checksum is stored in the data file or the cythera executable.
+
+Initially, using modified files causing Cythera to quit with an error message about an incompatible scenario. This was due to a bug in Narthex, as suspected, but the possibility of a deliberate checksum existed. 
+
+As of the present, though, experiments are still in progress.
