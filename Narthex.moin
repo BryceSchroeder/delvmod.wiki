@@ -1,5 +1,5 @@
 Narthex is a tool for manipulating [[Delver Archives]], used by [[Cythera]] for a variety of purposes. The tool is a command-line program for UNIX-like systems such as OS X and GNU/Linux. Its usage is documented in a lengthy comment block at the top of the file, and with the python help() system, although somewhat inconsistently.
 
-As of 19 Dec 2014, Narthex has been used to execute simple modifications to Cythera.
+As of 19 Dec 2014, Narthex has been used to execute [[Cythera Modding Progress|simple modifications]] to Cythera.
 
 {{attachment:narthex.py}}
