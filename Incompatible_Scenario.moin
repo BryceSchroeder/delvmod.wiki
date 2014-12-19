@@ -3,4 +3,4 @@ Although a [[Cythera Data]] file produced by [[Narthex]] will run, even though i
 
 Initially, using modified files causing Cythera to quit with an error message about an incompatible scenario. This was due to a bug in Narthex, as suspected, but the possibility of a deliberate checksum existed. 
 
-As of the present, though, experiments are still in progress. It is likely that remaining difficulties are also caused by subtle bugs in Narthex. 
+As of the present, though, experiments are still in progress. It is likely that remaining difficulties are also caused by subtle bugs in Narthex. Update: no, boneheadedly stupid bugs.
