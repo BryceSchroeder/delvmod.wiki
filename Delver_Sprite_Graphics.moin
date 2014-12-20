@@ -2,7 +2,7 @@ This is probably a form of run-length or generalized run-length encoding, consis
 
 The resource usually begins with F0/ 
 
-The pattern 1F 00 80 is often seen in the bytestream, possibly representing a transparent (0x00) line of width 128 (0x80). It is possible that various commands to the decompression state machine all end with the nybble F. Conjecturally:
+The pattern 1F 00 80 is often seen in the bytestream, possibly representing a transparent (0x00) line of width 128 (0x80). It is possible that various commands to the decompression state machine all end with the nybble F. '''Purely Conjecturally''':
  * 0x1F xx yy : repeat color xx yy times (Note that repeating a color one time would not make any sense from a compression standpoint.)
    - 1F 11 00 was seen in resource 0x8E90, which would seem to militate against the interpretation above.
    - 1F 00 00 has also been observed, in 8E3B. 
