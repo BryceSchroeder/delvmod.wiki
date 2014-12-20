@@ -3,7 +3,14 @@ A pattern of related terrain one could place down in one step using the original
 Its use is usually more subtle than seen in the example screenshots.
 
 Stamps are stored in the [[Cythera Data]] file, resource type [[Cythera Data eSTM|eSTM]], and might provide a clue as to how terrain tiles are identified internally.
+Stamps are ''only'' part of the editor, for convenience in making maps; altering or even deleting them has no effect on the game.
 
 {{attachment:stampmap.png}} {{attachment:stamp1.png}}
 
 Screenshots from Cythera, copyright 1999 Ambrosia Software, inc.
+
+== Examples ==
+Of the 16 known eSTM resources, 16 are 132 bytes in length and one, ResID 128, is 164 bytes. The first three resources, 128-130, have generic names; the others all have identifiable human-readable names like "Forest Medium 1" or such. 
+
+== Data Format ==
+The eSTM resources known (including the one of odd size) all begin with 0x0008 0x0008, probably the dimensions of the stamp. This takes up 4 bytes, leaving 128. The next 128 bytes appear to be two-byte integers (i.e. shorts), meaning 64 data items. Probably not coincidentally, this corresponds to an 8-by-8 array of short ints, which are probably some kind of terrain tile identifiers. Curiously, in the example eSTMs available to us, none with a most significant byte value other than 0x00 is seen. It may be that none of the higher tile IDs  happen to be used in the eSTM corpus, or there could be some more interesting technical reason.
