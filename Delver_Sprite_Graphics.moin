@@ -47,3 +47,6 @@ After 1F 03, a distinct preference for 20 is noted.
 
 Other interesting things:
  * 05 6F A9 BF 05 6F 80 1F 00 80 1F 00 80 1F 00 80 1F 00 00 06 00 
+
+
+It is not impossible that the color indexes might be scrambled, although there isn't really any logical reason to encrypt them, since graphical modifications would not allow the registration scheme to be bypassed, and it would add to the complexity of the decoding algorithm.
