@@ -43,3 +43,7 @@ Some 1F bb bb seen in 8E3B:
 Other observations: 1F bb bb often occur in clusters, consecutively or with small numbers of high entropy bytes intervening. No preference for inter-1F distances other than +3 is apparent, except possibly a slight preference for +4, suggesting that the command word is usually 3 bytes (nF bb bb)
 
 After 1F 03, a distinct preference for 20 is noted.
+
+
+Other interesting things:
+ * 05 6F A9 BF 05 6F 80 1F 00 80 1F 00 80 1F 00 80 1F 00 00 06 00 
