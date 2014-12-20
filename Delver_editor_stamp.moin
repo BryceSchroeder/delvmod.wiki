@@ -16,13 +16,13 @@ Of the 16 known eSTM resources, 16 are 132 bytes in length and one, ResID 128, i
 The eSTM resources known (including the one of odd size) all begin with 0x0008 0x0008, probably the dimensions of the stamp. This takes up 4 bytes, leaving 128. The next 128 bytes appear to be two-byte integers (i.e. shorts), meaning 64 data items. Probably not coincidentally, this corresponds to an 8-by-8 array of short ints, which are probably some kind of terrain tile identifiers. Curiously, in the example eSTMs available to us, none with a most significant byte value other than 0x00 is seen. It may be that none of the higher tile IDs  happen to be used in the eSTM corpus, or there could be some more interesting technical reason.
 
 eSTM "Forest Medium 1", ID 2558
-|| 00 08 || 00 08 ||;
+|| 00 08 || 00 08 ||
 
-|| 00 4E || 00 36 || 00 49 || 00 40 || 00 41 || 00 49 || 00 36 || 00 4A ||;
-|| 00 46 || 00 4C || 00 35 || 00 42 || 00 43 || 00 4C || 00 4A || 00 46 ||;
-|| 00 4A || 00 47 || 00 4A || 00 4C || 00 37 || 00 46 || 00 4A || 00 49 ||;
-|| 00 4B || 00 4A || 00 34 || 00 48 || 00 34 || 00 35 || 00 4E || 00 48 ||;
-|| 00 4A || 00 40 || 00 41 || 00 4A || 00 49 || 00 47 || 00 49 || 00 49 ||;
-|| 00 49 || 00 42 || 00 43 || 00 40 || 00 41 || 00 35 || 00 4A || 00 47 ||;
-|| 00 4D || 00 47 || 00 4A || 00 42 || 00 43 || 00 49 || 00 40 || 00 41 ||;
+|| 00 4E || 00 36 || 00 49 || 00 40 || 00 41 || 00 49 || 00 36 || 00 4A ||
+|| 00 46 || 00 4C || 00 35 || 00 42 || 00 43 || 00 4C || 00 4A || 00 46 ||
+|| 00 4A || 00 47 || 00 4A || 00 4C || 00 37 || 00 46 || 00 4A || 00 49 ||
+|| 00 4B || 00 4A || 00 34 || 00 48 || 00 34 || 00 35 || 00 4E || 00 48 ||
+|| 00 4A || 00 40 || 00 41 || 00 4A || 00 49 || 00 47 || 00 49 || 00 49 ||
+|| 00 49 || 00 42 || 00 43 || 00 40 || 00 41 || 00 35 || 00 4A || 00 47 ||
+|| 00 4D || 00 47 || 00 4A || 00 42 || 00 43 || 00 49 || 00 40 || 00 41 ||
 || 00 37 || 00 4A || 00 48 || 00 37 || 00 4A || 00 36 || 00 42 || 00 43 ||;
