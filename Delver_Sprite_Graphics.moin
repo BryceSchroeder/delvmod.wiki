@@ -4,8 +4,42 @@ The resource usually begins with F0/
 
 The pattern 1F 00 80 is often seen in the bytestream, possibly representing a transparent (0x00) line of width 128 (0x80). It is possible that various commands to the decompression state machine all end with the nybble F. Conjecturally:
  * 0x1F xx yy : repeat color xx yy times (Note that repeating a color one time would not make any sense from a compression standpoint.)
+   - 1F 11 00 was seen in resource 0x8E90, which would seem to militate against the interpretation above.
+   - 1F 00 00 has also been observed, in 8E3B. 
+   - 80 as a color is just some random shade of light brown, so it wouldn't make much sense as a color to have long lines of. A possible interpretation, then, is that 1F 00 80 is some sort of special command. It's repeated many times though, lending weight to the possibility that it does mean "skip to the next line" or something.
  * 0xFF ?? : Something else
  * 0xnF xx : repeat color xx n times
 
- - 1F 11 00 was seen in resource 0x8E90, which would seem to militate against the interpretation above.
- - 80 as a color is just some random shade of light brown, so it wouldn't make much sense as a color to have long lines of. A possible interpretation, then, is that 1F 00 80 is some sort of special command. It's repeated many times though, lending weight to the possibility that it does mean "skip to the next line" or something.
+
+
+
+Some 1F bb bb seen in 8E3B:
+ * 1F 01 81
+ * 1F 00 61
+ * 1F 07 41
+ * 1F 01 20
+ * 1F 00 80 (trice in a row)
+ * 1F 00 06 (immediately following that 3x 1F 00 80)
+ * 1F 28 2F
+ * 1F 22 20
+ * 1F 20 C1
+ * 1F 05 C1
+ * 1F 05 17
+ * 1F 31 04 04 (if this is a run length of 04, the immediately following 04 surely would have been included in the run)
+ * 1F 00 5E
+ * 1F 45 1B
+ * 1F 07 2B
+ * 1F 02 2A
+ * 1F 65 7E
+ * 1F 00 80 (twice)
+ * 1F 00 96 (immediately follows)
+ * 1F 06 6E
+ * 1F 05 3F 78 1E 28 FF
+ * 1F 0D 4C
+ * others
+ * 1F 02 1F 09 1B - is it one or two, with the second 1F just being coincidental?
+ * 1F 03 20 00 
+
+Other observations: 1F bb bb often occur in clusters, consecutively or with small numbers of high entropy bytes intervening. No preference for inter-1F distances other than +3 is apparent, except possibly a slight preference for +4, suggesting that the command word is usually 3 bytes (nF bb bb)
+
+After 1F 03, a distinct preference for 20 is noted.
