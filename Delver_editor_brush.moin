@@ -2,3 +2,5 @@ Brushes are a feature of the original Delver editor that allowed one to set down
 
 == Data Format ==
 They are all 32-byte resources, appearing to contain 16 2-byte integers with the most significant byte equal to zero, similar to [[Delver editor stamp||stamps]]. The integers probably identify terrain tiles, and the editor knows their joining rules.
+
+{{attachment:eBRS.png}}
