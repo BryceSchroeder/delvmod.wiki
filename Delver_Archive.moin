@@ -80,7 +80,7 @@ The argument could be made that since it is not marked in any way in the Delver 
 
 Narthex performs encryption and decryption when it thinks it ought to. Since (not to belabor the point) the archive format does not mark if a resource is encrypted or not, Narthex is just guessing, but it turns out that it's really good at guessing, thanks to the ideas of some guy named Shannon.
 
-The encryption algorithm used is a very simple [[https://en.wikipedia.org/wiki/Stream_cipher|stream cipher]], with a small enough keyspace to be very susceptible to a brute force attack. That is not necessary, though, since a clear pattern emerges between the key used to encrypt a resource and its resource ID. (Or, originally and equivalently, to its master index and sub index, which are interchangeable with the resource ID.) That pattern is described below.
+The encryption algorithm used is a simple [[https://en.wikipedia.org/wiki/Stream_cipher|stream cipher]], with a small enough keyspace to be very susceptible to a brute force attack. (Even on 1999 hardware, at least for a patient person.) That is not necessary, though, since a clear pattern emerges between the key used to encrypt a resource and its resource ID. (Or, originally and equivalently, to its master index and sub index, which are interchangeable with the resource ID.) That pattern is described below.
 
 === Key ===
 
