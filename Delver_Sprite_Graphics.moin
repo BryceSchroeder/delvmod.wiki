@@ -1,0 +1,11 @@
+This is probably a form of run-length or generalized run-length encoding, consisting of a bytestream mixing commands and data.
+
+The resource usually begins with F0/ 
+
+The pattern 1F 00 80 is often seen in the bytestream, possibly representing a transparent (0x00) line of width 128 (0x80). It is possible that various commands to the decompression state machine all end with the nybble F. Conjecturally:
+ * 0x1F xx yy : repeat color xx yy times (Note that repeating a color one time would not make any sense from a compression standpoint.)
+ * 0xFF ?? : Something else
+ * 0xnF xx : repeat color xx n times
+
+ - 1F 11 00 was seen in resource 0x8E90, which would seem to militate against the interpretation above.
+ - 80 as a color is just some random shade of light brown, so it wouldn't make much sense as a color to have long lines of. A possible interpretation, then, is that 1F 00 80 is some sort of special command. It's repeated many times though, lending weight to the possibility that it does mean "skip to the next line" or something.
