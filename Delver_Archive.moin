@@ -1,6 +1,6 @@
 == General Nature ==
 
-The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption protects some parts of the file from casual examination; it must be admitted that despite its cryptographic weakness, it was nonetheless apparently sufficient to secure it throughout Cythera's period of commercial viability.
+The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption protects some parts of the file from casual examination; it must be admitted that despite its cryptographic weakness, it was nonetheless apparently sufficient to secure file throughout Cythera's period of commercial viability.
 
 The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for resource sizes and offsets throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes. 
 
@@ -78,9 +78,9 @@ Resource IDs appear to be sixteen-bit quantities, having values in the range of 
 
 The argument could be made that since it is not marked in any way in the Delver Archive, the format is entirely agnostic to the format of the resources, including any encryption or compression that might be applied to them. However, the same form of encryption appears to be applied to all encrypted resources in "Cythera Data", and the parameters of that encryption are related to the resource IDs described above. Therefore, it is described here.
 
-The encryption algorithm used is very simple, and susceptible to a brute force attack, but that is not necessary since a clear pattern emerges between the key used to encrypt a resource and its resource ID. (Or, originally and equivalently, to its master index and sub index, which are interchangeable with the resource ID.)
-
 Narthex performs encryption and decryption when it thinks it ought to. Since (not to belabor the point) the archive format does not mark if a resource is encrypted or not, Narthex is just guessing, but it turns out that it's really good at guessing, thanks to the ideas of some guy named Shannon.
+
+The encryption algorithm used is a very simple [[https://en.wikipedia.org/wiki/Stream_cipher|stream cipher]], with a small enough keyspace to be very susceptible to a brute force attack. That is not necessary, though, since a clear pattern emerges between the key used to encrypt a resource and its resource ID. (Or, originally and equivalently, to its master index and sub index, which are interchangeable with the resource ID.) That pattern is described below.
 
 === Key ===
 
