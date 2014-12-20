@@ -4,8 +4,6 @@ Its use is usually more subtle than seen in the example screenshots.
 
 Stamps are stored in the [[Cythera Data]] file, resource type [[Cythera Data eSTM|eSTM]], and might provide a clue as to how terrain tiles are identified internally.
 
-{{attachment:stampmap.png}}
-
-{{attachment:stamp1.png}}
+{{attachment:stampmap.png}} {{attachment:stamp1.png}}
 
 Screenshots from Cythera, copyright 1999 Ambrosia Software, inc.
