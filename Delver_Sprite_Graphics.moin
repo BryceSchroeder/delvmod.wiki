@@ -1,14 +1,27 @@
 This is probably a form of run-length or generalized run-length encoding, consisting of a bytestream mixing commands and data.
 
-The resource usually begins with F0/ 
+The resource often begins with F0.
+The pattern 1F 00 80 is often seen in the bytestream.
+The most over-abundant bytes in the whole subindex 141 corpus are: (cutoff 1%)
 
-The pattern 1F 00 80 is often seen in the bytestream, possibly representing a transparent (0x00) line of width 128 (0x80). It is possible that various commands to the decompression state machine all end with the nybble F. '''Purely Conjecturally''':
- * 0x1F xx yy : repeat color xx yy times (Note that repeating a color one time would not make any sense from a compression standpoint.)
-   - 1F 11 00 was seen in resource 0x8E90, which would seem to militate against the interpretation above.
-   - 1F 00 00 has also been observed, in 8E3B. 
-   - 80 as a color is just some random shade of light brown, so it wouldn't make much sense as a color to have long lines of. A possible interpretation, then, is that 1F 00 80 is some sort of special command. It's repeated many times though, lending weight to the possibility that it does mean "skip to the next line" or something.
- * 0xFF ?? : Something else
- * 0xnF xx : repeat color xx n+2 or something times
+||'''Byte'''||'''Percent Enrichment'''||
+||00||8.0||
+||1F||3.6||
+||BF||2.8||
+||80||2.7||
+||04||2.1||
+||FF||2.0||
+||9F||1.7||
+||01||1.6||
+||20||1.6||
+||0C||1.3||
+||10||1.1||
+||A0||1.0||
+
+Bytes with 0 < enrichment < 1%: E0,E1,C0,C1,BE,A1,A2,9E,87,7F,61,60,41,40,3F,2C,22,21,1E,1D,1C,1B,19,18,17,16,14,12,11,0D,01,09,07,06,05,03,02.
+Particularly negative enrichment: none, interestingly. All negative enrichments (i.e. percent shortage from what is expected) vary from 0 to -.38%, with a (to the eye) apparently unremarkable distribution.
+
+Note that all bytes 00-0D excluding 0B are at least slightly more abundant than random chance would dictate. My guess would be that small numbers are more likely to occur as the number of repeats of a pattern.
 
 
 
