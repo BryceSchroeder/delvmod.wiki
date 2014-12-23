@@ -23,6 +23,21 @@ Particularly negative enrichment: none, interestingly. All negative enrichments 
 
 Note that all bytes 00-0D excluding 0B are at least slightly more abundant than random chance would dictate. My guess would be that small numbers are more likely to occur as the number of repeats of a pattern.
 
+||Byte following 0x00||Percent enrichment||
+||80||24|| 81-83 also enriched < 1% ||
+||BF||5.3|| BB, BD-BE, also enriched.||
+||9F||5.0|| 9C-9E also enriched < 1%. ||
+||A0||2.3|| A1-A3 also enriched < 1%. ||
+||00||2.2|| 01-08 also enriched < 1%. ||
+||1F||2.1|| 1D-1E also enriched < 1%. ||
+||20||2.0|| 21 also enriched 0.16% ||
+||C0||2.0|| C1 0.038% ||
+
+
+
+
+
+
 
 
 
