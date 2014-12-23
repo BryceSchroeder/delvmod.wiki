@@ -74,8 +74,13 @@ Other things occasionally occur, but almost no enrichment (18: 0.62%, 40: -0.04%
 ||9E,BE||1.5||B7,B9-BC minor||
 ||1F||1.5||1E,1D,10 minor||
 ||00||1,2||01-04 minor.||
-||C0|1.0||
+||C0||1.0||
 ||5F,3F,7F||minor||
+
+
+||Byte following 0xFF||Percent enrichment||
+||
+
 
 
 Some 1F bb bb seen in 8E3B:
