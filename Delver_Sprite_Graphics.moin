@@ -34,7 +34,17 @@ Note that all bytes 00-0D excluding 0B are at least slightly more abundant than 
 ||C0||2.0|| C1 0.038% ||
 
 
+||Byte following 0x1F||Percent enrichment||
+||00||65||
+||08||5.3||
+||01||3.1||
+||10||3.0||
+||02||2.0||
+||04||1.6||
+||03||1.5||
+||05||0.93|| 0-09 all enriched ||
 
+Other things occasionally occur, but almost no enrichment (18: 0.62%, 40: -0.04%)
 
 
 
