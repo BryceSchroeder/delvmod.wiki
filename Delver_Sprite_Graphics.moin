@@ -79,7 +79,24 @@ Other things occasionally occur, but almost no enrichment (18: 0.62%, 40: -0.04%
 
 
 ||Byte following 0xFF||Percent enrichment||
-||
+||0C||8.39||
+||FF||2.7||
+||00||2.2||
+||14||2.6||
+||24||1.5||
+||3C||1.0||
+||F0,C0,BF,A0,9F,6C-6F|| Minor||
+||5C,4C,44,2C,34|| minor ||
+
+
+||Byte following 0x9F||Enrichment % ||
+||1F||10||
+||10||2.1||
+||00-20|| All ~ 1% except 01,02,1F-1E (<1%), 03,05-07 (<0%) ||
+||FF||2.0||
+||3F||1.1||
+||E0,DF,9F,A0,7F,5F,||minor||
+
 
 
 
