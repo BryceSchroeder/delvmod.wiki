@@ -147,5 +147,6 @@ Here are some graphics plotted with the Cythera CLUT, and their counterparts in 
 Effects of replacing just one subindex 141 resource, 0x8E91, with the pumpkin patch version. Note multiple kinds of trees affected:
 {{attachment:treecolor.gif}}
 
-The resource 0x8E91. 
+The resource 0x8E91. More consistent with a dictionary/table followed by callbacks to it, than with RLE.
+
 {{attachment:trees.gif}}
