@@ -138,3 +138,7 @@ Other interesting things:
 http://sfiera.net/~sfiera/cythera/clut.html
 
 It is not impossible that the color indexes might be scrambled, although there isn't really any logical reason to encrypt them, since graphical modifications would not allow the registration scheme to be bypassed, and it would add to the complexity of the decoding algorithm.
+
+Here are some graphics plotted with the Cythera CLUT, and their counterparts in the Pumpkin Patch:
+
+{{attachment:patchgraph.gif}}
