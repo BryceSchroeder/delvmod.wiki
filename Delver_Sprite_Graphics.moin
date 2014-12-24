@@ -1,4 +1,4 @@
-This is probably a form of run-length or generalized run-length encoding, consisting of a bytestream mixing commands and data. The examples found in subindex 141 of [[Cythera Data]] do not appear to be encrypted with the regular [[Delver Archive]] encryption, just compressed.
+This is probably a form of run-length or generalized run-length encoding, consisting of a bytestream mixing commands and data. The examples found in subindex 141 of [[Cythera Data]] do not appear to be encrypted with the regular [[Delver Archive]] encryption, just compressed. Aaron (ferazel_09) suggested a possible connection with the PICT format, and there do seem to be some resemblances.
 
 The resource often begins with F0.
 The pattern 1F 00 80 is often seen in the bytestream.
