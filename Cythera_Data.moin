@@ -48,13 +48,13 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex  27]] - Contains 
  * [[Cythera Data Subindex  29]] - Contains 
  * [[Cythera Data Subindex  47]] - Contains 
- * [[Cythera Data Subindex 127]] - Contains 
+ * [[Cythera Data Subindex 127]] - Contains maps
  * [[Cythera Data Subindex 128]] - Contains 
  * [[Cythera Data Subindex 131]] - Contains 
  * [[Cythera Data Subindex 135]] - Contains 
- * [[Cythera Data Subindex 137]] - Contains 
+ * [[Cythera Data Subindex 137]] - Contains spell icons (simple, clut-indexed graphics)
  * [[Cythera Data Subindex 141]] - Contains [[Delver Sprite Graphics|compressed sprite graphics]].
  * [[Cythera Data Subindex 142]] - Contains 
  * [[Cythera Data Subindex 143]] - Contains 
- * [[Cythera Data Subindex 144]] - Contains 
+ * [[Cythera Data Subindex 144]] - Contains sounds (unknown format; uncompressed; different rate)
  * [[Cythera Data Subindex 239]] - Contains 
