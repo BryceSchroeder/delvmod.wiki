@@ -36,6 +36,7 @@ These scripts all begin with a Pascal-string (length byte followed by that many 
 (As a bit of trivia, it was this subindex that allowed the whole [[Delver Archive]] format to be interpreted, because each resource begins with such a recognizable data type. Should study of these lead to the interpretation of the scripting language as well, truly subindex 4 has been our Rosetta stone...)
 
 {{{
+From Attack Nearest
                      _____
 0E 06 00  05 0D 00   00 64   82 F3 00 00 00 00 00 00 8B
         ____
@@ -51,5 +52,4 @@ These scripts all begin with a Pascal-string (length byte followed by that many 
 00 00 8B 00 00 00 00 00    00 19    01 00 00 00 00 00 00 65 0E 06 00 05
         ___
 	#25		Continue()
-
 }}}
