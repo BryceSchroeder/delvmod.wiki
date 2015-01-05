@@ -1,0 +1,9 @@
+A type of data found in [[Cythera Data]], that probably represents a compiled script. 
+
+Current conjecture: code for a stack-based virtual machine.
+
+Opcode conjectures:
+{{{
+81 Link
+40 Return from subroutine
+}}}
