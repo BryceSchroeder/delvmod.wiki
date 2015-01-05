@@ -59,11 +59,48 @@ Naively, the strings appear to be terminated by 0x8B. This would be a strange ch
 
 This stuff following the response string is almost certainly compiled scripting language code. Our understanding of this scripting language is currently not even rudamentary. However, the following virtual machine code is what is necessary for a simple line of dialogue that does not change anything, i.e. it is just an informational response:
 
-{{
+{{{
 8B 43 50 00   00 01 40
-}}
+}}}
 
 The final item in the resource ends with:
-{{
+
+{{{
 8B 43 50 00   00 00 40   8B 41 00 40
-}}
+}}}
+
+
+== Work in progress - Decoding the Demodocus prompt-response item ==
+
+{{{
+0070: -- 90 64 65 6D 6F 00 01 0D 8D DC 41 04 40 41 04 
+             d  e  m  o
+
+0080: 54 40 00 8A DD 41 04 41 06 40 8D DC 41 04 40 41 
+
+
+0090: 06 54 40 00 D2 22 44 65 6D 6F 64 6F 63 75 73 20 
+                      "  D  e  m  o  d  o  c  u  s  
+
+00A0: 70 65 72 66 6F 72 6D 65 64 20 68 65 72 65 20 72 
+       p  e  r  f  o  r  m  e  d     h  e  r  e     r
+
+00B0: 65 63 65 6E 74 6C 79 2C 20 62 75 74 20 49 20 62 
+       e  c  e  n  t  l  y  ,     b  u  t     I     b
+
+00C0: 65 6C 69 65 76 65 20 68 65 20 6C 65 66 74 22 88 
+       e  l  i  e  v  e     h  e     l  e  f  t  "
+
+00D0: 01 06 22 57 65 20 68 61 76 65 6E 27 74 20 73 65 
+             "  W  e     h  a  v  e  n  '  t     s  e
+
+00E0: 65 6E 20 44 65 6D 6F 64 6F 63 75 73 20 61 72 6F
+       e  n     D  e  m  o  d  o  c  u  s     a  r  o 
+
+00F0: 75 6E 64 20 68 65 72 65 20 66 6F 72 20 61 20 77
+       u  n  d     h  e  r  e     f  o  r     a     w 
+
+0100: 68 69 6C 65 2E 22 8B 43 50 00 00 01 40 -- -- --
+       h  i  l  e  .  " 
+
+}}}
