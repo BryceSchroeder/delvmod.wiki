@@ -1,3 +1,6 @@
+''This page concerns the [[81 ... 40 Script Type]], seen in subindices 8, 13, possibly 15, and many others.'''
+
+
 This describes Cythera's dialogue tree format, i.e. the prompts and responses that characters give you during conversation. 
 
 Prompts are typically four characters long and case insensitive; e.g. you can type "prop" for "Propontis" (Saves time when playing the game once you know about it! Also, this works on the password-protected doors in Pnyx, if you don't want to remember the whole word.)
