@@ -1,4 +1,4 @@
-A type of data found in [[Cythera Data]], that probably represents a compiled script. 
+A type of data found in [[Cythera Data]], that probably represents a compiled script. It seems distinct from the [[AI Script Type]], but hopefully they will prove to be the same language.
 
 Current conjecture: code for a stack-based virtual machine.
 (Reasoning: apparent implicit operands imply some kind of stack or else very few and non-orthogonal registers. Stack-based virtual machines are easy to implement, and the compilers are much easier to implement than those for register machines.)
