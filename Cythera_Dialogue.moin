@@ -38,12 +38,10 @@ Instead of the expected:
 90 63 72 6F 6C 2C 63 6F 72 72 00                .crol,corr.
 }}}
 
-The Seldane in the game do not respond to "corr" or " cor". They respond, however, to " corr", i.e. "corr" with a space in front of it, demonstrating that you can have dialogue keys exceeding four characters. At this time, the maximum length is not known, nor is it known if the keys must be unique in the first four characters. 
+The Seldane in the game do not respond to "corr" or " cor". They respond, however, to " corr", i.e. "corr" with a space in front of it, demonstrating that you can have dialogue keys exceeding four characters. At this time, the maximum length is not known, nor is it known if the keys must be unique in the first four characters. (E.g. would it be possible to distinguish between "Hippostratos" and "Hippokrates"?)
 
 === Response Strings ===
 
-Following is a one-byte integer of uncertain significance. It is typically some low value, 00, 01 and 03 having been observed.
-
+Following is a two byte short integer, which contains the offset in the resource of the next prompt string (i.e. the stuff that begins with 0x90). In the case of the last prompt-response pair in the dialogue file, it points to an ending block (described below) without a prompt string preceeding it. 
 
 The response follows. The response can be multiple lines; for example, when you ask a Seldane about their old city, Maayti, you get a response which is divided into two replies: "Maayti, city of Truth, was our home." and "Now we are here, and around Maayti the land sank, becoming a swamp." You have to click to get to the next one.
-
