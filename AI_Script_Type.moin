@@ -1,0 +1,3 @@
+The data format, probably a compiled script, seen in at least [[Cythera Data Subindex 4]]. It looks different from the [[81 ... 40 Script Type]], but it is hoped that they will prove to be the same language once the scripting system is better understood.
+
+Cythera comes with a variety of uncompiled AI scripts, with names corresponding to the names seen in Subindex 4. Undoubtedly, a productive line of investigation would be to examine how these text files correspond to compiled scripts.
