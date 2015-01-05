@@ -1,8 +1,8 @@
 This describes Cythera's dialogue tree format, i.e. the prompts and responses that characters give you during conversation. 
 
-Prompts are four characters long and case insensitive; the system doesn't distinguish between, e.g. "prop" and "Propontis," which is somewhat limiting. (But it does save time when playing the game once you know about it!)
+Prompts are typically four characters long and case insensitive; e.g. you can type "prop" for "Propontis" (Saves time when playing the game once you know about it! Also, this works on the password-protected doors in Pnyx, if you don't want to remember the whole word.)
 
-The data format is somewhat unusual for its purpose, and may represent instructions or a serialized data format for the scripting system. Hopefully, as the technical documentation project continues, exploration of the known scripts will ultimately prove illuminating. Until then, this page just describes it in isolation.
+The data format is somewhat unusual for its purpose, and probably represent a compiled script for the scripting system. Hopefully, as the technical documentation project continues, exploration of the known scripts will ultimately prove illuminating. Until then, this page just describes it in isolation.
 
 === Preamble ===
 
@@ -44,4 +44,26 @@ The Seldane in the game do not respond to "corr" or " cor". They respond, howeve
 
 Following is a two byte short integer, which contains the offset in the resource of the next prompt string (i.e. the stuff that begins with 0x90). In the case of the last prompt-response pair in the dialogue file, it points to an ending block (described below) without a prompt string preceeding it. 
 
-The response follows. The response can be multiple lines; for example, when you ask a Seldane about their old city, Maayti, you get a response which is divided into two replies: "Maayti, city of Truth, was our home." and "Now we are here, and around Maayti the land sank, becoming a swamp." You have to click to get to the next one.
+Typically, the response follows directly, e.g:
+{{{
+"Dangerous, and lost."
+}}}
+
+The response can be multiple lines; for example, when you ask a Seldane about their old city, Maayti, you get a response which is divided into two replies: "Maayti, city of Truth, was our home." and "Now we are here, and around Maayti the land sank, becoming a swamp." You have to click to get to the next one. These lines are separated by '*' characters, e.g:
+
+{{{
+"Maayti, city of Truth, was our home."*"Now we are here, and around Maayti the land sank, becoming a swamp."
+}}}
+
+Naively, the strings appear to be terminated by 0x8B. This would be a strange choice of terminator (it corresponds to "ã" in the Mac OS Roman) and indeed it does not appear to be a terminator. It could be simply that a non-printing or non-ASCII character signals the end of the string, or whatever is interpreting the format does so by matching the quotation marks, and knows that a quotation mark followed by something other than an '*' (which would indicate another line to follow) means that it is done. It would be helpful to consider, e.g. the response to "demo"[docus] in resource 0x080C or others in which the famous bard is mentioned.
+
+This stuff following the response string is almost certainly compiled scripting language code. Our understanding of this scripting language is currently not even rudamentary. However, the following virtual machine code is what is necessary for a simple line of dialogue that does not change anything, i.e. it is just an informational response:
+
+{{
+8B 43 50 00   00 01 40
+}}
+
+The final item in the resource ends with:
+{{
+8B 43 50 00   00 00 40   8B 41 00 40
+}}
