@@ -4,15 +4,19 @@ Prompts are four characters long and case insensitive; the system doesn't distin
 
 The data format is somewhat unusual for its purpose, and may represent instructions or a serialized data format for the scripting system. Hopefully, as the technical documentation project continues, exploration of the known scripts will ultimately prove illuminating. Until then, this page just describes it in isolation.
 
+=== Preamble ===
+
 Each resource begins with an identical preamble:
 {{{
 81 01 00
 }}}
 
+=== Prompt Strings ===
+
 Each response begins with the byte 0x90. Following this byte is a comma-separated list of prompts, as a NUL-terminated ASCII string. For example, in the shared dialogue of the indigenous Seldane ([[Cythera Data]] subindex 7, 0x080F), the following are the set of prompts for "Magpie" (or his original Seldane name):
 
 {{{
-90 6D 61 67 70 2C 62 61 68 6F 90 00                .magp,baho.
+90 6D 61 67 70 2C 62 61 68 6F 00                .magp,baho.
 }}}
 
 The prompt strings can be less than four bytes, for example, the prompt for "air" (I.e. the classical element) in the same resource:
@@ -20,3 +24,26 @@ The prompt strings can be less than four bytes, for example, the prompt for "air
 {{{
 90 61 69 72 00                                     .air.
 }}}
+
+An apparent error in resource 080F is illuminating, as errors often are when approaching an unknown form of communication. Seldane are evidentally supposed to respond to "corr[uption]" in the same way as they respond to "crol[na]". (Offset 0xC6). However, there is a typo, and the string reads:
+
+{{{
+90 63 72 6F 6C 2C 20 63 6F 72 72 00                .crol, corr.
+}}}
+
+Instead of the expected:
+
+
+{{{
+90 63 72 6F 6C 2C 63 6F 72 72 00                .crol,corr.
+}}}
+
+The Seldane in the game do not respond to "corr" or " cor". They respond, however, to " corr", i.e. "corr" with a space in front of it, demonstrating that you can have dialogue keys exceeding four characters. At this time, the maximum length is not known, nor is it known if the keys must be unique in the first four characters. 
+
+=== Response Strings ===
+
+Following is a one-byte integer of uncertain significance. It is typically some low value, 00, 01 and 03 having been observed.
+
+
+The response follows. The response can be multiple lines; for example, when you ask a Seldane about their old city, Maayti, you get a response which is divided into two replies: "Maayti, city of Truth, was our home." and "Now we are here, and around Maayti the land sank, becoming a swamp." You have to click to get to the next one.
+
