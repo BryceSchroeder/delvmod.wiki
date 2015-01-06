@@ -18,3 +18,15 @@ Wild speculations: - probably you should just ignore
 43
 44 Push the null-terminated string to follow in the bytestream onto the stack
 }}}
+
+
+Note mostly to myself: What is the underlying unity of the 81 01 00 in resources 1B3D and 0808
+
+Also rejecting the unfortunate concept that it may simply distinguish between printing and nonprinting characters in bytecode is becoming harder to reject out of hand
+
+ == Conjectural container or list format ==
+
+{{{
+2 byte int - offset to beginning of next list item
+(data)
+}}}
