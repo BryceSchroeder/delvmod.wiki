@@ -38,7 +38,7 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex  13]] - Very many scripts of the [[81 ... 40 Script Type]], e.g. using water on things, unlocking doors, combat results
  * [[Cythera Data Subindex  14]] - Quite short scripts of the [[81 ... 40 Script Type]], without intelligible strings
  * [[Cythera Data Subindex  15]] - Contains dialogue trees, multiple scripts of the [[81 ... 40 Script Type]] although the file does not begin with 0x81
- * [[Cythera Data Subindex  16]] - Contains 
+ * [[Cythera Data Subindex  16]] - Contains objects, and possibly associated data/scripts with intelligible strings
  * [[Cythera Data Subindex  19]] - Contains 
  * [[Cythera Data Subindex  20]] - Contains 
  * [[Cythera Data Subindex  23]] - Contains 
