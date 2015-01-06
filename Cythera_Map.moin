@@ -4,8 +4,9 @@ Starts with two short integers, probably the dimensions of the map, e.g resource
 00 18 00 10         //  24 by 16 map.
 }}}
 
-Some other stuff, the meaning of which is yet to be elucidated: 
+Some other stuff, the meaning of which is yet to be elucidated, beyond that the overlined bytes are zero if there is not an extended block: 
 {{{
+                   _____   _____
              00 00 00 00   00 00 04 04  00 00 00 8E
 00 00 00 8F  00 00 00 00   00 00 00 00  00 00 00 00
 }}}
