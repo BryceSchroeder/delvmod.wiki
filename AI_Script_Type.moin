@@ -1,4 +1,4 @@
-The data format, probably a compiled script, seen in at least [[Cythera Data Subindex 4]]. It looks different from the [[81 ... 40 Script Type]], but it is hoped that they will prove to be the same language once the scripting system is better understood. It seems to have 8-byte instructions or at any rate some kind of repeating structure every 8 bytes, including many nulls, which is very different from the [[81 ... 40 Script Type]]'s high density code. 
+The data format, probably a compiled script, seen in at least [[Cythera Data Subindex 4]]. It looks different from the [[81 ... 40 Script Type]], but it is hoped that they will prove to be the same language once the scripting system is better understood, but this seems uncertain at this point for several reasons. It seems to have 8-byte instructions or at any rate some kind of repeating structure every 8 bytes, including many nulls, which is very different from the [[81 ... 40 Script Type]]'s high density code. 
 
 Cythera comes with a variety of uncompiled AI scripts, with names corresponding to the names seen in Subindex 4. Undoubtedly, a productive line of investigation would be to examine how these text files correspond to compiled scripts.
 
@@ -33,7 +33,7 @@ These scripts all begin with a Pascal-string (length byte followed by that many 
 15  A  t  t  a  c  k     N  e  a  r  e  s  t
 }}}
 
-(As a bit of trivia, it was this subindex that allowed the whole [[Delver Archive]] format to be interpreted, because each resource begins with such a recognizable data type. Should study of these lead to the interpretation of the scripting language as well, truly subindex 4 has been our Rosetta stone...)
+(As a bit of trivia, it was this subindex that allowed the whole [[Delver Archive]] format to be interpreted, because each resource begins with such a recognizable data type.)
 
 {{{
 From Attack Nearest
@@ -52,4 +52,9 @@ From Attack Nearest
 00 00 8B 00 00 00 00 00    00 19    01 00 00 00 00 00 00 65 0E 06 00 05
         ___
 	#25		Continue()
+}}}
+
+{{{
+From Attack Strongest
+00 64 82 F3 00 00 00 00 00 00 8B
 }}}
