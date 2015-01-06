@@ -44,17 +44,17 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex  23]] - More character dialogue scripts for individual characters.
  * [[Cythera Data Subindex  24]] - Encrypted binary data of unknown significance.
  * [[Cythera Data Subindex  25]] - Descriptions, and possibly scripts, for spells, skills, and sorts of actions (e.g. pooling cash.) 
- * [[Cythera Data Subindex  26]] - Contains 
- * [[Cythera Data Subindex  27]] - Contains 
- * [[Cythera Data Subindex  29]] - Contains 
- * [[Cythera Data Subindex  47]] - Contains 
+ * [[Cythera Data Subindex  26]] - Contains Room descriptions, and possibly scripts.
+ * [[Cythera Data Subindex  27]] - Contains room descriptions, like 26.
+ * [[Cythera Data Subindex  29]] - One resource, 1E20,  40 bytes, encrypted. Unknown purpose.
+ * [[Cythera Data Subindex  47]] - Classic scripts of the [[81 ... 40 Script Type]], which seem to relate to actions on characters.
  * [[Cythera Data Subindex 127]] - Contains maps
- * [[Cythera Data Subindex 128]] - Contains 
- * [[Cythera Data Subindex 131]] - Contains 
- * [[Cythera Data Subindex 135]] - Contains 
+ * [[Cythera Data Subindex 128]] - Contains low entropy data, highly varying size, lots of 8-byte 00 repeats.
+ * [[Cythera Data Subindex 131]] - Maybe graphics. High entropy, cleartext
+ * [[Cythera Data Subindex 135]] - Low entropy binary data with {{BE 1F 00}} repeats.
  * [[Cythera Data Subindex 137]] - Contains spell icons (simple, clut-indexed graphics)
  * [[Cythera Data Subindex 141]] - Contains [[Delver Sprite Graphics|compressed sprite graphics]].
- * [[Cythera Data Subindex 142]] - Contains 
+ * [[Cythera Data Subindex 142]] - Low entropy binary data with {{BE 1F 00}} repeats.
  * [[Cythera Data Subindex 143]] - Contains music.
  * [[Cythera Data Subindex 144]] - Contains sounds (unknown format; uncompressed; different rate)
- * [[Cythera Data Subindex 239]] - Contains 
+ * [[Cythera Data Subindex 239]] - Contains binary resources of tremendously varying lengths (16 bytes to 131kb)
