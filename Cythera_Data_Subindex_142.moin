@@ -1,4 +1,4 @@
-Unknown purpose. Appears to begin with two 16-bit integers, followed by a section of dramatically variable length and entropy, terminated, it appears, by 0xFF.
+Unknown purpose. Appears to begin with two 16-bit integers, often round hexidecimal numbers, followed by a section of dramatically variable length and entropy, terminated, it appears, by 0xFF.
 
 
 
