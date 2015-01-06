@@ -1,0 +1,17 @@
+Starts with two short integers, probably the dimensions of the map, e.g resource 8026:
+
+{{{
+00 18 00 10         //  24 by 16 map.
+}}}
+
+Some other stuff, the meaning of which is yet to be elucidated: 
+{{{
+             00 00 00 00   00 00 04 04  00 00 00 8E
+00 00 00 8F  00 00 00 00   00 00 00 00  00 00 00 00
+}}}
+
+The total header size is 32 bytes.
+
+In some resources, following this immediately is an array of 2-byte integers, the number of items being the width times the height in the header. This is probably the map data. Conjecturally, they may be tile IDs as seen in [[Delver editor stamp]]s.
+
+At least some resources are not fully described by this, e.g. 8024, which is longer. It has an extended header structure between the header and the array of the presumptive map data.
