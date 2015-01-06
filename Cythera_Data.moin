@@ -24,19 +24,19 @@ Many of the resource types in the data file appear to be for the use of the orig
 == Data Fork (Delver Archive) Contents ==
 Broadly, this file contains most of Cythera's content, such as maps, scripts, sprites, and dialogue. 
 
- * [[Cythera Data Subindex   0]] - Contains 
- * [[Cythera Data Subindex   1]] - Contains 
- * [[Cythera Data Subindex   2]] - Contains 
- * [[Cythera Data Subindex   3]] - Contains 
- * [[Cythera Data Subindex   4]] - Contains 
+ * [[Cythera Data Subindex   0]] - List of game actions and classifications? (clrbit, CanHold, etc.) 
+ * [[Cythera Data Subindex   1]] - Encrypted Lists of strings for scripts (character names, class names, ring inscriptions, gravestones) 
+ * [[Cythera Data Subindex   2]] - Contains unknown
+ * [[Cythera Data Subindex   3]] - Contains AI [[AI Script Type|scripts]]
+ * [[Cythera Data Subindex   4]] - Encrypted Integer constants for scripts?
  * [[Cythera Data Subindex   7]] - Contains shared [[Cythera Dialogue|dialogue]].
- * [[Cythera Data Subindex   8]] - Contains 
- * [[Cythera Data Subindex   9]] - Contains 
- * [[Cythera Data Subindex  10]] - Contains 
- * [[Cythera Data Subindex  11]] - Contains 
- * [[Cythera Data Subindex  12]] - Contains 
- * [[Cythera Data Subindex  13]] - Contains 
- * [[Cythera Data Subindex  14]] - Contains 
+ * [[Cythera Data Subindex   8]] - Scripts of the [[81 ... 40 Script Type]] 
+ * [[Cythera Data Subindex   9]] - Scripts of the [[81 ... 40 Script Type]], e.g. drinking water at fountain
+ * [[Cythera Data Subindex  10]] - Contains just one very short [[81 ... 40 Script Type]] resource, 0B00
+ * [[Cythera Data Subindex  11]] - Scripts of the [[81 ... 40 Script Type]], including e.g. innkeeper popup dialogue
+ * [[Cythera Data Subindex  12]] - Scripts of the [[81 ... 40 Script Type]] 
+ * [[Cythera Data Subindex  13]] - Very many scripts of the [[81 ... 40 Script Type]], e.g. using water on things, unlocking doors, combat results
+ * [[Cythera Data Subindex  14]] - Quite short scripts of the [[81 ... 40 Script Type]], without intelligible strings
  * [[Cythera Data Subindex  15]] - Contains 
  * [[Cythera Data Subindex  16]] - Contains 
  * [[Cythera Data Subindex  19]] - Contains 
