@@ -56,5 +56,9 @@ From Attack Nearest
 
 {{{
 From Attack Strongest
-00 64 82 F3 00 00 00 00 00 00 8B
+
+_____
+00 64    82 F3 00 00 00 00 00 00 8B
+        ____
+	#100	FinishCombat()
 }}}
