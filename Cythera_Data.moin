@@ -39,11 +39,11 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex  14]] - Quite short scripts of the [[81 ... 40 Script Type]], without intelligible strings
  * [[Cythera Data Subindex  15]] - Contains dialogue trees, multiple scripts of the [[81 ... 40 Script Type]] although the file does not begin with 0x81
  * [[Cythera Data Subindex  16]] - Contains objects, and possibly associated data/scripts with intelligible strings
- * [[Cythera Data Subindex  19]] - Contains 
- * [[Cythera Data Subindex  20]] - Contains 
- * [[Cythera Data Subindex  23]] - Contains 
- * [[Cythera Data Subindex  24]] - Contains 
- * [[Cythera Data Subindex  25]] - Contains 
+ * [[Cythera Data Subindex  19]] - Contains short binary data with names of regions ("Odemia", "Omen's Test" and "Below Cademia" in the same resource, "Mountains")
+ * [[Cythera Data Subindex  20]] - Very similar to subindex 19, but but only three resources ("Cave", e.g.) 
+ * [[Cythera Data Subindex  23]] - More character dialogue scripts for individual characters.
+ * [[Cythera Data Subindex  24]] - Encrypted binary data of unknown significance.
+ * [[Cythera Data Subindex  25]] - Descriptions, and possibly scripts, for spells, skills, and sorts of actions (e.g. pooling cash.) 
  * [[Cythera Data Subindex  26]] - Contains 
  * [[Cythera Data Subindex  27]] - Contains 
  * [[Cythera Data Subindex  29]] - Contains 
