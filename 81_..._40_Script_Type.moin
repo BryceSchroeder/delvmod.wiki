@@ -6,5 +6,15 @@ Current conjecture: code for a stack-based virtual machine.
 Opcode conjectures:
 {{{
 81 Link
-40 Return from subroutine
+40 Return from subroutine? Push something onto stack?
+}}}
+
+
+{{{
+Wild speculations: - probably you should just ignore
+40   
+41
+42
+43
+44 Push the null-terminated string to follow in the bytestream onto the stack
 }}}
