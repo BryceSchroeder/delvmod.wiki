@@ -1,0 +1,67 @@
+Unknown purpose. Appears to begin with two 16-bit integers, followed by a section of dramatically variable length and entropy, terminated, it appears, by 0xFF.
+
+
+
+{{{
+ ---- SUBINDEX 142 ---- 
+Index 0, ID 8F00 Length: 7634 bytes
+Index 1, ID 8F01 Length: 17613 bytes
+Index 2, ID 8F02 Length: 35718 bytes
+Index 3, ID 8F03 Length: 31899 bytes
+Index 4, ID 8F04 Length: 29441 bytes
+Index 5, ID 8F05 Length: 27324 bytes
+Index 6, ID 8F06 Length: 19980 bytes
+Index 7, ID 8F07 Length: 42932 bytes
+Index 8, ID 8F08 Length: 18333 bytes
+Index 9, ID 8F09 Length: 18531 bytes
+Index 10, ID 8F0A Length: 24698 bytes
+Index 11, ID 8F0B Length: 34690 bytes
+Index 12, ID 8F0C Length: 24489 bytes
+Index 13, ID 8F0D Length: 19830 bytes
+Index 14, ID 8F0E Length: 15712 bytes
+Index 15, ID 8F0F Length: 21475 bytes
+Index 16, ID 8F10 Length: 29497 bytes
+Index 17, ID 8F11 Length: 28962 bytes
+Index 18, ID 8F12 Length: 22436 bytes
+Index 19, ID 8F13 Length: 45403 bytes
+Index 20, ID 8F14 Length: 25992 bytes
+Index 21, ID 8F15 Length: 12786 bytes
+Index 22, ID 8F16 Length: 18202 bytes
+Index 23, ID 8F17 Length: 16423 bytes
+Index 24, ID 8F18 Length: 16997 bytes
+Index 25, ID 8F19 Length: 38559 bytes
+Index 26, ID 8F1A Length: 34236 bytes
+Index 32, ID 8F20 Length: 801 bytes
+Index 33, ID 8F21 Length: 68 bytes
+Index 34, ID 8F22 Length: 70 bytes
+Index 35, ID 8F23 Length: 56 bytes
+Index 36, ID 8F24 Length: 62 bytes
+Index 37, ID 8F25 Length: 61 bytes
+Index 38, ID 8F26 Length: 62 bytes
+Index 39, ID 8F27 Length: 72 bytes
+Index 40, ID 8F28 Length: 78 bytes
+Index 41, ID 8F29 Length: 71 bytes
+Index 42, ID 8F2A Length: 74 bytes
+Index 43, ID 8F2B Length: 71 bytes
+Index 44, ID 8F2C Length: 74 bytes
+Index 45, ID 8F2D Length: 68 bytes
+Index 46, ID 8F2E Length: 69 bytes
+Index 47, ID 8F2F Length: 67 bytes
+Index 48, ID 8F30 Length: 66 bytes
+Index 52, ID 8F34 Length: 1542 bytes
+Index 53, ID 8F35 Length: 50 bytes
+Index 54, ID 8F36 Length: 50 bytes
+Index 55, ID 8F37 Length: 24 bytes
+Index 56, ID 8F38 Length: 24 bytes
+Index 80, ID 8F50 Length: 2753 bytes
+Index 81, ID 8F51 Length: 2698 bytes
+Index 128, ID 8F80 Length: 2203 bytes
+Index 129, ID 8F81 Length: 2634 bytes
+Index 130, ID 8F82 Length: 591 bytes
+Index 131, ID 8F83 Length: 727 bytes
+Index 132, ID 8F84 Length: 5048 bytes
+Index 133, ID 8F85 Length: 1222 bytes
+Index 134, ID 8F86 Length: 617 bytes
+Index 135, ID 8F87 Length: 4966 bytes
+
+}}}
