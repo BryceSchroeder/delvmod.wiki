@@ -14,4 +14,34 @@ The total header size is 32 bytes.
 
 In some resources, following this immediately is an array of 2-byte integers, the number of items being the width times the height in the header. This is probably the map data. Conjecturally, they may be tile IDs as seen in [[Delver editor stamp]]s.
 
-At least some resources are not fully described by this, e.g. 8024, which is longer. It has an extended header structure between the header and the array of the presumptive map data.
+At least some resources are not fully described by this, e.g. 8024, which is longer. It has an extended block structure between the header and the array of the presumptive map data. This might represent roofs or something.
+
+{{{
+Resource 8024 Header (followed by extended block of 0x200 bytes)
+00 40   00 40   00 00   00 04   00 04   08 08   00 84   00 84
+00 84   00 84   00 00   00 00   00 00   00 00   00 00   00 00
+
+Resource 8016 Header (followed by extended block of 0x100 bytes)
+00 20   00 20   00 00   00 02   00 02   08 08   00 5C   00 5C
+00 5C   00 5C   00 00   00 00   00 00   00 00   00 00   00 00
+
+Resource Header 8026 (not followed by an extended block)
+00 18   00 10   00 00   00 00   00 00   04 04   00 00   00 8E
+00 00   00 8F   00 00   00 00   00 00   00 00   00 00   00 00
+
+Resource Header 8025 (not followed by an extended block)
+00 40   00 40   00 00   00 00   00 00   08 08   00 84   00 84
+00 84   00 84   00 00   00 00   00 00   00 00   00 00   00 00
+
+Resource Header 8012 (followed by an extended block of 0x180 bytes)
+00 20   00 40   00 00   00 03   00 03   08 08   00 4C   00 4C
+00 4C   00 4C   00 00   00 00   00 00   00 00   00 00   00 00
+
+Resource Header 8006 (followed by an extended block of 0xD00 bytes possibly with substructure)
+00 40   00 40   00 00   00 1A   00 1A   08 08   00 0A   00 0A
+00 0A   00 0A   00 00   00 00   00 00   00 00   00 00   00 00
+
+
+}}}
+
+ 
