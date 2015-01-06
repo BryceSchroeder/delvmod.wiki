@@ -1,0 +1,49 @@
+Contains short binary data with names of regions ("Odemia", "Omen's Test" and "Below Cademia" in the same resource, "Mountains")
+All encrypted, mostly quite short, although their length varies.
+
+{{{
+ ---- SUBINDEX 19 ---- 
+Index 0, ID 1400 Length: 51 bytes
+Index 1, ID 1401 Length: 218 bytes
+Index 2, ID 1402 Length: 136 bytes
+Index 3, ID 1403 Length: 69 bytes
+Index 4, ID 1404 Length: 64 bytes
+Index 5, ID 1405 Length: 54 bytes
+Index 6, ID 1406 Length: 58 bytes
+Index 7, ID 1407 Length: 59 bytes
+Index 8, ID 1408 Length: 86 bytes
+Index 9, ID 1409 Length: 59 bytes
+Index 10, ID 140A Length: 54 bytes
+Index 11, ID 140B Length: 50 bytes
+Index 12, ID 140C Length: 49 bytes
+Index 13, ID 140D Length: 54 bytes
+Index 14, ID 140E Length: 49 bytes
+Index 15, ID 140F Length: 63 bytes
+Index 16, ID 1410 Length: 61 bytes
+Index 17, ID 1411 Length: 88 bytes
+Index 18, ID 1412 Length: 53 bytes
+Index 19, ID 1413 Length: 67 bytes
+Index 20, ID 1414 Length: 53 bytes
+Index 21, ID 1415 Length: 60 bytes
+Index 22, ID 1416 Length: 49 bytes
+Index 23, ID 1417 Length: 89 bytes
+Index 24, ID 1418 Length: 56 bytes
+Index 25, ID 1419 Length: 292 bytes
+Index 26, ID 141A Length: 64 bytes
+Index 27, ID 141B Length: 62 bytes
+Index 28, ID 141C Length: 67 bytes
+Index 29, ID 141D Length: 102 bytes
+Index 30, ID 141E Length: 65 bytes
+Index 31, ID 141F Length: 61 bytes
+Index 32, ID 1420 Length: 61 bytes
+Index 33, ID 1421 Length: 58 bytes
+Index 34, ID 1422 Length: 56 bytes
+Index 35, ID 1423 Length: 50 bytes
+Index 36, ID 1424 Length: 146 bytes
+Index 37, ID 1425 Length: 52 bytes
+Index 38, ID 1426 Length: 142 bytes
+Index 39, ID 1427 Length: 54 bytes
+Index 40, ID 1428 Length: 149 bytes
+Index 41, ID 1429 Length: 54 bytes
+
+}}}
