@@ -24,7 +24,12 @@ Note mostly to myself: What is the underlying unity of the 81 01 00 in resources
 
 Also rejecting the unfortunate concept that it may simply distinguish between printing and nonprinting characters in bytecode is becoming harder to reject out of hand
 
+[[Working page for subindex 47 corpus]]
+
+
  == Conjectural container or list format ==
+
+
 
 {{{
 2 byte int - offset to beginning of next list item
