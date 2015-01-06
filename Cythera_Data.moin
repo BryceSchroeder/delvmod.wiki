@@ -51,10 +51,10 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex 127]] - Contains maps
  * [[Cythera Data Subindex 128]] - Contains low entropy data, highly varying size, lots of 8-byte 00 repeats.
  * [[Cythera Data Subindex 131]] - Maybe graphics. High entropy, cleartext
- * [[Cythera Data Subindex 135]] - Low entropy binary data with {{BE 1F 00}} repeats.
+ * [[Cythera Data Subindex 135]] - Low entropy binary data with BE 1F 00 repeats.
  * [[Cythera Data Subindex 137]] - Contains spell icons (simple, clut-indexed graphics)
  * [[Cythera Data Subindex 141]] - Contains [[Delver Sprite Graphics|compressed sprite graphics]].
- * [[Cythera Data Subindex 142]] - Low entropy binary data with {{BE 1F 00}} repeats.
+ * [[Cythera Data Subindex 142]] - Low entropy binary data with BE 1F 00 repeats.
  * [[Cythera Data Subindex 143]] - Contains music.
  * [[Cythera Data Subindex 144]] - Contains sounds (unknown format; uncompressed; different rate)
  * [[Cythera Data Subindex 239]] - Contains binary resources of tremendously varying lengths (16 bytes to 131kb)
