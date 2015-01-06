@@ -1,5 +1,7 @@
 Unknown purpose. Appears to end with 0xFF but it is not a terminator, as some resources include it in the body, e.g. 885E.
 
+Sometimes the entropy is very low, and it contains many repeats of the sequence {{BF 1F 00}}, remenescent of the tile graphics format.
+
 {{{
  ---- SUBINDEX 135 ---- 
 Index 0, ID 8800 Length: 1482 bytes
