@@ -1,4 +1,30 @@
-This contains lists of globals. Some of them are referred to in the singleton resource of [[Cythera Data Subindex 0]]:
+This contains lists of things. Some of them seem to be globals that are referred to in the singleton resource of [[Cythera Data Subindex 0]]:
 ||0200||gTileNames||
 ||0201||gCharNames||
 ||0202||gSigns||
+
+
+{{{
+ ---- SUBINDEX 1 ---- 
+Index 1, ID 0201 Length: 2553 bytes
+Index 3, ID 0203 Length: 111 bytes
+Index 4, ID 0204 Length: 934 bytes
+Index 5, ID 0205 Length: 316 bytes
+Index 6, ID 0206 Length: 319 bytes
+Index 16, ID 0210 Length: 13 bytes
+Index 24, ID 0218 Length: 1118 bytes
+Index 25, ID 0219 Length: 2879 bytes
+Index 26, ID 021A Length: 11876 bytes
+Index 27, ID 021B Length: 7137 bytes
+Index 28, ID 021C Length: 7 bytes
+Index 29, ID 021D Length: 29972 bytes
+Index 30, ID 021E Length: 223 bytes
+Index 31, ID 021F Length: 205 bytes
+Index 32, ID 0220 Length: 223 bytes
+Index 33, ID 0221 Length: 329 bytes
+Index 64, ID 0240 Length: 2610 bytes
+Index 65, ID 0241 Length: 403 bytes
+Index 66, ID 0242 Length: 2166 bytes
+Index 67, ID 0243 Length: 390 bytes
+
+}}}
