@@ -4,6 +4,6 @@ As of this writing, it seems more likely that tiles can be composed, e.g. tree +
 
 
 == Data Format ==
-They are all 32-byte resources, appearing to contain 16 2-byte integers with the most significant byte equal to zero, similar to [[Delver editor stamp||stamps]]. The integers probably identify terrain tiles, and the editor knows their joining rules.
+They are all 32-byte resources, appearing to contain 16 2-byte integers with the most significant byte equal to zero, similar to [[Delver editor stamp||stamps]]. The integers probably identify terrain tiles, and the editor knows their joining rules. Unfortunately, it is at least theoretically possible that the values seen in the editor brush are not global constants across all maps.
 
 {{attachment:eBRS.png}}
