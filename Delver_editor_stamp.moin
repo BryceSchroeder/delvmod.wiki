@@ -26,3 +26,16 @@ eSTM "Forest Medium 1", ID 2558
 || 00 49 || 00 42 || 00 43 || 00 40 || 00 41 || 00 35 || 00 4A || 00 47 ||
 || 00 4D || 00 47 || 00 4A || 00 42 || 00 43 || 00 49 || 00 40 || 00 41 ||
 || 00 37 || 00 4A || 00 48 || 00 37 || 00 4A || 00 36 || 00 42 || 00 43 ||
+
+
+Maping these with F004 we get:
+|| =shrub || tree || dead tree || grass || grass || dead tree || tree || dead tree ||
+|| grass || dead tree || 00 35 || grass || grass || dead tree || dead tree || grass ||
+|| dead tree || =tree || dead tree || dead tree || tree || grass || dead tree || dead tree ||
+|| 00 4B || 00 4A || 00 34 || 00 48 || 00 34 || 00 35 || 00 4E || 00 48 ||
+|| 00 4A || 00 40 || 00 41 || 00 4A || 00 49 || 00 47 || 00 49 || 00 49 ||
+|| 00 49 || 00 42 || 00 43 || 00 40 || 00 41 || 00 35 || 00 4A || 00 47 ||
+|| 00 4D || 00 47 || 00 4A || 00 42 || 00 43 || 00 49 || 00 40 || 00 41 ||
+|| 00 37 || 00 4A || 00 48 || 00 37 || 00 4A || 00 36 || 00 42 || 00 43 ||
+
+Not very promissing. 
