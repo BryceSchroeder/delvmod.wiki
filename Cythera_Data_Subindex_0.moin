@@ -4,6 +4,9 @@ Index 1, ID 0101 Length: 1246 bytes
 }}}
 
 
+0200 - 0202 Seem to point to the resources of the same name, e.g. the entry with gCharNames is a list of character names. Sadly, this does not appear to be the case with the others, except possibly the 30?? resources.
+
+
 ||'''0'''||-1||-||0||-||        ||
 ||'''1'''||-1||-||-1||-||        ||
 ||'''2'''||-1||-||0||-||        ||
