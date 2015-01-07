@@ -56,37 +56,37 @@ Index 67, ID 1143 Length: 72 bytes
 Index 69, ID 1145 Length: 171 bytes    "The footprints seem to be human, at least"
 Index 70, ID 1146 Length: 128 bytes    "It is broken, and beyond repair"
 Index 71, ID 1147 Length: 257 bytes    Scale
-Index 72, ID 1148 Length: 400 bytes
-Index 75, ID 114B Length: 350 bytes
-Index 76, ID 114C Length: 356 bytes
+Index 72, ID 1148 Length: 400 bytes    Dice
+Index 75, ID 114B Length: 350 bytes    Rope
+Index 76, ID 114C Length: 356 bytes    Rock outcropping
 Index 77, ID 114D Length: 79 bytes
-Index 80, ID 1150 Length: 354 bytes
-Index 83, ID 1153 Length: 265 bytes
-Index 84, ID 1154 Length: 281 bytes
-Index 85, ID 1155 Length: 388 bytes
-Index 86, ID 1156 Length: 344 bytes
-Index 87, ID 1157 Length: 935 bytes
-Index 89, ID 1159 Length: 532 bytes
-Index 92, ID 115C Length: 148 bytes
-Index 93, ID 115D Length: 32 bytes
-Index 96, ID 1160 Length: 106 bytes
-Index 97, ID 1161 Length: 127 bytes
-Index 98, ID 1162 Length: 56 bytes
-Index 99, ID 1163 Length: 471 bytes
-Index 100, ID 1164 Length: 123 bytes
-Index 101, ID 1165 Length: 316 bytes
+Index 80, ID 1150 Length: 354 bytes    Spore-bearing moss
+Index 83, ID 1153 Length: 265 bytes    Fur cloak
+Index 84, ID 1154 Length: 281 bytes    Belt of strength
+Index 85, ID 1155 Length: 388 bytes    Gauntlets
+Index 86, ID 1156 Length: 344 bytes    Wooden boards
+Index 87, ID 1157 Length: 935 bytes    Magic staff
+Index 89, ID 1159 Length: 532 bytes    Tree of life?
+Index 92, ID 115C Length: 148 bytes    Gecko
+Index 93, ID 115D Length: 32 bytes    
+Index 96, ID 1160 Length: 106 bytes    Poison trap 
+Index 97, ID 1161 Length: 127 bytes    Blast trap
+Index 98, ID 1162 Length: 56 bytes     "Click!"
+Index 99, ID 1163 Length: 471 bytes    
+Index 100, ID 1164 Length: 123 bytes   Illusionary wall
+Index 101, ID 1165 Length: 316 bytes   Tripwire
 Index 112, ID 1170 Length: 44 bytes
 Index 116, ID 1174 Length: 662 bytes    Strange Rod
-Index 117, ID 1175 Length: 1097 bytes
-Index 118, ID 1176 Length: 126 bytes
-Index 119, ID 1177 Length: 160 bytes
-Index 120, ID 1178 Length: 275 bytes
-Index 122, ID 117A Length: 272 bytes
-Index 127, ID 117F Length: 305 bytes
-Index 131, ID 1183 Length: 28 bytes
+Index 117, ID 1175 Length: 1097 bytes   Strange Device
+Index 118, ID 1176 Length: 126 bytes    "Quite an impressive looking helmet" - Mystic Helm?
+Index 119, ID 1177 Length: 160 bytes    Mystic armor?
+Index 120, ID 1178 Length: 275 bytes    "That's an odd weapon - seems to be like a sword, but without an edge."
+Index 122, ID 117A Length: 272 bytes    Automap
+Index 127, ID 117F Length: 305 bytes    Bust 
+Index 131, ID 1183 Length: 28 bytes     
 Index 134, ID 1186 Length: 82 bytes
-Index 135, ID 1187 Length: 353 bytes
+Index 135, ID 1187 Length: 353 bytes    Odd helm
 Index 136, ID 1188 Length: 43 bytes
-Index 138, ID 118A Length: 494 bytes
-Index 139, ID 118B Length: 259 bytes
+Index 138, ID 118A Length: 494 bytes    Ungent
+Index 139, ID 118B Length: 259 bytes    Loose rocks
 }}}
