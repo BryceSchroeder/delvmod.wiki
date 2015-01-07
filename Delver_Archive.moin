@@ -11,7 +11,7 @@ Delver Archives are used by Cythera for the [[Cythera Data]] file itself, patche
 In 2014, [[Bryce]] wrote [[Narthex]], a python-based tool for examining Delver Archives.
 
 == Concepts ==
-The file is segmented into numerous parts we call here "resources." A resource might represent something like an AI script or a sound effect. Resources can be retrieved from the archive by Cythera using a 16-bit (i.e. short int) number which we will term a "resource ID," or "resid", the existence of which is inferred by analogy with the Mac OS Resource Manager and from other evidence.
+The file is segmented into numerous parts we call here "resources." A resource might represent something like an AI script or a sound effect. Resources can be retrieved from the archive by Cythera using a 16-bit (i.e. short int) number which we will term a "resource ID," or "resid", the existence of which is inferred by analogy with the Mac OS Resource Manager and [[Cythera Data Subindex 0|from other evidence]].
 
 The data within the archive is sometimes encrypted, but the Delver Archive format itself is technically encryption-agnostic - there does not appear to be anything marking particular resources as being encrypted. Presumably, the Cythera executable simply knows which resources, or more probably which types of resources, are always encrypted. Fortunately, the encryption status of almost all resources can be reliably inferred by examination of their information entropy.
 
