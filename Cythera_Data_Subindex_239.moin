@@ -2,12 +2,15 @@ These resources are very heterogeneous and low-entropy. Their purpose, if indeed
 
 [[Narthex]] used to become confused by some of these resources, thinking they are encrypted when they are in fact not. This is because their resource IDs lead to a degenerate case of the random number generator, causing all bytes 00 to be converted to the same value. Namely: F004, F00C, F014. Thus the entropy doesn't appear to change and Narthex defaults to guessing (wrongly) it is encrypted.
 
+Resource [[F004]] has its own article.
+
+
 {{{
  ---- SUBINDEX 239 ---- 
 Index 0, ID F000 Length: 2048 bytes
 Index 1, ID F001 Length: 66 bytes
 Index 2, ID F002 Length: 32768 bytes
-Index 4, ID F004 Length: 5786 bytes
+Index 4, ID F004 Length: 5786 bytes      Contains object names
 Index 5, ID F005 Length: 16 bytes
 Index 7, ID F007 Length: 167 bytes
 Index 8, ID F008 Length: 2048 bytes
