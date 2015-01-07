@@ -182,6 +182,9 @@ variables related to the hero/ine are located around 92e
 
 === Selax's expanded zone list ===
 
+One fairly obvious observation is that these zones are denesely packed, not corresponding to any resource IDs. 
+They are probably indices into a table including a zone ID and coordinates. Zone IDs are thought to be two-byte integers (i.e. short), but it is not known if the Zone ID is the same as the Resource ID containing data describing that zone.
+
 {{{
 01: LKH Summoning triangle (logical!)
 02: Outside LKH
