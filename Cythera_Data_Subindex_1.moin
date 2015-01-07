@@ -1,4 +1,4 @@
 This contains lists of globals. Some of them are referred to in the singleton resource of [[Cythera Data Subindex 0]]:
 ||0200||gTileNames||
 ||0201||gCharNames||
-||0202||gSigns|| 
+||0202||gSigns||
