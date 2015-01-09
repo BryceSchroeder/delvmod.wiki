@@ -48,3 +48,8 @@ Index 39, ID 8027 Length: 8480 bytes        Tree of Life, 64x64, some "roof" dat
 Index 40, ID 8028 Length: 8224 bytes        Omen's test, 64x64, 
 Index 41, ID 8029 Length: 1568 bytes        Harpy cave aboveground, 32x24
 }}}
+
+
+This is strictly a quick hack, you will have to examine the source to figure out how it works...
+
+{{attachment:mapview.py}}
