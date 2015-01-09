@@ -3,18 +3,17 @@ Probably contains [[Cythera Map|maps]].
 8001 is the main map:
 {{attachment:8001.png}}
 
-
 {{{
  ---- SUBINDEX 127 ---- 
 Index 0, ID 8000 Length: 2080 bytes
-Index 1, ID 8001 Length: 131104 bytes
-Index 2, ID 8002 Length: 10272 bytes
-Index 3, ID 8003 Length: 8224 bytes
-Index 4, ID 8004 Length: 2080 bytes
-Index 5, ID 8005 Length: 160 bytes
-Index 6, ID 8006 Length: 11552 bytes
-Index 7, ID 8007 Length: 2080 bytes
-Index 8, ID 8008 Length: 45856 bytes
+Index 1, ID 8001 Length: 131104 bytes       Main map, 256 x 256, no roofs
+Index 2, ID 8002 Length: 10272 bytes        Odemia, 64x64, has roofs
+Index 3, ID 8003 Length: 8224 bytes         Land King Hall, 64x64
+Index 4, ID 8004 Length: 2080 bytes         Abandoned farmhouse, 32x32
+Index 5, ID 8005 Length: 160 bytes          Farmhouse cellar, 8x8
+Index 6, ID 8006 Length: 11552 bytes        Catamarca, 64x64. Has roofs.
+Index 7, ID 8007 Length: 2080 bytes         Catamarca underground?, 32x32
+Index 8, ID 8008 Length: 45856 bytes        Cademia, 128x128, roofs, unusual header format
 Index 9, ID 8009 Length: 32800 bytes
 Index 10, ID 800A Length: 2080 bytes
 Index 11, ID 800B Length: 8352 bytes
