@@ -1,6 +1,8 @@
 Contains short binary data with names of regions ("Odemia", "Omen's Test" and "Below Cademia" in the same resource, "Mountains")
 All encrypted, mostly quite short, although their length varies.
 
+They may be some sort of script that runs when entering a new zone.
+
 {{{
  ---- SUBINDEX 19 ---- 
 Index 0, ID 1400 Length: 51 bytes
