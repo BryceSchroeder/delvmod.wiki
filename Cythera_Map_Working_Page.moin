@@ -5,3 +5,20 @@ Entry points we have:
  * The game itself
  * List of names for things in [[F004]], which include many names for tiles, e.g. "grass", "farmland"
  * The presumptive map resources, in [[Cythera Data Subindex 127]]
+ * List of zone names in [[Cythera Data Subindex 19]] and [[Cythera Data Subindex 20]] and other metadata
+
+We have reason to believe that the game has "zones" which are identified by an ID. Yet, save file editing has also told us that objects which move the player from one area to another (e.g. stairs) identify the area by means of a one-byte index. This is probably an index and not an ID, as all indicies from 0x01-0xBE inclusive are valid and every one after that is invalid.
+
+We would like to find the chain of resources to completely associate associate a subindex 19/20 entry with a name, and ideally figure out how the location indices in save files / objects correspond to them...
+
+The subindex 19/20 entries may be scripts that run when a new zone is entered, judging by 1424.
+
+||Resid||String found therein||
+||1422||Caves||
+||1423||Caves||
+||1424||As you approach the building, it shimmers and then fades||Stronghold||
+||1425||Cythera||
+||1426||Bridge||
+||1427||Mountains||
+||1428||Below Cademia||Omen's Test||
+||1429||Mountains||
