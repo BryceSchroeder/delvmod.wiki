@@ -14,6 +14,40 @@ We would like to find the chain of resources to completely associate associate a
 The subindex 19/20 entries may be scripts that run when a new zone is entered, judging by 1424.
 
 ||Resid||String found therein||
+||1400||Map||
+||1401||Cythera||(Note, this resource is very large)||
+||1402||Odemia||
+||1403||Land King Hall||
+||1404||Abandoned Farmhouse||
+||1405||Cellar||
+||1406||Catamarca||
+||1407||Underground||
+||1408||Cademia||
+||1409||Underground||
+||140A||Ruins||
+||140B||Ruins||
+||140C||Pnyx||
+||140D||Kosha||
+||140E||Pnyx||
+||140F||Iron Mine||
+||1410||Volcano||
+||1411||Charax House||Small House||
+||1412||Vineyard||
+||1413||Hall of Truth||
+||1414||Vineyard||
+||1415||Sewers||
+||1416||Farm||
+||1417||Kosha Grotto||
+||1418||Mining Camp||
+||1419||Tomb||
+||141A||Temple||
+||141B||Cove||
+||141C||Below Cademia||
+||141D||Ruined City||
+||141E||Ruined City||
+||141F||Stronghold||
+||1420||Encampment||
+||1421||Dungeon||
 ||1422||Caves||
 ||1423||Caves||
 ||1424||As you approach the building, it shimmers and then fades||Stronghold||
@@ -22,3 +56,8 @@ The subindex 19/20 entries may be scripts that run when a new zone is entered, j
 ||1427||Mountains||
 ||1428||Below Cademia||Omen's Test||
 ||1429||Mountains||
+
+||Resid||String||
+||1500||Underground City||
+||1501||Crypts||
+||1502||Cave||
