@@ -12,6 +12,7 @@ We have reason to believe that the game has "zones" which are identified by an I
 We would like to find the chain of resources to completely associate associate a subindex 19/20 entry with a name, and ideally figure out how the location indices in save files / objects correspond to them...
 
 The subindex 19/20 entries may be scripts that run when a new zone is entered, judging by 1424.
+Certainly they seem to contain at least one 81 ... 40 Script Type.
 
 ||Resid||String found therein||
 ||1400||Map||
@@ -61,3 +62,24 @@ The subindex 19/20 entries may be scripts that run when a new zone is entered, j
 ||1500||Underground City||
 ||1501||Crypts||
 ||1502||Cave||
+
+
+{{{
+resid 1416
+
+Is the offset to the byte following the end of the script:
+00 1D
+
+Seems to be a script:
+81 01 00 ... Farm 00 ... 8B 41 00 40
+
+Offset 1D:
+A0 03   50 00   FF FF
+00 24   50 00   FF FF
+
+66 66
+94 16
+00 02
+00 14
+
+}}}
