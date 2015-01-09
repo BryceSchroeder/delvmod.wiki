@@ -39,3 +39,5 @@ The rock outcropping is located at 16,11. (Iinitially. Objects in general can be
 00 7F is the index into the table referenced by zone-changing-objects, as determined by [[Cythera Save File Hacks|editing saved games]].
 
 The other eight bytes are probably additional parameters of the object, for objects that have them.
+
+{{attachment:8008.bin.png}}
