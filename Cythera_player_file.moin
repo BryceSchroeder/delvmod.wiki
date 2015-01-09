@@ -1,5 +1,7 @@
 Cythera's player files hold information about the dynamic state of the game world, including the situation of the player character and party. These files are a [[Delver Archive]] and can be examined with [[Narthex]], but their examination and modification by players far predates the successful interpretation of [[Cythera Data]].
 
+Long before the successful interpretation of Delver Archives, saved games (i.e. player files) were edited with methods described as [[Cythera Save File Hacking]] by players.
+
 == Contents ==
  * [[Player File Subindex   2]] - Contains 
  * [[Player File Subindex   3]] - Contains 
