@@ -32,7 +32,7 @@ The significance of 00 01 00 0B is not known. Not all entries appear to follow t
 01 4C is the object resource that has scripts for this object. 114C (i.e. 0x1000 + 0x014C) is the Rock Outcropping.
 This field appears to be a densely packed structure, it's probably (bletch) 12 bits...
 
-The rock outcropping is located at 15,11 (i.e. 0x0F,0x0B), or 16,12 in one-based coordinates. This information appears to be noticably absent from the 8129 resource. Probably this is because objects can be hauled all over the place by the player. But where are the initial coordinates (and map) to be found?
+The rock outcropping is located at 16,11 (i.e. 0x10,0x0B), or 17,12 in one-based coordinates. This information appears to be noticably absent from the 8129 resource. Probably this is because objects can be hauled all over the place by the player. But where are the initial coordinates (and map) to be found?
 
 00 7F is the index into the table referenced by zone-changing-objects, as determined by [[Cythera Save File Hacks|editing saved games]].
 
