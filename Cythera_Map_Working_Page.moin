@@ -91,5 +91,5 @@ A0 03   50 00   FF FF
 
 === Map Entry Points ===
 ||Map||Entrypoints||
-||8022 Harpy Cave||32,32||
-||8029 Harpy Cave Aboveground||22,8 (from worldmap) ||16,10 (from cave)||
+||8022 Harpy Cave||32,32 from 8029||
+||8029 Harpy Cave Aboveground||22,8 (from worldmap 8001) ||16,10 (from cave 8022)||
