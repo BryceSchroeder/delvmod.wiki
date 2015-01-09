@@ -1,3 +1,5 @@
+See [[Cythera Map Working Page]]
+
 Starts with two short integers, probably the dimensions of the map, e.g resource 8026:
 
 {{{
