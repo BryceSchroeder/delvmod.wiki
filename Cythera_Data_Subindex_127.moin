@@ -1,6 +1,7 @@
 Probably contains [[Cythera Map|maps]].
 
-Perhaps the very large one 8001 is the main map. It does seem to have some 0x200 byte symmetry...
+8001 is the main map. 
+
 
 {{{
  ---- SUBINDEX 127 ---- 
