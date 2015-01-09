@@ -1,0 +1,25 @@
+Seems to contain lists of objects in maps of the corresponding index.
+E.g. Object List 8129 is associated with Map 8029.
+
+These are 16-byte records. They probably initialize props on the map.
+
+Note that, per gandreas, altering these records should only affect creating a new game. Indeed, the [[Cythera Player File]] appears to contain resources of this type (81xx) although the IDs are slightly sparse.
+
+Taking an example from 8129, Harpy Cave above ground.
+
+There are 29 records, [0..28]. The file contains no indication of the number of records, nor does the 80xx resource, so the number of records is probably inferred from the length of the 81xx resource. 
+
+The 27th (0 based indexing) entry:
+{{{
+00 01  00 0B      01 4C      00 7F      00 00  00 00  00 00  00 00
+}}}
+
+The significance of 00 01 00 0B is not known. Not all entries appear to follow this scheme, refering to object types that don't exist; much more work needs to be done.
+
+01 4C is the object resource that has scripts for this object. 114C (i.e. 0x1000 + 0x014C) is the Rock Outcropping.
+
+The rock outcropping is located at 15,11. This information appears to be noticably absent from the 8129 resource. Probably this is because objects can be hauled all over the place by the player. But where are the initial coordinates (and map) to be found?
+
+00 7F is the index into the table referenced by zone-changing-objects, as determined by [[Cythera Save File Hacks|editing saved games]].
+
+The other eight bytes are probably additional parameters of the object, for objects that have them.
