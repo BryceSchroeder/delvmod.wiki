@@ -1,0 +1,7 @@
+Interpreting the map data...
+
+Entry points we have:
+ * [[Delver editor stamp]], we have several examples with human-readable names.
+ * The game itself
+ * List of names for things in [[F004]], which include many names for tiles, e.g. "grass", "farmland"
+ * The presumptive map resources, in [[Cythera Data Subindex 127]]
