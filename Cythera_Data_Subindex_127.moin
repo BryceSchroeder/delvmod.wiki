@@ -5,7 +5,7 @@ Probably contains [[Cythera Map|maps]].
 
 {{{
  ---- SUBINDEX 127 ---- 
-Index 0, ID 8000 Length: 2080 bytes         Unrecognizable, 32x32 possibly
+Index 0, ID 8000 Length: 2080 bytes         Unrecognizable, 32x32 possibly. Res 1400 calls it "Map"
 Index 1, ID 8001 Length: 131104 bytes       Main map, 256 x 256, no roofs
 Index 2, ID 8002 Length: 10272 bytes        Odemia, 64x64, has roofs
 Index 3, ID 8003 Length: 8224 bytes         Land King Hall, 64x64
