@@ -82,7 +82,16 @@ available. There does not appear to be complete redundancy with respect to roofs
 
 00A:04->05: Caused a mangled building to appear offmap directly to the right of the trellis (displacement: +4 X from the top-left trellis corner) Bit fields suspected :(
 
+00B:04->05: Caused a mangled building to appear directly below (+4 Y) the house off the map. Its dimensions are 7wide,4 high.
+00B:04->03: No effect visible.
 
+It does not seem like the information to retrieve the roof geometries and positions is encoded here. Or it is encoded strangely in bitfields. 
+
+00A-00B might set up a grid/multiplier but why 00B:04->03 had no effect is not well-explained by this hypothesis
+Also, we can't explain with this why there are no roof coordinates, or how roofs might be separated...
+
+Discovered:
+Roofs are props, despite the data for them being in the map. The coordinates of the lower right corner of the roof are in 81xx resource records with 44 in the first byte.
 
 }}}
 
