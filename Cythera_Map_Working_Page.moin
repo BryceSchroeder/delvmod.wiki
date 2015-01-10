@@ -41,8 +41,50 @@ Ruffian encampment:
 Perhaps the visiblity regions are manual? 
 
 Perhaps roofs are defined more programmatically than expected? (If so, why would Charax' house have so much data? It should only need like 12 bytes)
+
+
+Update:
+The reason there is twice as much data as apparently needed is that the roof can be two layers (the bottom layer goes over the walls/ground tiles.) They seem to be offset by 1, or else the rows are out of order.
+
 }}}
 
+{{{
+8011  | 00F6 - red ground. 0034 - grass. 000D - ocean.| 010D brick wall 
+
+020: 0: 1? (or 0), bottom layer, first tile
+030: 0: 2 (or 1) bottom layer, first tile
+040: 0: 3 top layer, first tile
+050: 0: top layer first tile
+060: 0: 6, top layer
+070: 0: -3 top layer, first tile
+080: 0 : -2 top layer
+090: 0: 8 top layer,
+0A0: 0: 0 top layer (first tile with visible roof)
+0B0: 0: 1 top layer
+0C0: 0: 2 top layer
+0D0: 0: 3 top layer !!
+0E0: 0: 4 top layer !!
+0F0: 0: 5 top layer !!
+100: 0: 6 top layer !!
+110: 0: 7 top layer (second to last)
+
+This does not seem to be a straightforward 2-layer structure and it contains redundant information...
+
+00 10 00 10   00 00   00 02 00 02   04 04   00 4A 00 4A 00 4A 00 4A   00 00 00 00   00 00 00 00   00 00 00 00
+
+Changing 00D:4A->00D:4B Changes the font on the "do you want to save before quitting" dialog. wut. Maybe it is a reference to a script that happened to do that as a side effect.
+
+007:02->00: The ground files are all replaced, often with things that are not ground tiles (e.g. characters, monsters, axes)
+Props and roof are intact, roof behaves correctly and is in the right case. (as does the terellis). If this were a straightforward case of incorrect data (i.e. the now-unexpected roof data) appearing, why it does not appear as roof tiles on the ground is unclear - maybe there is an offset of one byte now...
+
+009:02->00: Pretty much the expected results, the roofs now appear on the ground, everything is shifted over. Cythera seems to have no problems plotting tiles outside the specified map boundries, and propagates the top tile to the edge of visibility if none are
+available. There does not appear to be complete redundancy with respect to roofs.
+
+00A:04->05: Caused a mangled building to appear offmap directly to the right of the trellis (displacement: +4 X from the top-left trellis corner) Bit fields suspected :(
+
+
+
+}}}
 
 
 Entry points we have:
