@@ -1,5 +1,36 @@
 Interpreting the map data...
 
+Notes
+{{{
+Header, Charax house:
+00 10 00 10   00 00   00 02 00 02   04 04   00 4A 00 4A 00 4A 00 4A   00 00 00 00   00 00 00 00   00 00 00 00
+                    
+02 might represent the number of roofs, or rather twice the number of roofs?
+
+Header, Harpy cave aboveground:
+00 20 00 18   00 00   00 00 00 00   08 08   00 7E 00 7E 00 7E 00 7E   00 00 00 00   00 00 00 00   00 00 00 00
+
+Kosha header, roofs: (5)
+00 40 00 40   00 00   00 24 00 24   04 04   00 21 00 21 00 21 00 21   00 00 00 00   00 00 00 00   00 00 00 00
+
+Probably 2x the number of square roof segments. How are they linked?
+
+Southland vineyard header (8014):
+00 40 00 20   00 00   00 03 00 03   08 04   00 50 00 50 00 50 00 50   00 00 00 00   00 00 00 00   00 00 00 00
+This has one roof, with 2 sqare regions. Although maybe the grape trellace is a third roof?
+Two disappearing stone roofs, one nondisappearing trellis
+
+North shore vineyard header:
+00 40 00 20   00 00   00 03 00 03   08 04   00 50 00 50 00 50 00 50   00 00 00 00   00 00 00 00   00 00 00 00
+Two trellises, three square terraces 
+
+
+
+
+}}}
+
+
+
 Entry points we have:
  * [[Delver editor stamp]], we have several examples with human-readable names.
  * The game itself
