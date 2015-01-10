@@ -93,6 +93,15 @@ Also, we can't explain with this why there are no roof coordinates, or how roofs
 Discovered:
 Roofs are props, despite the data for them being in the map. The coordinates of the lower right corner of the roof are in 81xx resource records with 44 in the first byte.
 
+Remaining unresolved: segmentation of roofs.
+Visually, they appear all segmented as 8-tile strips, even in say Cademia. Roofs also contain lots of 00 00 (empty) bytes. It's possible that all roof blocks are the same size, and if a roof is larger than that, it is made with multiple roof blocks - but they would have to be linked somehow since large roofs do not disappear only in 8x8 (say) blocks as one walks around...
+Conjecture
+44 xxx yyy aa bb. aa = index of roof segment. bb = roof group id (disappear or appear together)
+
+Looks like there's often just one roof entry per large building in Cademia, but some of the largest buildings have multiple roofs.
+Perhaps the scope of what are classified as roof entries needs to be expanded. Some roofed buildings don't have any u1=~44 visible.
+
+
 }}}
 
 
