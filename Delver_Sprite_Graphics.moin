@@ -5,7 +5,7 @@ This is probably consisting of a bytestream mixing commands and data. The exampl
 It seems likely that the graphics are decompressed when the game loads, rather than when they are used.
 
 The following facts have been determined:
-It consists of a stream of commands and literal pixels. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence. Absolute positioning may be used to advance the 'cursor' in a new line. (X only or X and Y?) It is unclear at this point if the border of objects with black borders is encoded as dark pixels or if it is implicit, but latter seems more likely, as the borders and content pixels seem strangely independent during mutation experiments.
+It consists of a stream of commands and literal pixels. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence, and they can be recalled in multiple directions. (e.g. a sequence that appears horizontally can later appear vertically, or at least 8E33 appears to suggest this.) Absolute positioning may be used to advance the 'cursor' in a new line. (X only or X and Y?) It is unclear at this point if the border of objects with black borders is encoded as dark pixels or if it is implicit, but latter seems more likely, as the borders and content pixels seem strangely independent during mutation experiments.
 
 
 
