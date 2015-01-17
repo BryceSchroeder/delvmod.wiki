@@ -1,12 +1,11 @@
 [[Cythera Graphics Working Page]]
 
-This is probably consisting of a bytestream mixing commands and data. The examples found in subindex 141 of [[Cythera Data]] do not appear to be encrypted with the regular [[Delver Archive]] encryption, just compressed. Aaron (ferazel_09) suggested a possible connection with the PICT format, and there do seem to be some resemblances.
+This is probably consisting of a bytestream mixing commands and data. The examples found in subindex 141 of [[Cythera Data]] do not appear to be encrypted with the regular [[Delver Archive]] encryption, just compressed.
 
-It seems likely that the graphics are decompressed when the game loads, rather than when they are used.
+It seems likely that the graphics are decompressed when the game loads, rather than when they are used - probably immediately before tiles are composited.
 
 The following facts have been determined:
-It consists of a stream of commands and literal pixels. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence, and they can be recalled in multiple directions. (e.g. a sequence that appears horizontally can later appear vertically, or at least 8E33 appears to suggest this - the alternative would be that some 32x32 tiles are rotated before use, and not used at all unrotated.) Absolute positioning may be used to advance the 'cursor' in a new line. (X only or X and Y?) It is unclear at this point if the border of objects with black borders is encoded as dark pixels or if it is implicit, but latter seems more likely, as the borders and content pixels seem strangely independent during mutation experiments.
-
+It consists of a stream of commands and literal pixels. Pixels are drawn left-to-right, top-to-bottom, in general. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence, and either they can be recalled in multiple directions, or rotation is applied to 32x32 tiles to facilitate better compression (see 8E33.) Border positions and content pixels seem strangely independent during mutation experiments, but it remains unclear why, if there are facilities for absolute repositioning of the cursor, there are so many low-entropy sequences which seem to serve only to advance the cursor position.
 
 
 The resource often begins with F0.
