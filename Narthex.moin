@@ -4,5 +4,6 @@ Update history:
  * 19 Dec 2014: Narthex has been used to execute [[Cythera Modding Progress|simple modifications]] to Cythera.
  * 7 Jan 2015: Fixed a bug causing inappropriate decryption of certain resources in subindex 239.
  * 9 Jan 2015: Fixed an analogous bug with respect subindex 127, resource IDs ending with binary 0b000.
+ * 21 Jan 2015: I am working on "Narthex in a browser" for people who don't want to try to run python scripts.
 
 {{attachment:narthex.py}}
