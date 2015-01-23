@@ -7,6 +7,7 @@ It seems likely that the graphics are decompressed when the game loads, rather t
 The following facts have been determined:
 It consists of a stream of commands and literal pixels. Pixels are drawn left-to-right, top-to-bottom, in general. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence, and either they can be recalled in multiple directions, or rotation is applied to 32x32 tiles to facilitate better compression (see 8E33.) Border positions and content pixels seem strangely independent during mutation experiments, but it remains unclear why, if there are facilities for absolute repositioning of the cursor, there are so many low-entropy sequences which seem to serve only to advance the cursor position.
 
+It seems probable that each resources represents 16 32x32 tiles, organized as a 128 pixel / 4 tile wide, 128 pixel / 4 tile high image.
 
 The resource often begins with F0.
 The pattern 1F 00 80 is often seen in the bytestream.
