@@ -45,3 +45,6 @@ The other eight bytes are probably additional parameters of the object, for obje
 
 Object viewer (strictly a quick hack, sorry):
 {{attachment:objectsview.py}}
+
+Open question: gandreas says: "* Everything is loosely locked to the same grid that U6 would have (which in Cythera is 32 pixels), as oppposed to U7 which is four times finer (though there is a "subgrid" of 8 pixels that objects can be aligned to)."
+This seems to imply some kind of object alignment, but nothing of it appears here. Perhaps it relates to animation?
