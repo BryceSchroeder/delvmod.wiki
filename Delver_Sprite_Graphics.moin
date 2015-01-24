@@ -10,10 +10,10 @@ It consists of a stream of commands and literal pixels. Pixels are drawn left-to
 It seems probable that each resources represents 16 32x32 tiles, organized as a 32 pixel / 1 tile wide, 512 pixel / 16 tile high image. (The earlier 128x128 theory was falsified by experiments with 8E22.)
 
 The parser begins expecting an opcode. Known opcodes (names provisional):
-||Opcode||Name||Meaning||
-||0xCn||Extended Data|| (n+1)*4 bytes of image data follow, 1 byte per pixel ||
+||Opcode||Name||Meaning||Notes||
+||0xCn||Extended Data|| (n+1)*4 bytes of image data follow, 1 byte per pixel || ||
 ||0xF0 nn bb||Extended Run|| Repeat pixel bb nn+3 times. (E.g. 0xF001FF would make a run of 4 black pixels)||It is probable that there are bitflags in the first byte, as yet uninvestigated.||
-||0xEn bb||Short Run|| Repeat pixel bb n+3 times.|| 
+||0xEn bb||Short Run|| Repeat pixel bb n+3 times.|| ||
 
 
 
