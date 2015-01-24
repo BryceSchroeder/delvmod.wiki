@@ -15,6 +15,8 @@ The parser begins expecting an opcode. Known opcodes (names provisional):
 ||0xFF||Terminate||Signifies the end of the opcode stream||Always seen at the end of resources. ||
 ||0xF0 nn bb||Extended Run|| Repeat pixel bb nn+3 times. (E.g. 0xF001FF would make a run of 4 black pixels)||It is probable that there are bitflags in the first byte, as yet uninvestigated.||
 ||0xEn bb||Short Run|| Repeat pixel bb n+3 times.|| ||
+||0x80 nn 0f [f literal bytes] || Other Run || Followed by f bytes of literal data, the last of which will be repeated nn+3 times. (for a total of nn+4)|| What differentiates it from 0xF0 ... ?||
+||0xA0 ?? 0f [f literal data bytes]|| Unknown || ||
 
 
 
