@@ -1,12 +1,10 @@
-Unknown purpose. Appears to end with 0xFF but it is not a terminator, as some resources include it in the body, e.g. 885E.
-
-Sometimes the entropy is very low, and it contains many repeats of the sequence '''BF 1F 00''', remenescent of the tile graphics format.
+Character portraits. Viewable with [[LinearBee]] with slight modifications. (Attached to this page).
 
 {{{
  ---- SUBINDEX 135 ---- 
-Index 0, ID 8800 Length: 1482 bytes
-Index 1, ID 8801 Length: 3155 bytes
-Index 2, ID 8802 Length: 2876 bytes
+Index 0, ID 8800 Length: 1482 bytes Alaric
+Index 1, ID 8801 Length: 3155 bytes Magpie
+Index 2, ID 8802 Length: 2876 bytes Hadrian
 Index 3, ID 8803 Length: 3126 bytes
 Index 4, ID 8804 Length: 3182 bytes
 Index 5, ID 8805 Length: 3332 bytes
