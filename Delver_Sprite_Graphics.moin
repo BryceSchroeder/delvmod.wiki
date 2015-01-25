@@ -1,3 +1,6 @@
+Breaking news: Delver Sprite Graphics have been decyphered, possibly completely. A tool for reading them and converting to other image formats, [[LinearBee]], is available. GIMP-based tools for editing them are on the table, but will probably be a while. The documentation below is, if not uniformly inaccurate, laboring under the false impression that there are way more opcodes than turned out to be the case. Revised docs to follow.
+
+
 [[Cythera Graphics Working Page]]
 
 This is a bytestream of op-codes and their operands (i.e. literal pixels). The examples found in subindex 141 of [[Cythera Data]] are not encrypted with the regular [[Delver Archive]] encryption, just compressed. It seems likely that the graphics are decompressed when the game loads, rather than when they are used - probably immediately before tiles are composited.
