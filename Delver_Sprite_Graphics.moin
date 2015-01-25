@@ -1,8 +1,10 @@
 [[Cythera Graphics Working Page]]
 
-This is probably consisting of a bytestream mixing commands and data. The examples found in subindex 141 of [[Cythera Data]] do not appear to be encrypted with the regular [[Delver Archive]] encryption, just compressed.
+This is a bytestream of op-codes and their operands (i.e. literal pixels). The examples found in subindex 141 of [[Cythera Data]] are not encrypted with the regular [[Delver Archive]] encryption, just compressed. It seems likely that the graphics are decompressed when the game loads, rather than when they are used - probably immediately before tiles are composited.
 
-It seems likely that the graphics are decompressed when the game loads, rather than when they are used - probably immediately before tiles are composited.
+An aside by your editor: All of the subindex 141 resources take up 595852 bytes, whereas a PNG of all of Cythera's sprites in indexed color with maximum compression takes up 622571 bytes, a savings of... 4.3%. libpng has existed since 1995 and is licensed under a permissive license that would have allowed its inclusion in a closed-source game. If I sound bitter, it's because figuring out this graphics format has just eaten its fourth weekend with many details still to be addressed...
+
+
 
 The following facts have been determined:
 It consists of a stream of commands and literal pixels. Pixels are drawn left-to-right, top-to-bottom, in general. The primary mode of compression is callbacks to sequences that have already appeared. Data can be repeated in whole or only in part, i.e. you can recall less than the entire previous sequence, and either they can be recalled in multiple directions, or rotation is applied to 32x32 tiles to facilitate better compression (see 8E33.) Border positions and content pixels seem strangely independent during mutation experiments, but it remains unclear why, if there are facilities for absolute repositioning of the cursor, there are so many low-entropy sequences which seem to serve only to advance the cursor position.
