@@ -1,4 +1,4 @@
-Character portraits. Viewable with [[LinearBee]] with slight modifications. (Attached to this page).
+Character portraits. Viewable with [[LinearBee]] with slight modifications. (Attached to this page, at the bottom).
 
 {{{
  ---- SUBINDEX 135 ---- 
@@ -145,3 +145,6 @@ Index 248, ID 88F8 Length: 1514 bytes
 Index 249, ID 88F9 Length: 1514 bytes
 Index 250, ID 88FA Length: 1514 bytes
 }}}
+
+
+{{attachment:linearbee-portraits.py}}
