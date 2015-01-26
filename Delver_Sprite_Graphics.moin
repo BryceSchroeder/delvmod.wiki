@@ -17,7 +17,7 @@ Some resources have a four-byte header, namely those in [[Cythera Data Subindex 
 ||Y size in pixels||Two byte integer, big endian||
 
 ||||Implicit Sizes||
-||Type||||Width||Height||
+||Type||Width||Height||
 ||Sprite||32||512||
 ||Landscape||288||32||
 ||Portrait||64||64||
