@@ -95,3 +95,5 @@ e.g. 0xC0 is followed by four data bytes, 0xC2 is followed by 12 data bytes, and
 Stop executing graphics commands.
 
 === Unknown (0xDx, 0xF1-0xFE) ===
+
+What any of these commands do is not currently known. Most of them haven't been seen, and might simply be unimplemented, but 0xD2 and 0xD0 appear in the corpus. 0xD2 is followed by two parameter bytes, the others are assumed to be followed by one parameter byte, but it isn't known for sure.
