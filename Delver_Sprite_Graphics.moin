@@ -35,11 +35,18 @@ After reading the header (if applicable), initialize the drawing position cursor
 == List of Commands ==
 
 === Short Copy (0x00-0x7F) ===
-||||||||'''Copy (2-Byte form)'''||
-||||'''Byte 0'''||||'''Byte 1'''||
-||OPCODE||''Index''||''Index (High Bits)''||''Literals''||''Length''||
-||0b0||0bBBBBBBB||0bCCC||0bDD||0bFFF||
+||||||||||||'''Copy (2-Byte form)'''||
+||||'''Byte 0'''||||||'''Byte 1'''||'''0 or more bytes'''||
+||OPCODE||''Index''||''Index (High Bits)''||''Literals''||''Length''||DATA||
+||0b0||0bBBBBBBB||0bCCC||0bDD||0bFFF||8-bit Indexed Color Pixels||
 
+Draw ''Literals'' pixels to the image, if there are any. (Which advances the cursor.) 
+
+The index is 0bCCCBBBBBBBB. It can be calculated as Byte0 | (Byte1&0xE0)<<3.
+
+Starting from -1*(index+1), (where the cursor is 0, the previous pixel is -1, and so forth), copy a total ''Length''+3 pixels to the cursor. If there are less than ''Length''+3 pixels, the copied pixels are repeated to fill the required length.
+
+The maximum distance that can be copied from is -2049, but the short form's maximum copy length is only 10.
 
 === Long Copy (0x80-0xBF) ===
 
