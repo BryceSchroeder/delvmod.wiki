@@ -42,7 +42,7 @@ After reading the header (if applicable), initialize the drawing position cursor
 ||||'''Decoding Commands'''||
 ||Prefix||Command||
 ||0b1111111*||Terminate 0xFF||
-||0b11110***||Long Run 0xF0 (-0xFF]?)||
+||0b11110***||Long Run 0xF0||
 ||0b1110****||Short run [0xE0-0xEF]||
 ||0b1101****||Unknown [0xD0-0xDF]||
 ||0b1100****||Pixel Data [0xC0-0xCF]||
