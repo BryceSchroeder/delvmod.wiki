@@ -44,9 +44,12 @@ After reading the header (if applicable), initialize the drawing position cursor
 
 === Pixel Data (0xCX) ===
 ||||||'''Pixel Data'''||
-||||'''Byte 1'''||''' ''Length'' Bytes...'''||
+||||'''Byte 1'''||''' 4 or more bytes...'''||
 ||OPCODE||''Length''||DATA||
 ||0b1100||0bBBBB||8-bit Indexed Color Pixels||
+
+If ''Length'' is greater than 10, the number of data bytes following is ''Length'' - 6. Otherwise, it is (''Length''+1)*4,
+e.g. 0xC0 is followed by four data bytes, 0xC2 is followed by 12 data bytes, and 0xCB is followed by five data bytes.
 
 === Terminate (0xFF) ===
 ||'''Terminate'''||
