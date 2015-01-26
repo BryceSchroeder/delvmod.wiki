@@ -48,8 +48,8 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex  27]] - Contains room descriptions, like 26.
  * [[Cythera Data Subindex  29]] - One resource, 1E20,  40 bytes, encrypted. Unknown purpose.
  * [[Cythera Data Subindex  47]] - Classic scripts of the [[81 ... 40 Script Type]], which seem to relate to actions on characters.
- * [[Cythera Data Subindex 127]] - Contains maps
- * [[Cythera Data Subindex 128]] - Contains low entropy data, highly varying size. 16 byte records. Perhaps relates to objects on maps. 
+ * [[Cythera Data Subindex 127]] - Contains maps (and roofs; each resource is paired with a subindex 128 resource)
+ * [[Cythera Data Subindex 128]] - Contains props (each resource paired with a subindex 127 resource) 
  * [[Cythera Data Subindex 131]] - Landscapes, as [[Delver Sprite Graphics|compressed graphics]]
  * [[Cythera Data Subindex 135]] - Character portraits, as [[Delver Sprite Graphics|compressed graphics]]
  * [[Cythera Data Subindex 137]] - Contains spell icons (simple, clut-indexed graphics)
