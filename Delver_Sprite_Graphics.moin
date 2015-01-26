@@ -23,3 +23,27 @@ Some resources have a four-byte header, namely those in [[Cythera Data Subindex 
 ||[[Cythera Data Subindex 141|Sprite or Tile]] (8Exx)||32||512||
 ||[[Cythera Data Subindex 131|Landscape]] (84xx) ||288||32||
 ||[[Cythera Data Subindex 135|Portrait]] (88xx) ||64||64||
+
+== Algorithm for Reading ==
+After reading the header (if applicable), initialize the drawing position cursor (hereafter, the cursor) to 0,0.
+
+ * Read one command (documented below) and any associated data bytes from the file.
+ * Execute the command.
+ * Repeat until reaching the termination command.
+
+
+== List of Commands ==
+
+=== Short Copy (0x00-0x7F) ===
+
+=== Long Copy (0x80-0xBF) ===
+
+=== Long Run (0xF0) ===
+
+=== Short Run (0xEx) ===
+
+=== Pixel Data (0xCx) ===
+
+=== Terminate (0xFF) ===
+
+=== Unknown (0xDx, 0xF1-0xFE) ===
