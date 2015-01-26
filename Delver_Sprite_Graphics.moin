@@ -43,7 +43,7 @@ After reading the header (if applicable), initialize the drawing position cursor
 === Short Run (0xEX) ===
 
 === Pixel Data (0xCX) ===
-||||'''Pixel Data'''||
+||||||'''Pixel Data'''||
 ||||'''Byte 1'''||''' ''Length'' Bytes...'''||
 ||OPCODE||''Length''||DATA||
 ||0b1100||0bBBBB||8-bit Indexed Color Pixels||
