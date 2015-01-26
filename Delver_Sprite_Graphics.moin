@@ -12,7 +12,8 @@ Note that although the decoded image has two dimensions - width and height - the
 == Header and Image Size ==
 Some resources have a four-byte header, namely those in [[Cythera Data Subindex 142]], which describes the size of the image. Other resources of this type do not have a header, and their size must be inferred from their type.
 
-||Optional Header||||
+||||Optional Header||
+||Field||Data Type||
 ||X size in pixels||Two byte integer, big endian||
 ||Y size in pixels||Two byte integer, big endian||
 
