@@ -37,8 +37,8 @@ After reading the header (if applicable), initialize the drawing position cursor
 === Short Copy (0x00-0x7F) ===
 ||||||||'''Copy (2-Byte form)'''||
 ||||'''Byte 0'''||||'''Byte 1'''||
-||OPCODE||''Index''||''Index (High Bits)''||''Length''||
-||0b0||0bBBBBBBB||0bCCCCCCCC||
+||OPCODE||''Index''||''Index (High Bits)''||''Literals''||''Length''||
+||0b0||0bBBBBBBB||0bCCC||0bDD||0bFFF||
 
 
 === Long Copy (0x80-0xBF) ===
