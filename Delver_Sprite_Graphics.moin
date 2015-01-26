@@ -39,6 +39,14 @@ After reading the header (if applicable), initialize the drawing position cursor
 === Long Copy (0x80-0xBF) ===
 
 === Long Run (0xF0) ===
+||||||||'''Run (3-Byte form)'''||
+||'''Byte 0'''||'''Byte 1'''||'''Byte 3'''||
+||OPCODE||''Length''||''Color''||
+||0b11110000||0bBBBBBBBB||0bCCCCCCCC||
+
+Draw ''Length''+3 pixels of color ''Color'' to the image. This can encode runs from 3 to 258 pixels of one color.
+
+It is not clear why it does ''not'' draw *''Length''+19 pixels, since presumably the Short Run (0xEX) could be used in any case where less than 19 pixels of the same color need to be drawn. But this is how it is.
 
 === Short Run (0xEX) ===
 ||||||'''Run (2-Byte form)'''||
@@ -46,7 +54,9 @@ After reading the header (if applicable), initialize the drawing position cursor
 ||OPCODE||''Length''||''Color''||
 ||0b1110||0bBBBB||0bCCCCCCCC||
 
-Draw ''Length''+3 pixels of color ''Color'' to the image.
+Draw ''Length''+3 pixels of color ''Color'' to the image. This can encode runs from 3 to 18 pixels of one color.
+
+For example 0xBE 0x00 would make a run of 17 pixels of transparency (Color 0x00).
 
 === Pixel Data (0xCX) ===
 ||||||'''Pixel Data'''||
