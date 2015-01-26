@@ -70,7 +70,7 @@ The maximum distance that can be copied from is -2048, but the short form's maxi
 
 === Long Copy (0x80-0xBF) ===
 ||||||||||||||||'''Run (3-Byte form)'''||
-||||'''Byte 0'''||||'''Byte 1'''||||'''Byte 3'''||'''0 or more bytes||
+||||'''Byte 0'''||||'''Byte 1'''||||'''Byte 2'''||'''0 or more bytes||
 ||OPCODE||''Index''||''Index (High bits)''||''Length''||''Index (Higher bits)''||''Literals''||DATA||
 ||0b10||0bAAAAAA||0bBBB||0bCCCCC||0bDDDDDD||0bEE||8-bit Indexed Color Pixels||
 
@@ -79,7 +79,7 @@ The maximum copy length is 34, and the maximum copy distance is 16384.
 
 === Long Run (0xF0-0xF7) ===
 ||||||||'''Run (3-Byte form)'''||
-||'''Byte 0'''||'''Byte 1'''||'''Byte 3'''||
+||'''Byte 0'''||'''Byte 1'''||'''Byte 2'''||
 ||OPCODE||''Length''||''Color''||
 ||0b11110000||0bBBBBBBBB||0bCCCCCCCC||
 
