@@ -39,6 +39,16 @@ After reading the header (if applicable), initialize the drawing position cursor
  * Execute the command.
  * Repeat until reaching the termination command.
 
+||||'''Decoding Commands'''||
+||Prefix||Command||
+||0b1111111*||Terminate 0xFF||
+||0b11110***||Long Run 0xF0 (-0xFF]?)||
+||0b111*****||Short run [0xE0-0xEF]||
+||0b110*****||Unknown [0xD0-0xDF]||
+||0b10******||Pixel Data [0xC0-0xCF]||
+||0b1*******||Long Copy [0x80-0xBF]||
+||0b0*******||Short Copy [0x00-0x7F]||
+
 
 == List of Commands ==
 
@@ -65,7 +75,7 @@ The maximum distance that can be copied from is -2048, but the short form's maxi
 Copy length is ''Length'' + 3. The index is -(0bDDDDDDBBBAAAAA + 1), same sematics as Short Copy, including for following literals if any there be.
 The maximum copy length is 34, and the maximum copy distance is 16384.
 
-=== Long Run (0xF0) ===
+=== Long Run (0xF0-0xF7) ===
 ||||||||'''Run (3-Byte form)'''||
 ||'''Byte 0'''||'''Byte 1'''||'''Byte 3'''||
 ||OPCODE||''Length''||''Color''||
@@ -74,6 +84,8 @@ The maximum copy length is 34, and the maximum copy distance is 16384.
 Draw ''Length''+3 pixels of color ''Color'' to the image. This can encode runs from 3 to 258 pixels of one color.
 
 It is not clear why it does ''not'' draw *''Length''+19 pixels, since presumably the Short Run (0xEX) could be used in any case where less than 19 pixels of the same color need to be drawn. But this is how it is.
+
+In the existing corpus of Cythera graphics, we only see Long Runs beginning with 0xF0, and thus, conservatively, the opcode is 0xF0. However, Opcodes from 0xF0 to 0xF7 seem to be interpreted as Long Run. The three extra bits do not appear to affect anything, though.
 
 === Short Run (0xEX) ===
 ||||||'''Run (2-Byte form)'''||
@@ -99,7 +111,7 @@ e.g. 0xC0 is followed by four data bytes, and 0xC2 is followed by 12 data bytes.
 ||OPCODE||
 ||0b11111111||
 
-Stop executing graphics commands.
+Stop executing graphics commands. The command used in the Cythera graphics is 0xFF, but 0xFE also seems to terminate the stream.
 
 === Unknown (0xDx, 0xF1-0xFE) ===
 
