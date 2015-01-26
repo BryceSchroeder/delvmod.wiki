@@ -41,10 +41,16 @@ After reading the header (if applicable), initialize the drawing position cursor
 === Long Run (0xF0) ===
 
 === Short Run (0xEX) ===
+||||||'''Run (2-Byte form)'''||
+||||'''Byte 0'''||'''Byte 1'''||
+||OPCODE||''Length''||COLOR||
+||0b1110||0bBBBB||0bCCCCCCCC||
+
+Draw ''Length''+3 pixels of color COLOR to the image.
 
 === Pixel Data (0xCX) ===
 ||||||'''Pixel Data'''||
-||||'''Byte 1'''||''' 4 or more bytes...'''||
+||||'''Byte 0'''||''' 4 or more bytes...'''||
 ||OPCODE||''Length''||DATA||
 ||0b1100||0bBBBB||8-bit Indexed Color Pixels||
 
@@ -53,7 +59,7 @@ e.g. 0xC0 is followed by four data bytes, 0xC2 is followed by 12 data bytes, and
 
 === Terminate (0xFF) ===
 ||'''Terminate'''||
-||'''Byte 1'''||
+||'''Byte 0'''||
 ||OPCODE||
 ||0b11111111||
 
