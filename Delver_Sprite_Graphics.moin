@@ -91,9 +91,8 @@ For example 0xBE 0x00 would make a run of 17 pixels of transparency (Color 0x00)
 ||OPCODE||''Length''||DATA||
 ||0b1100||0bBBBB||8-bit Indexed Color Pixels||
 
-If ''Length'' is greater than 10, the number of data bytes following is ''Length'' - 6. Otherwise, it is (''Length''+1)*4,
-e.g. 0xC0 is followed by four data bytes, 0xC2 is followed by 12 data bytes, and 0xCB is followed by five data bytes.
-
+The number of data bytes following is (''Length''+1)*4,
+e.g. 0xC0 is followed by four data bytes, and 0xC2 is followed by 12 data bytes.
 === Terminate (0xFF) ===
 ||'''Terminate'''||
 ||'''Byte 0'''||
