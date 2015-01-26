@@ -5,8 +5,11 @@ Archived notes and working theories: [[Cythera Graphics Working Page]]
 Cythera stores most of its graphics in a format which we call Delver Sprite Graphics (although perhaps "Delver Compressed Graphics" would be a better term). Unfortunately, a custom graphics format was employed, rather than a standard format like GIF or PNG. This was a curious choice, since libpng was available and permissively licensed in 1995. Yet, despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. It manages about a 4.3% savings over PNG. [[DelvEd]]'s compressor does not appear to produce optimal results, so in theory it could have had better compression performance. In any case, though, this amounts to less than 100 kB of absolute saved. 
 
 For the convenience of anyone undertaking to edit Delver Sprite Graphics in GIMP, here is a template with the correct indexed color map and grid for a sprite. 
-{{attachment:sprite_template.xcf}}
+{{attachment:sprite_template.xcf}} 
 Note that it can be used for other kinds of graphics (resize it to 64x64 for a portrait, for example). Definitely do not change it from indexed color to RGB or alter the color map.
+
+Here is the file in PNG format:
+{{attachment:sprite_template.png}}
 
 == Nature of the Format ==
 The format in files are organized as a sequence of drawing commands interspersed with pixel data. The decompressed image produced is treated in a strictly linear manner; the drawing position cursor advances with no backtracking or skipping pixels. Certain commands can copy pixels that have already been drawn - this copying is always with reference to the linear sequence of pixels already drawn, and not with reference to the underlying file or command structure.
