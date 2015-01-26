@@ -18,7 +18,7 @@ Some resources have a four-byte header, namely those in [[Cythera Data Subindex 
 ||''X size'', high bits||''X size'', low bits||''Flags''||''Y size'', high bits||''Y size'', low bits||
 ||||0bXXXXXXXXXXXXXX||0bFF||||0bYYYYYYYYYYYYYYYY||
 
-If flags is set, the image contains additional data, which is encoded in the same bytes and with the same method as the image data, but which should not be shown to the user. This data has not been analyzed at this time. It may relate to objects that are clickable or can be the target of dragged-and-dropped objects only in certain areas. The following ad hoc values have been determined: 
+If flags is set, the image contains additional data, which is encoded in the same bytes and with the same method as the image data, but which should not be shown to the user. It appears logically to the right of the image data. This data has not been analyzed at this time. It may relate to objects that are clickable or can be the target of dragged-and-dropped objects only in certain areas. The following ad hoc values have been determined: 
 
 ||''Flags''||'''Visual Width'''||'''Logical Width'''||
 ||0b00||''X size''||''X size''||
