@@ -16,7 +16,7 @@ Some resources have a four-byte header, namely those in [[Cythera Data Subindex 
 ||||||||||(Found only in [[Cythera Data Subindex 142|Sized Image]] resources, 8Fxx)||
 ||'''Byte 0'''||||'''Byte 1'''||'''Byte 2'''||'''Byte 3'''||
 ||X size, high bits||X size, low bits||Flags||Y size, high bits||Y size, low bits||
-
+||||0bXXXXXXXXXXXXXXFF||||0bYYYYYYYYYYYYYYYY||
 
 ||||||'''Implicit Sizes'''||
 ||'''Type'''||'''Width'''||'''Height'''||
