@@ -35,10 +35,10 @@ After reading the header (if applicable), initialize the drawing position cursor
 == List of Commands ==
 
 === Short Copy (0x00-0x7F) ===
-||||||'''Copy (2-Byte form)'''||
+||||||||'''Copy (2-Byte form)'''||
 ||||'''Byte 0'''||||'''Byte 1'''||
 ||OPCODE||''Index''||''Index (High Bits)''||''Length''||
-||0b0||0b||0bBBBBBBB||0bCCCCCCCC||
+||0b0||0bBBBBBBB||0bCCCCCCCC||
 
 
 === Long Copy (0x80-0xBF) ===
