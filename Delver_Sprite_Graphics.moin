@@ -123,3 +123,5 @@ What any of these commands do is not currently known. Most of them haven't been 
 For the convenience of anyone undertaking to edit Delver Sprite Graphics, provided here is a template with the correct indexed color map and grid for a sprite. The 0x00 color map entry, which appears white in the editor, is transparent. Do not use actual transparency provided by your graphics editor. Note also that although it's called "sprite", the template can be used for other kinds of graphics (resize it to 64x64 for a portrait, for example). Definitely do not change it from indexed color to RGB or alter the color map.
 
 Here is the file in PNG format: [[attachment:sprite_template.png]] XCF: [[attachment:sprite_template.xcf]]
+
+A simple tool, [[dsencoder.py]], is available to convert graphics back into the sprite format. 
