@@ -1,6 +1,3 @@
-Breaking news: Delver Sprite Graphics have been deciphered, possibly completely. A tool for reading them and converting to other image formats, [[LinearBee]], is available. GIMP-based tools for editing them are on the table, but will probably be a while. The documentation below is, if not uniformly inaccurate, laboring under the false impression that there are way more opcodes than turned out to be the case. Revised docs to follow.
-Archived notes and working theories: [[Cythera Graphics Working Page]]
-
 == Overview of Delver Sprite Graphics ==
 Cythera stores most of its graphics in a format which we call Delver Sprite Graphics (although perhaps "Delver Compressed Graphics" would be a better term). Unfortunately, a custom graphics format was employed, rather than a standard format like GIF or PNG. This was a curious choice, since libpng was available and permissively licensed in 1995. Yet, despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. It manages about a 4.3% savings over PNG. [[DelvEd]]'s compressor does not appear to produce optimal results, so in theory it could have had better compression performance. In any case, though, this amounts to less than 100 kB of absolute saved. 
 
@@ -124,4 +121,8 @@ For the convenience of anyone undertaking to edit Delver Sprite Graphics, provid
 
 Here is the file in PNG format: [[attachment:sprite_template.png]] XCF: [[attachment:sprite_template.xcf]]
 
+[[LinearBee]] can view individual resources in this format, and save them to PNG.
+
 A simple tool, [[dsencoder.py]], is available to convert graphics back into the sprite format. 
+
+Archived notes and working theories: [[Cythera Graphics Working Page]]
