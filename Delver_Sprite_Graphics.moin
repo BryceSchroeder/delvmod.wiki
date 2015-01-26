@@ -113,7 +113,7 @@ e.g. 0xC0 is followed by four data bytes, and 0xC2 is followed by 12 data bytes.
 ||OPCODE||
 ||0b11111111||
 
-Stop executing graphics commands. The command used in the Cythera graphics is 0xFF, but 0xFE also seems to terminate the stream.
+Stop executing graphics commands. The command used in the Cythera graphics is 0xFF, but experimentally, 0xFE also seems to terminate the stream.
 
 === Unknown (0xDx, 0xF1-0xFE) ===
 
