@@ -43,10 +43,10 @@ After reading the header (if applicable), initialize the drawing position cursor
 === Short Run (0xEX) ===
 ||||||'''Run (2-Byte form)'''||
 ||||'''Byte 0'''||'''Byte 1'''||
-||OPCODE||''Length''||COLOR||
+||OPCODE||''Length''||''Color''||
 ||0b1110||0bBBBB||0bCCCCCCCC||
 
-Draw ''Length''+3 pixels of color COLOR to the image.
+Draw ''Length''+3 pixels of color ''Color'' to the image.
 
 === Pixel Data (0xCX) ===
 ||||||'''Pixel Data'''||
