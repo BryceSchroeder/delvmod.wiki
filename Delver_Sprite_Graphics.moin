@@ -9,6 +9,8 @@ The format in files are organized as a sequence of drawing commands interspersed
 
 Note that although the decoded image has two dimensions - width and height - the decompression commands are totally agnostic to this, and see the image as just a linear sequence of pixels. They are displayed ordered left to right, then top to bottom.
 
+Delver Sprite Graphics always use 8 bit indexed color, and the color pallete is implicitly the [[http://sfiera.net/~sfiera/cythera/clut.html|one used by the game]].
+
 == Header and Image Size ==
 Some resources have a four-byte header, namely those in [[Cythera Data Subindex 142]], which describes the size of the image. Other resources of this type do not have a header, and their size must be inferred from their type.
 
