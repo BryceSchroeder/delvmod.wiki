@@ -6,5 +6,6 @@ Update history:
  * 9 Jan 2015: Fixed an analogous bug with respect subindex 127, resource IDs ending with binary 0b000.
  * 21 Jan 2015: I am working on "Narthex in a browser" for people who don't want to try to run python scripts.
  * 26 Jan 2015: Not technically Narthex news per see, but [[LinearBee]] can decode compressed graphics now.
+ * 26 Jan 2015: [[dsencoder.py]] can write [[Delver Sprite Graphics]] (no compression yet, but the game doesn't care.)
 
 {{attachment:narthex.py}}
