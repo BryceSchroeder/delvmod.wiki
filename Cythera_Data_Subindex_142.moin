@@ -1,4 +1,4 @@
-General purpose, variable sized graphics. Header consists of a width and height, each as 2-byte integers, followed by data in what seems to be the same format as [[Delver Sprite Graphics]], although some of them appear to expose current bugs in [[Linearbee]].
+General purpose, variable sized graphics. Header consists of a width and height, each as 2-byte integers, followed by data in what seems to be the same format as [[Delver Sprite Graphics]], although some of them appear to expose current bugs in [[LinearBee]].
 
 
 {{{
