@@ -48,7 +48,7 @@ After reading the header (if applicable), initialize the drawing position cursor
 ||0b1110****||Short run [0xE0-0xEF]||
 ||0b1101****||Unknown [0xD0-0xDF]||
 ||0b1100****||Pixel Data [0xC0-0xCF]||
-||0b1*******||Long Copy [0x80-0xBF]||
+||0b10******||Long Copy [0x80-0xBF]||
 ||0b0*******||Short Copy [0x00-0x7F]||
 
 
