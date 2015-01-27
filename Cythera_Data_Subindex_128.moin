@@ -5,16 +5,35 @@ These are 16-byte records. They probably initialize props on the map.
 
 Note that, per gandreas, altering these records should only affect creating a new game. Indeed, the [[Cythera Player File]] appears to contain resources of this type (81xx) although the IDs are slightly sparse.
 
-Resource 8105, Farmhouse cellar. A fine example, as it contains only two objects. (The ladder and the kidnapped lady.)
+Resource 8105, Farmhouse cellar. A fine example, as it contains only two objects. (The ladder and the kidnapped lady Ariadne.)
 {{{
-00 001003   08 2A   00 09   00 00 00 00  00 00 00 00
-42 003003   20 5D   04 04   00 00 00 00  00 00 00 00
+00    001,003   08 2A   00 09   00 00 00 00  00 00 00 00
+42    003,003   20 5D   04 04   00 00 00 00  00 00 00 00
+flag?   x   y   ObjID   d1 d2   propref?     storeref?
 }}}
 
-The first entry is the latter, identifiable by its player-moving-object-index (09, "next to trapdoor to cellar").
+The first entry is the ladder, identifiable by its player-moving-object-index (09, "next to trapdoor to cellar").
 The ladder is located at 1,2 on the map (zero-based coordinates). But Cythera uses 1-based map coordinates, apparently, so really the ladder is considered to be at 2,3. The coordinates are 12-bit fields :( So three bytes for x,y. 
 
-The second entry is presumably Ariadne. 
+
+Although, the ladder is a multi-tile prop (32x64). It lives in 8E38+1,2. Prop images start at 0x8E20, or 8E1C if roofs are counted. None of these appear to relate.
+
+The second entry might be Ariadne. 
+
+Gandreas has this to say about props - albeit presumably props in memory: 
+{{{
+Props ... are stored in a list. Each prop had a location ... object ID & aspect. The object ID was used to map to which specific tile. The aspect would then be added to that tile ID to tell the renderer what tile to draw (and if that tile included the various multi-part bits, the resulting object would span multiple tiles).
+
+The object ID would also associate a tile with the scripting object system (which will be discussed later). Props also had several additional fields used for storing persistent data with that prop - two single byte values ("d1", "d2", which could be treated as a 16 bit value "d3") a reference to another prop, and a general storage reference (which was kept in the persistent memory storage - this kept things that didn't fit in 2 byte data, such as the on screen window location for an open container).
+}}}
+
+Ariadne's noblewoman sprite is stored in 0x8E63.
+
+
+
+
+
+
 
 Taking an example from 8129, Harpy Cave above ground.
 
