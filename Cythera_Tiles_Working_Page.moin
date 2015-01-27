@@ -43,18 +43,22 @@ Some examples of tile entries: WARNING, SOME OF THE LATER ONES ARE INCORRECT
 ||0090||Horizontal gray cut stone (or brick?) wall||
 ||00A0||Adobe wall horizontal||
 ||00B0||Rough stone wall horizontal||
-||00C0||*Farm rows vertical on plain whtie background (probably not a real tile?)||
-||00D0||*Ruffian encampment on white||
-||00E0||*Cut stone wall with corner out of it||
-||00F0||*Plant?||
-||0100||Lower part of slate roof tile?||
-||0110||*White, empty||
-||0120||*"Z" button||
-||0130||*"Party"/"Solo" unused buttons||
-||0140||*Move/attack buttons||
-||0150||*Interface elements||
-||0160||*North-going fireball||
-||0170||Pnyx upper-right corner?||
+||00C0||Cut stone wall with small window||
+||00D0||Wooden floor (verticla planks)||
+||00E0||Large stone wall||
+||00F0||red ground||
+||0100||*Farm rows vertical on plain whtie background (probably not a real tile?)||
+||0110||*Ruffian encampment on white||
+||0120||*Cut stone wall with corner out of it||
+||0130||*Plant?||
+||0140||Lower part of slate roof tile?||
+||0150||*White, empty||
+||0160||*"Z" button||
+||0170||*"Party"/"Solo" unused buttons||
+||0180||*Move/attack buttons||
+||0190||*Interface elements||
+||01a0||*North-going fireball||
+||01b0||Pnyx upper-right corner?||
 
 
 Tile entries in maps are known to be invariant across maps and across roof versus ground layer data.
