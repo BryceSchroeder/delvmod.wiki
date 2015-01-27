@@ -28,3 +28,19 @@ Index 20, ID F014 Length: 123 bytes      Unterminated list of {short, null termi
 Index 21, ID F015 Length: 179 bytes      Same format is F015, strings of very unclear purpose "Od_Trough1" and so forth, "Bellows" "Shutter" "Candle". May relate to the StoreRef field of props - debugging symbols?
 Index 22, ID F016 Length: 8192 bytes     No obvious structure, bytes are all 00 or 8x.
 }}}
+
+
+== F015 Entries ==
+||0008||Cad_Bellows1||
+||000A||Cad_Candle1||
+||000B||Cad_Candle2||
+||000C||Cad_Candle3||
+||000D||Cad_Candle4||
+||0009||Cad_Trough1||
+||0006||Od_Bellows1||
+||0003||Od_Candle1||
+||0004||Od_Candle2||
+||0005||Od_Candle3||
+||0001||Od_Shutter1||
+||0002||Od_Shutter2||
+||0007||Od_Trough1||
