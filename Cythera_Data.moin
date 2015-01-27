@@ -58,3 +58,43 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex 143]] - Contains music.
  * [[Cythera Data Subindex 144]] - Contains sounds (unknown format; uncompressed; different rate)
  * [[Cythera Data Subindex 239]] - Contains binary resources of tremendously varying lengths (16 bytes to 131kb)
+
+
+== Narthex Output ==
+{{{
+List of valid subindices:
+Subindex   0: found     1 resource
+Subindex   1: found    20 resources
+Subindex   2: found     2 resources
+Subindex   3: found    14 resources
+Subindex   4: found     3 resources
+Subindex   7: found    22 resources
+Subindex   8: found    19 resources
+Subindex   9: found     8 resources
+Subindex  10: found     1 resource
+Subindex  11: found    30 resources
+Subindex  12: found    10 resources
+Subindex  13: found    66 resources
+Subindex  14: found    22 resources
+Subindex  15: found   180 resources
+Subindex  16: found    88 resources
+Subindex  19: found    42 resources
+Subindex  20: found     3 resources
+Subindex  23: found   121 resources
+Subindex  24: found    29 resources
+Subindex  25: found    87 resources
+Subindex  26: found   111 resources
+Subindex  27: found    38 resources
+Subindex  29: found     1 resource
+Subindex  47: found    40 resources
+Subindex 127: found    42 resources
+Subindex 128: found    40 resources
+Subindex 131: found    18 resources
+Subindex 135: found   142 resources
+Subindex 137: found    62 resources
+Subindex 141: found   160 resources
+Subindex 142: found    59 resources
+Subindex 143: found    11 resources
+Subindex 144: found    46 resources
+Subindex 239: found    20 resources
+}}}
