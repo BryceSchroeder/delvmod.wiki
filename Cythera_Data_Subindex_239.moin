@@ -25,6 +25,6 @@ Index 17, ID F011 Length: 32768 bytes    Mostly nulls, some scattered nonzero by
 Index 18, ID F012 Length: 32768 bytes    Similar to F011.
 Index 19, ID F013 Length: 131072 bytes   First 0x600 bytes relatively high entropy, the rest nulls. Weak evidence of 2-byte structure.
 Index 20, ID F014 Length: 123 bytes      Unterminated list of {short, null terminated string} pairs of varying length. Possibly interface related ("_WindWidth")
-Index 21, ID F015 Length: 179 bytes      Same format is F015, strings of very unclear purpose "Od_Trough1" and so forth, "Bellows" "Shutter" "Candle". 
+Index 21, ID F015 Length: 179 bytes      Same format is F015, strings of very unclear purpose "Od_Trough1" and so forth, "Bellows" "Shutter" "Candle". May relate to the StoreRef field of props - debugging symbols?
 Index 22, ID F016 Length: 8192 bytes     No obvious structure, bytes are all 00 or 8x.
 }}}
