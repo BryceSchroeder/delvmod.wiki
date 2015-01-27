@@ -9,7 +9,7 @@ Resource 8105, Farmhouse cellar. A fine example, as it contains only two objects
 {{{
 00    001,003   08 2A   00 09   00 00 00 00  00 00 00 00
 42    003,003   20 5D   04 04   00 00 00 00  00 00 00 00
-flag?   x   y   ObjID   d1 d2   propref?     storeref?
+flag?   x   y   ObjID   d1 d2         stref        prprf
 }}}
 
 The first entry is the ladder, identifiable by its player-moving-object-index (09, "next to trapdoor to cellar").
