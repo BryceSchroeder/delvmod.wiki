@@ -131,7 +131,7 @@ If StoreRef is interpreted as 2 bytes (+8 and +9), then StoreRef appears to be u
 }}}
 
 
-This singular collection of objects has one thing in common, in that all are named in resource F015. This lends further credence to the idea that F0xx has something to do with persistence. F015 appears to assign names to each object, e.g. Od_Candle2 (presumably for Odemia Candle 2) but they do not appear to be in any particular order in that resource. FYI, F015 consists of {short, cstring} pairs. The short seems to be the same as the bytes we're calling StoreRef, e.g. the water trough in Odemia has StoreRef=0007 and its entry in F015 is {0x0007, "Od_Trough1"}.
+This singular collection of objects has one thing in common, in that all are named in resource F015.  F015 appears to assign names to each object, e.g. Od_Candle2 (presumably for Odemia Candle 2) but they do not appear to be in any particular order in that resource. FYI, F015 consists of {short, cstring} pairs. The short seems to be the same as the bytes we're calling StoreRef, e.g. the water trough in Odemia has StoreRef=0007 and its entry in F015 is {0x0007, "Od_Trough1"}.
 
 The fact that this mechanism is used only early on (various evidence suggests that Odemia was probably the first town gandreas made). The fact that doesn't seem to have much been used goes along with his comment that it didn't work very well. Perhaps F015 is debugging symbols?
 
