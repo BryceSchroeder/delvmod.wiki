@@ -7,17 +7,17 @@ Resource [[F004]] has its own article.
 
 {{{
  ---- SUBINDEX 239 ---- 
-Index 0, ID F000 Length: 2048 bytes
-Index 1, ID F001 Length: 66 bytes
-Index 2, ID F002 Length: 32768 bytes
-Index 4, ID F004 Length: 5786 bytes      Contains object names
-Index 5, ID F005 Length: 16 bytes
-Index 7, ID F007 Length: 167 bytes
-Index 8, ID F008 Length: 2048 bytes
-Index 9, ID F009 Length: 16384 bytes
-Index 10, ID F00A Length: 1024 bytes
-Index 11, ID F00B Length: 5448 bytes
-Index 12, ID F00C Length: 4096 bytes
+Index 0, ID F000 Length: 2048 bytes      Appears to contain 1024 2-byte integers, all entries after the first 396 being 0x0000.
+Index 1, ID F001 Length: 66 bytes        Appears to contain 33 2-byte integers.
+Index 2, ID F002 Length: 32768 bytes     Appears to be 8192 4-byte records or perhaps integers. Many are 0x00000000.
+Index 4, ID F004 Length: 5786 bytes      Contains object names.
+Index 5, ID F005 Length: 16 bytes        Possibly five 3-byte records followed by a null terminator.
+Index 7, ID F007 Length: 167 bytes       A two-byte integer, 0x21 (=33), followed by 33 five-byte records. 
+Index 8, ID F008 Length: 2048 bytes      Appears to be 128 16-byte records, of which the first 50 are populated.
+Index 9, ID F009 Length: 16384 bytes     Appears to be 1024 16-byte records, of which the first 64 are populated.
+Index 10, ID F00A Length: 1024 bytes     All zeros.
+Index 11, ID F00B Length: 5448 bytes     681 8-byte records, no visible length or terminator, some of which (not including the last) are zeros.
+Index 12, ID F00C Length: 4096 bytes     
 Index 13, ID F00D Length: 500 bytes
 Index 15, ID F00F Length: 1024 bytes
 Index 16, ID F010 Length: 16384 bytes
