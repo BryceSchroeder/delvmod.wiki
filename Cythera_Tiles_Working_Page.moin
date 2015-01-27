@@ -3,7 +3,7 @@ How tiles are stored and referenced is a very important open question.
 We know where and how the tile graphics are stored, and how they are referred to in maps, but where are tiles defined? Things like pseudo-props (e.g. a tree on a ground tile that doesn't appear in the prop list for the level), special terrain type (e.g. swamp that runs a script that poisons people sometimes when walking over it), line of sight blocking, walkability for different types of creatures -- where is all this united with a graphic?
 31f
 
-Some examples of tile entries:
+Some examples of tile entries: WARNING, SOME OF THE LATER ONES ARE INCORRECT
 ||'''ID'''||'''Description'''||
 ||0000||White square "Nothing"||
 ||0001||Grass||
@@ -43,7 +43,18 @@ Some examples of tile entries:
 ||0090||Horizontal gray cut stone (or brick?) wall||
 ||00A0||Adobe wall horizontal||
 ||00B0||Rough stone wall horizontal||
-
+||00C0||*Farm rows vertical on plain whtie background (probably not a real tile?)||
+||00D0||*Ruffian encampment on white||
+||00E0||*Cut stone wall with corner out of it||
+||00F0||*Plant?||
+||0100||Lower part of slate roof tile?||
+||0110||*White, empty||
+||0120||*"Z" button||
+||0130||*"Party"/"Solo" unused buttons||
+||0140||*Move/attack buttons||
+||0150||*Interface elements||
+||0160||*North-going fireball||
+||0170||Pnyx upper-right corner?||
 
 
 Tile entries in maps are known to be invariant across maps and across roof versus ground layer data.
