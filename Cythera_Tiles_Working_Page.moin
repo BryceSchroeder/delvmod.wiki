@@ -1,3 +1,49 @@
 How tiles are stored and referenced is a very important open question.
 
 We know where and how the tile graphics are stored, and how they are referred to in maps, but where are tiles defined? Things like pseudo-props (e.g. a tree on a ground tile that doesn't appear in the prop list for the level), special terrain type (e.g. swamp that runs a script that poisons people sometimes when walking over it), line of sight blocking, walkability for different types of creatures -- where is all this united with a graphic?
+31f
+
+Some examples of tile entries:
+||'''ID'''||'''Description'''||
+||0000||White square "Nothing"||
+||0001||Grass||
+||0002-0004||Swamp||
+||0005||Swamp with shrub||
+||0006||Swamp with broadleafed plant pseudoprop||
+||0007||Swamp with large flowering plant pp||
+||0008-000B||Ocean (going in different directions)||
+||000C-000F||Ocean (going different directions)||
+||0010||Shore (north)||
+||0011||Shore (northeast)||
+||0012||Shore (east)||
+||0013||Shore (southeast)||
+||0014||Shore (south)||
+||0015||Shore (southwest)||
+||0016||Shore (west)||
+||0017||Shore (northwest)||
+||0018-001B||Shore interior corners (SE,SW,NE,NW)||
+||001C-001F||Straight shore (NESW) red dirt)||
+||0020-0023||More regular shore||
+||0024-002F||Repeat of previous (002C=001C)||
+||0030-0033||Broadleaf plant on interior corners of shore||
+||0034||Grass with some red dirt visible||
+||0035||Grass with some red dirt visible and a small stone at the top||
+||0036||Grass with some red dirt visible and a different small stone near the bottom right||
+||0037||Grass with some red dirt visible||
+||0038||Grass with some red dirt visible and a different long stone near the top||
+||0039||Grass with some red dirt visible||
+||003A||Verdant grass (lower right)||
+||003B||Verdant grass (upper right)||
+||003C-003F||More verdant grass (horizontal, ul,lr,vertical)||
+||0040||pp Tree on grass||
+||0050||grass-red dirt transition red dirt lower right||
+||0060||grass-plateau transition (plateau lower right)||
+||0070||mountain||
+||0080||Mountain peak?||
+||0090||Horizontal gray cut stone (or brick?) wall||
+||00A0||Adobe wall horizontal||
+||00B0||Rough stone wall horizontal||
+
+
+
+Tile entries in maps are known to be invariant across maps and across roof versus ground layer data.
