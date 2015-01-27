@@ -1,0 +1,3 @@
+How tiles are stored and referenced is a very important open question.
+
+We know where and how the tile graphics are stored, and how they are referred to in maps, but where are tiles defined? Things like pseudo-props (e.g. a tree on a ground tile that doesn't appear in the prop list for the level), special terrain type (e.g. swamp that runs a script that poisons people sometimes when walking over it), line of sight blocking, walkability for different types of creatures -- where is all this united with a graphic?
