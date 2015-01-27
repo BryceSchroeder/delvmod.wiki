@@ -67,3 +67,26 @@ Object viewer (strictly a quick hack, sorry):
 
 Open question: gandreas says: "* Everything is loosely locked to the same grid that U6 would have (which in Cythera is 32 pixels), as oppposed to U7 which is four times finer (though there is a "subgrid" of 8 pixels that objects can be aligned to)."
 This seems to imply some kind of object alignment, but nothing of it appears here. Perhaps it relates to animation?
+
+Cademia items:
+{{{
+1172@0x4940: (i920592) 0x08 ID 1C82, d1 =   3 [0x03], d2 =  86 [0x56] | d3 =   854 OtherProp=0x00000000 StoreRef=0x00000000
+Seems to be the oboloi in the right blast-trapped chest of gold in house Comana (854, the number of oboloi, appears as d3 in only one field, also suggesting 
+that d1/d2/d3 have been correctly found.)
+
+The chests in the mint have 540, 0 and 45 oboloi. (left to right)
+645@0x2850: (i820382) 0x09 ID 1C82, d1 =   2 [0x02], d2 =  28 [0x1C] | d3 =   540 OtherProp=0x00000000 StoreRef=0x00000000
+646@0x2860: (i840384) 0x09 ID 1C82, d1 =   0 [0x00], d2 =  45 [0x2D] | d3 =    45 OtherProp=0x00000000 StoreRef=0x00000000
+
+0x0382 = 898, 0x0383 = 900. 
+899@0x3830: ( 89, 51) 0x00 ID 0018, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+900@0x3840: ( 89, 52) 0x00 ID 0418, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+901@0x3850: ( 89, 53) 0x00 ID 0418, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+Does not seem consistent...
+
+642@0x2820: ( 18, 28) 0x00 ID 0C8D, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+643@0x2830: ( 19, 28) 0x00 ID 0C8D, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+644@0x2840: ( 20, 28) 0x00 ID 0C8D, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00000000
+
+
+}}}
