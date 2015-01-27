@@ -24,7 +24,7 @@ Some examples of tile entries: WARNING, SOME OF THE LATER ONES ARE INCORRECT
 ||0018-001B||Shore interior corners (SE,SW,NE,NW)||
 ||001C-001F||Straight shore (NESW) red dirt)||
 ||0020-0023||More regular shore||
-||0024-002F||Repeat of previous (002C=001C)||
+||0024-002F||Repeat of previous (002C=001C) but with different water animation/direction?||
 ||0030-0033||Broadleaf plant on interior corners of shore||
 ||0034||Grass with some red dirt visible||
 ||0035||Grass with some red dirt visible and a small stone at the top||
