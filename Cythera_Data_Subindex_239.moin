@@ -44,3 +44,5 @@ Index 22, ID F016 Length: 8192 bytes     No obvious structure, bytes are all 00 
 ||0001||Od_Shutter1||
 ||0002||Od_Shutter2||
 ||0007||Od_Trough1||
+
+In order of storage reference: Od_Shutter1, Od_Shutter2, Od_Candle1, Od_Candle2, Od_Candle3, Od_Bellows1, Od_Trough1, Cad_Bellows1, Cad_Trough1, Cad_Candle1, Cad_Candle2, Cad_Candle3, Cad_Candle4
