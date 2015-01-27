@@ -62,3 +62,12 @@ Some examples of tile entries: WARNING, SOME OF THE LATER ONES ARE INCORRECT
 
 
 Tile entries in maps are known to be invariant across maps and across roof versus ground layer data.
+
+Tiles have a direct correspondence with subindex 141/8Exx resources, each of which contains 16 tiles. This includes 8EXX resources that describe things that should not be used as tiles, e.g. character sprites, interface elements, and objects - all can be made to appear as ground tiles on maps. 8Exx resources are densely packed from 0x8E00 to 0x8E9F. (The only other 8Exx resource is 8EFF, which is not tiles, but an image of a tombstone.)
+
+E.g, tile 0x09D3 corresponds to the resource 8E9D, the fourth tile from the top of the resource. (Counting from one.)
+
+An experiment to create a new tile graphic, insert it as 8EA0, and refer to it with tile references was not successful. The tiles appeared as the corresponding tiles from 8E00, instead (with some irregular flashing of corrupted data -- presumably wherever it is looking for the information about these tiles walkability etc is not initialized.) All were called "floor" by the game and were walkable and nonpoisoning (in spite of appearing to be a swamp and ocean in two cases.)
+Why tiles should be mapped back onto earlier ones is not clear. The obvious possibility of the 16-bit tile field actually being 4 and 12 bit fields does not appear to apply, because the transition from 09FF to 0A00 is unremarkable in binary. (The highest bit set is still 0x0800). 
+
+
