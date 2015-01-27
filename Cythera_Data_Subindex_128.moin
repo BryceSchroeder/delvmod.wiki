@@ -97,5 +97,40 @@ Maybe all this is just for loading, and it's replaced by proper pointers at runt
 
 What the high byte of the location field is used for when an item is in another prop's inventory is unclear, but it does seem to have some data.
 
-
 }}}
+
+== StoreRef and OtherProp ==
+
+gandreas said: "Props also had several additional fields used for storing persistent data with that prop - two single byte values ("d1", "d2", which could be treated as a 16 bit value "d3") a reference to another prop, and a general storage reference (which was kept in the persistent memory storage - this kept things that didn't fit in 2 byte data, such as the on screen window location for an open container)."
+
+There are 8 bytes unaccounted for after the prop ID, basic persistence information, location and flags are accounted for, and we provisionally assume that the other 8 are the "reference to another prop", OtherProp, and "a general storage reference".
+
+If StoreRef is interpreted as 2 bytes (+8 and +9), then StoreRef appears to be unique across all prop files. There are only 12 in the whole game, and an awful lot of them (7)  are in Odemia compared with anywhere else. The appear to, in fact, be the first seven such in the game:
+
+{{{
+0040[0028]@0x0280: ( 45, 46) 0x00 ID 007B, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00060000
+      Bellows at blacksmith shop
+
+0059[003B]@0x03B0: ( 47, 44) 0x00 ID 007F, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00070000
+      Water trough at blacksmith shop
+
+0133[0085]@0x0850: ( 28, 41) 0x00 ID 04E2, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00050000
+    A candle on a tall stand in the inn 
+
+0134[0086]@0x0860: ( 18, 37) 0x00 ID 04E2, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00030000
+    A candle on a tall stand in the inn 
+
+0135[0087]@0x0870: ( 28, 34) 0x00 ID 04E2, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00040000
+    A candle on a tall stand in the inn 
+
+0704[02C0]@0x2C00: ( 26, 33) 0x00 ID 8538, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00020000
+    A closeable window shutters
+
+0705[02C1]@0x2C10: ( 21, 36) 0x00 ID 8D38, d1 =   0 [0x00], d2 =   0 [0x00] | d3 =     0 OtherProp=0x00000000 StoreRef=0x00010000
+    A closeable window shutters
+}}}
+
+
+This singular collection of objects has one thing in common, in that all are named in resource F015. This lends further credence to the idea that F0xx has something to do with persistence. F015 appears to assign names to each object, e.g. Od_Candle2 (presumably for Odemia Candle 2) but they do not appear to be in any particular order in that resource. FYI, F015 consists of {short, cstring} pairs. The short seems to be the same as the bytes we're calling StoreRef, e.g. the water trough in Odemia has StoreRef=0007 and its entry in F015 is {0x0007, "Od_Trough1"}.
+
+The fact that this mechanism is used only early on (various evidence suggests that Odemia was probably the first town gandreas made). The fact that doesn't seem to have much been used goes along with his comment that it didn't work very well. Perhaps F015 is debugging symbols?
