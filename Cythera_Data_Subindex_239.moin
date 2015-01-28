@@ -9,7 +9,7 @@ Resource [[F004]] has its own article.
  ---- SUBINDEX 239 ---- 
 Index 0, ID F000 Length: 2048 bytes      Appears to contain 1024 2-byte integers, all entries after the first 396 being 0x0000.
 Index 1, ID F001 Length: 66 bytes        Appears to contain 33 2-byte integers.
-Index 2, ID F002 Length: 32768 bytes     Appears to be 8192 4-byte records or perhaps integers. Many are 0x00000000.
+Index 2, ID F002 Length: 32768 bytes     Appears to be 8192 4-byte records or perhaps integers. Many are 0x00000000. May be the tile attributes (walkability, etc)
 Index 4, ID F004 Length: 5786 bytes      Contains object names.
 Index 5, ID F005 Length: 16 bytes        Possibly five 3-byte records followed by a null terminator.
 Index 7, ID F007 Length: 167 bytes       A two-byte integer, 0x21 (=33), followed by 33 five-byte records. 
