@@ -17,23 +17,23 @@ Byte 1:
 0x20 Unused
 0x10
 0x08 Unused
-0x04
+0x04 
 0x02
-0x01
+0x01 Script parameter if there is script?
 
 Byte 2:
 0x80 Direction bits for reshaper?
 0x40 Direction bits for reshaper?
 0x20 Direction bits for reshaper?
 0x10 Direction bits for reshaper?
-0x08 
-0x04
+0x08 Has associated script for when something moves onto it (traps, lava, swamp etc) 
+0x04 
 0x02 Blocks terrestrial movement
-0x01 Is water?
+0x01 Is water
 
 Byte 3:
-0x80 Extends upward
-0x40 Extends leftward
+0x80 Extends leftward
+0x40 Extends upward
 0x20 
 0x10 
 0x08 Blocks Vision unless adjacent
