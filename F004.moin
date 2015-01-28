@@ -1,3 +1,6 @@
+These give the names of tiles/objects. The Value associated with each one is the index of the highest tile with that name in the tiles (8Exx resources),
+e.g. in resource 8E00 we have Nothing at position 0, grass at position 1, swamp at positions 2,3 and 4, a shrub at position 5, and two tiles of swamp that have faux props (bushes, as it happens) at index 6 and 7. 8-15 are water. How this pattern matches to the F004 values is fairly clear on examination of the table below.
+
 ||||''Index''||'''Value'''||'''String'''||
 ||0||0000||0000||Nothing||
 ||1||0001||0001||grass||
