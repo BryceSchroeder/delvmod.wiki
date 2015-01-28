@@ -1,3 +1,49 @@
+Properties of tiles are stored in resource F002. Names of tiles are in F004.
+
+{{{
+Byte 0: Top nybble, mutually exclusive bits (layer?). Bottom nybble, unused.
+0x80 Set on mouseholes only
+0x40 Set on ropes and fences
+0x20 Set on passthrough, oak door, windowed door, metal door, stone door, wooden door, curtain - second parts of some closed versions
+0x10 Set on ethereal void (and some props: crack,vines,slime,floor, b0=0x10
+0x08 Unused
+0x04 Unused
+0x02 Unused
+0x01 Unused
+
+Byte 1:
+0x80
+0x40
+0x20 Unused
+0x10
+0x08 Unused
+0x04
+0x02
+0x01
+
+Byte 2:
+0x80 Direction bits for reshaper?
+0x40 Direction bits for reshaper?
+0x20 Direction bits for reshaper?
+0x10 Direction bits for reshaper?
+0x08 
+0x04
+0x02 Blocks terrestrial movement
+0x01 Is water?
+
+Byte 3:
+0x80
+0x40
+0x20 
+0x10
+0x08 Blocks Vision unless adjacent
+0x04 Blocks Vision
+0x02 Light source high bit
+0x01 Light source low bit 
+
+}}}
+
+
 How tiles are stored and referenced is a very important open question.
 
 We know where and how the tile graphics are stored, and how they are referred to in maps, but where are tiles defined? Things like pseudo-props (e.g. a tree on a ground tile that doesn't appear in the prop list for the level), special terrain type (e.g. swamp that runs a script that poisons people sometimes when walking over it), line of sight blocking, walkability for different types of creatures -- where is all this united with a graphic?
@@ -69,5 +115,3 @@ E.g, tile 0x09D3 corresponds to the resource 8E9D, the fourth tile from the top 
 
 An experiment to create a new tile graphic, insert it as 8EA0, and refer to it with tile references was not successful. The tiles appeared as the corresponding tiles from 8E00, instead (with some irregular flashing of corrupted data -- presumably wherever it is looking for the information about these tiles walkability etc is not initialized.) All were called "floor" by the game and were walkable and nonpoisoning (in spite of appearing to be a swamp and ocean in two cases.)
 Why tiles should be mapped back onto earlier ones is not clear. The obvious possibility of the 16-bit tile field actually being 4 and 12 bit fields does not appear to apply, because the transition from 09FF to 0A00 is unremarkable in binary. (The highest bit set is still 0x0800). 
-
-
