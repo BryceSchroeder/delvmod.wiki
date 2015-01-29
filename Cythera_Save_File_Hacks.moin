@@ -2,6 +2,71 @@ Sources of documentation obtained by editing save files:
 
 [[http://www.ambrosiasw.com/forums/index.php?showtopic=114332&st=0&p=1778525&#entry1778525|To boldly go where no Cytherean has gone before]]
 
+=== Notes from BreadWorldMercy453 ===
+{{{
+This is my instruction page for changing your sprite (& therefore, your special attributes) using Pandora's Box. I still have next to no idea how to use HexEdit. Pandora's Box is available for download off Cythera's addons page.
+1) Make two save-game files, one with a male character and one with a female character. Open the male game.
+2) With the game open, toggle to Pandora's Box. Search for the value 32 in Cythera under 'short's.
+3) Toggle back to Cythera and open the female game (don't quit the program, it needs to stay open or Pandora's Box will lose the search)
+4) Toggle to Pandora's Box and search for short values that changed to 33. If there is more than one, switch back and forth between male and female characters until you narrow it down to one.
+5) When you've isolated the location, change the value to whichever sprite number you'd like to be.
+
+Monster sprite number list (in alphabetical order... kind of):
+Flying bird: 89
+Ruffian: 47
+Chicken: 228
+Child: 79
+Small crab: 349
+Titan: 204 (be careful with that one, because of its awkward size it's easy to get stuck in stuff)
+Demon: 295
+Beggar: 50
+Fighter: 116
+Firesprite: 290 (296 is also a firesprite but it is not animated)
+Fool: 35
+Gator: 84 (front half only :()
+Ghost: 289! (293 is also a ghost but it is not animated)
+Zombie: 288
+Slug: 208
+Goat: 90 (goats physically can't go through their fences)
+Guard: 46 and 229
+Harpy: 291
+Hero: 32
+Heroine: 33
+Hunter: 117
+Hydra: 278 is one tile of its tentacles and 279 is the center tile
+LandKing: 34
+Giant crab: 91
+Land jellyfish: 207
+Lich: 297
+Magess: 81
+Mage: 80
+Man in blue clothing: 82
+Workman: 211
+Noblewoman: 44
+Nobleman: 45
+Gecko: 348
+Woman in grey clothing: 49
+Man in grey clothing: 48
+Polyp: 277
+Wolflizard: 93
+Ratlizard: 92
+Scylla: 206 (head only)
+Female Seldane: 86
+Male Seldane: 85
+Head Seldane (purple clothing): 87
+Skeleton: 287
+Ooze: 115
+Asp: 88
+Tentacle: 205
+Golem: 294
+Unicorn: 225 (front half only :()
+Woman in purple clothing: 83
+Sylph: 292
+
+When choosing what you'd like to be, you can check out each monster's attributes on the Monster Stats page. There are many other interesting and occasionally useful sprites that you can be, but I did not write all of them down. You can even find some sprites that do not appear in the game ^_^ But the vast majority of the values are boring little bits of walls or shadows or such.
+
+I'm sure this can be done with HexEdit too, but I have no idea how, and I bet it's considerably harder than my way. 
+}}}
 === Notes from Bryce ===
 
 {{{
