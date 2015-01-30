@@ -2,7 +2,12 @@ Cythera's player files hold information about the dynamic state of the game worl
 
 Long before the successful interpretation of Delver Archives, saved games (i.e. player files) were edited with methods described as [[Cythera Save File Hacking]] by players.
 
-== Contents ==
+== Resource Fork ==
+ * PICT - One resource, contains the preview view of the game shown when opening a saved game.
+ * pnot - One short resource, unclear binary data.
+ * SCEN - Resource appears to contain a link to the associated scenario file on disk, although given the portability of Cythera saved games between computers, it isn't clear what this really does (perhaps it's simply ignored by Cythera.)
+
+== Data Fork Contents ==
  * [[Player File Subindex   2]] - Contains one short binary resource.
  * [[Player File Subindex   3]] - 0400 contains a list of short strings, 0401 8-byte records, 0404 short binary thing.
  * [[Player File Subindex 128]] - Contains prop lists (just like [[Cythera Data Subindex 128]]) 
