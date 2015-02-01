@@ -1,0 +1,41 @@
+F008 Stores monster stats. Like the other F0xx resources, it probably stores data for the scripting system. (Constants? Persistence store? Both?)
+
+
+{{{
+Bird
+01 1C 04 00 01 03 00 00 00 00 50 02 00 59 00 00
+
+Goat
+04 0F 05 01 03 06 00 00 10 00 40 00 00 5A 08 5A
+
+LandCrab
+0C 0E 07 0A 08 0F 03 00 00 00 40 11 00 5B 04 D2
+
+RatLizard
+05 0D 04 00 06 09 03 00 00 08 40 40 00 5C 00 00
+}}}
+
+
+Entries from gandreas' list (Probably the principle attributes Mind, Body, Reflexes are out of order.)
+{{{
+Name: Bird Size: M Behave: Neutral
+Body: 28 Reflex: 4 Mind: 1
+Health: 3 Damage: 1 Armor: 0
+Special: Can Fly
+
+Name: Goat Size: L Behave: Neutral
+Body: 15 Reflex: 5 Mind: 4
+Health: 6 Damage: 4 Armor: 1
+
+Name: LandCrab Size: M Behave: Wild
+Body: 14 Reflex: 7 Mind: 12
+Health: 15 Damage: 12 Armor: 10
+Special: Can Swim
+Immune to Sleep
+
+Name: RatLizard, Small Size: M Behave: Wild
+Body: 13 Reflex: 4 Mind: 5
+Health: 9 Damage: 5 Armor: 0
+Special: Immune to Poison
+Poisons
+}}}
