@@ -2,16 +2,16 @@ F008 Stores monster stats. Like the other F0xx resources, it probably stores dat
 
 
 {{{
-Bird
+Bird (8E50, second entry - only 4 frames) F008 entry 21
 01 1C 04 00 01 03 00 00 00 00 50 02 00 59 00 00
 
-Goat
+Goat (8E51, top half) entry 22
 04 0F 05 01 03 06 00 00 10 00 40 00 00 5A 08 5A
 
-LandCrab
+LandCrab (8E51, lower half) entry 23
 0C 0E 07 0A 08 0F 03 00 00 00 40 11 00 5B 04 D2
 
-RatLizard
+RatLizard (8E52, upper half) entry 24
 05 0D 04 00 06 09 03 00 00 08 40 40 00 5C 00 00
 }}}
 
