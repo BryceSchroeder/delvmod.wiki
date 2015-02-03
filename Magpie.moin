@@ -10,3 +10,5 @@ As of this writing, detailed analysis of Magpie and its patches has not been car
 Rather than just making a clean backup copy of the unpatched data file, Magpie appears to store information about the changes it's made in a secondary file called "[[Cythera Unpatch]]" in its Patches folder. This is a Delver Archive, albeit without a scenario title in the header. (Narthex can read it.) It contains the original versions of the resources that were replaced by patches.
 
 Besides the expected alternate versions of the resources to be patched, a Magpie patch has a special resources, FFFF, with patch information. A Cythera Data file patched by magpie acquires this resource, as well as another, FFFE, which is very short.
+
+See [[Patch Working Page]]
