@@ -1,3 +1,5 @@
+Why these icons aren't stored as [[Delver Compressed Graphics]] is unclear -- perhaps they are accessed in some way through the scripting system, and it has no access to the graphics decompression API? The stuff in resources 1Axx (skill name, description, etc) seems to all come from scripts that display (or return?) strings.
+
 {{{
  ---- SUBINDEX 137 ---- 
 Index 0, ID 8A00 Length: 512 bytes
