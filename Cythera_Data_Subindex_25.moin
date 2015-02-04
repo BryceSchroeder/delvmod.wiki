@@ -1,5 +1,8 @@
 Descriptions, and possibly scripts, for spells, skills, and sorts of actions (e.g. pooling cash.)
 
+They appear to contain multiple Scripts of the [[81 ... 40 Script Type]], one of which returns the name of the skill, another of which returns the description, etc.
+See also [[Scripting Storage Working Page]].
+
 {{{
  ---- SUBINDEX 25 ---- 
 Index 0, ID 1A00 Length: 293 bytes
