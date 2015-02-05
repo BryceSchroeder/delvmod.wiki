@@ -1,5 +1,7 @@
 Analysis of 1A00. This is the script for the spell-skill Directed Nexus. [[List of Spells]] appears to be in native order, going by Selax's work on this subindex.
 
+The strings seem to either be 00 or 0A terminated, with both terminations appearing in these resources.
+
 {{{
   0: 00 F9            
 This integer appears to point to the very next byte after the last script.
