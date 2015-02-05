@@ -1,0 +1,15 @@
+A fragment of Delver scripting code posted by gandreas. It is as follows, with python-style indentation restored: 
+{{{
+rpgutil GainExp(char,amount):
+    oldexp = char.exp
+    if oldexp + amount < 0x0ffff:
+        char.exp = char.exp + amount
+    else:
+        char.exp = 0x0ffff
+    if char.exp > (1 << (char.level - 1)) * 100:
+        AdjCharLevel(char,1)
+}}}
+
+Identifying it in the script corpus would be very useful; the several candidates were advanced on the basis of being scripts containing "00 00 64" and "00 FF FF", but all of them can be identified as other things except 108E. The associated subindex contains a large number of heterogeneous scripts. Militating against this candidate is that the resource contains 100 (0x000064) and 65535 (0x00FFFF) in wide spatial separation, and has the number 0xffff four times, not twice. The resource also seems rather longer than would be accounted for by the code above, although not knowing much about the virtual machine language at this point, we can't be conclusive. It seems likely then that the machine language can encode integer constants other than as full 24-bit signed integers.
+
+A search for resources containing 0x000064, 0x00FFFF and 0xFFFFFF (i.e. 100, 65535, and -1) returned nothing, as did a check for the same but with -1 encoded as 0x800001.
