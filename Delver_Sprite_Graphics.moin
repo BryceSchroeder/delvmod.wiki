@@ -117,10 +117,10 @@ Stop executing graphics commands. The command used in the Cythera graphics is 0x
 What any of these commands do is not currently known. Most of them haven't been seen, and might simply be unimplemented, but 0xD2 and 0xD0 appear in the corpus.
 It is thought that the 0xDx commands are followed by literals in the conventional fashion. 
 
-||||||'''Pixel Data'''||
+||||||||'''Unknown 0xDx'''||
 ||||||'''Byte 0'''||''' 0 or more bytes...'''||
 ||OPCODE||''Unknown''||''Literals''||DATA||
-||0b1100||0bBB||0bCC||8-bit Indexed Color Pixels||
+||0b1101||0bBB||0bCC||8-bit Indexed Color Pixels||
 
 == Editing ==
 For the convenience of anyone undertaking to edit Delver Sprite Graphics, provided here is a template with the correct indexed color map and grid for a sprite. The 0x00 color map entry, which appears white in the editor, is transparent. Do not use actual transparency provided by your graphics editor. Note also that although it's called "sprite", the template can be used for other kinds of graphics (resize it to 64x64 for a portrait, for example). Definitely do not change it from indexed color to RGB or alter the color map.
