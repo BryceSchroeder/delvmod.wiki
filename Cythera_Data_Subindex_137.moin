@@ -2,6 +2,8 @@ Why these icons aren't stored as [[Delver Compressed Graphics]] is unclear -- pe
 
 Many of the later icons are blank. Perhaps these correspond to skills (e.g. Cooking, Alchemy, Defense) that do not have (visible) icons.
 
+The icons can be read with the [[delv]] example program icon_view.py
+
 {{{
  ---- SUBINDEX 137 ---- 
 Index 0, ID 8A00 Length: 512 bytes
