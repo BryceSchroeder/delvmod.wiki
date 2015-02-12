@@ -112,15 +112,17 @@ e.g. 0xC0 is followed by four data bytes, and 0xC2 is followed by 12 data bytes.
 
 Stop executing graphics commands. The command used in the Cythera graphics is 0xFF, but experimentally, 0xFE also seems to terminate the stream.
 
-=== Unknown (0xDx, 0xF1-0xFE) ===
+=== Short Data (0xDx) ===
+0xD2 and 0xD1 appear in the corpus. It has not been tested at present if more than 2 bits are devoted to literals - if so, presumably there are 0bBBCC literals following. Why it is not ''literals''+1 is not known.
 
-What any of these commands do is not currently known. Most of them haven't been seen, and might simply be unimplemented, but 0xD2 and 0xD0 appear in the corpus.
-It is thought that the 0xDx commands are followed by literals in the conventional fashion. 
-
-||||||||'''Unknown 0xDx'''||
+||||||||'''Short Data 0xDx'''||
 ||||||'''Byte 0'''||''' 0 or more bytes...'''||
 ||OPCODE||''Unknown''||''Literals''||DATA||
 ||0b1101||0bBB||0bCC||8-bit Indexed Color Pixels||
+
+=== Unknown Opcode (0xF1-0xFE) ===
+
+What any of these commands do is not currently known. Most of them haven't been seen, and might simply be unimplemented. 0xFE at least is interpreted the same as 0xFF and 0xF1 is interpreted as 0xF0.
 
 == Editing ==
 For the convenience of anyone undertaking to edit Delver Sprite Graphics, provided here is a template with the correct indexed color map and grid for a sprite. The 0x00 color map entry, which appears white in the editor, is transparent. Do not use actual transparency provided by your graphics editor. Note also that although it's called "sprite", the template can be used for other kinds of graphics (resize it to 64x64 for a portrait, for example). Definitely do not change it from indexed color to RGB or alter the color map.
