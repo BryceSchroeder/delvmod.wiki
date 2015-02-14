@@ -12,7 +12,7 @@ The compression implementation in [[delv]] is better than that of DelvEd in term
 ||||||'''Unsized Graphics Only'''||
 ||1,028,645 bytes ||1,006,790 bytes||968,131 bytes||
 
-Unsurprisingly, given the design and implementation resources available to a major graphics format, PNG comes out ahead in many cases. To be fair, I don't know if libpng in 1995 had as good of performance, and, implemented more optimally (i.e. without underusing the run-length encoding opcodes), Glenn's compression scheme ''does'' still outperform PNG on everything except the "sized" detail images.
+Unsurprisingly, given the design and implementation resources available to a major graphics format, PNG comes out ahead in many cases. To be fair, I don't know if libpng in 1995 had as good of performance, and, implemented more optimally (i.e. without underusing the run-length encoding opcodes), Glenn's compression scheme ''does'' still outperform PNG on everything except the "sized" detail images. Still, PNG is suffering here under the considerable handicap of having to include the colormap in each file. If the graphics had been broken up into only a few PNG images (e.g. all tiles in one image, all portraits in one image, etc) it might prevail more definitively.
 
 It takes delv about 2 minutes to compress all the data except the sized graphics (subindex 131), and about five minutes in total. We have no information about how long it would take DelvEd to compress Cythera's graphics.
 
