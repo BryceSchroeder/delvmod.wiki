@@ -2,12 +2,12 @@
 Cythera stores most of its graphics in a format which we call Delver Sprite Graphics (although perhaps "Delver Compressed Graphics" would be a better term). Unfortunately, a custom graphics format was employed, rather than a standard format like GIF or PNG. This was a curious choice, since libpng was available and permissively licensed in 1995.
 
 == Performance ==
-Despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. It manages about a 4.3% savings over PNG. [[DelvEd]]'s compressor does not appear to produce optimal results (it often generates numerous Copy operations where one Run operation could do the job more efficiently, for example), so in theory it could have had better compression performance. In any case, though, this amounts to less than 100 kB of absolute saved. 
+Despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. [[DelvEd]]'s compressor does not appear to produce optimal results (it often generates numerous Copy operations where one Run operation could do the job more efficiently, for example), so in theory it could have had better compression performance.
 
-The compression implementation in [[delv]] is better than that of DelvEd in terms of the size of the compressed files, mainly by making appropriate use of the run length encoding opcodes. It is probable that delv's algorithm is vastly slower than DelvEd's, though, even allowing for the fact that delv is written in Python and DelvEd was written in C++.
+The compression implementation in [[delv]] is about 6-7% better than that of DelvEd in terms of the size of the compressed files, mainly by making appropriate use of the run length encoding opcodes. It is probable that delv's algorithm is vastly slower than DelvEd's, though, even allowing for the fact that delv is written in Python and DelvEd was written in C++.
 
 ||||||'''All Compressed Graphics'''||
-||'''Original Size (DelvEd's Compressor)'''||'''Size in PNG'''||'''delv's Compressor'''||
+||'''Original Size (DelvEd's Compressor)'''||'''Size in PNG (PIL default)'''||'''delv's Compressor'''||
 ||1,735,476 bytes ||1,571,763 bytes||1,610,826 bytes||
 ||||||'''Unsized Graphics Only'''||
 ||1,028,645 bytes ||1,006,790 bytes||968,131 bytes||
