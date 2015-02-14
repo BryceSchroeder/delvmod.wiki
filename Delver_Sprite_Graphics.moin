@@ -11,8 +11,10 @@ The compression implementation in [[delv]] is about 6-7% better than that of Del
 ||1,735,476 bytes ||1,571,763 bytes||1,610,826 bytes||
 ||||||'''Unsized Graphics Only'''||
 ||1,028,645 bytes ||1,006,790 bytes||968,131 bytes||
+||||||'''Tiles (8Exx) Only'''||
+||595,852 bytes ||542,024 bytes||537,132 bytes||
 
-Unsurprisingly, given the design and implementation resources available to a major graphics format, PNG comes out ahead in many cases. To be fair, I don't know if libpng in 1995 had as good of performance, and, implemented more optimally (i.e. without underusing the run-length encoding opcodes), Glenn's compression scheme ''does'' still outperform PNG on everything except the "sized" detail images. Still, PNG is suffering here under the considerable handicap of having to include the colormap in each file. If the graphics had been broken up into only a few PNG images (e.g. all tiles in one image, all portraits in one image, etc) it might prevail more definitively.
+Unsurprisingly, given the design and implementation resources available to a major graphics format, PNG comes out ahead in many cases. (To be fair, I don't know if libpng in 1995 had as good of performance.) PNG is suffering here under the considerable handicap of having to include the colormap in each file, whereas the colormap is implicit in DCG. If the graphics had been broken up into only a few PNG images (e.g. all tiles in one image, all portraits in one image, etc) it might prevail more definitively. In total, there are about 290 kB of colormaps (palettes) in the PNG version of the graphics, meaning that PNG would trounce DelvED DCG by 24% and delv DCG by 17% if the colormaps were stored separately.
 
 It takes delv about 2 minutes to compress all the data except the sized graphics (subindex 131), and about five minutes in total. We have no information about how long it would take DelvEd to compress Cythera's graphics.
 
