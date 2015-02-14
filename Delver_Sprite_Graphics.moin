@@ -1,7 +1,20 @@
 == Overview of Delver Sprite Graphics ==
-Cythera stores most of its graphics in a format which we call Delver Sprite Graphics (although perhaps "Delver Compressed Graphics" would be a better term). Unfortunately, a custom graphics format was employed, rather than a standard format like GIF or PNG. This was a curious choice, since libpng was available and permissively licensed in 1995. Yet, despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. It manages about a 4.3% savings over PNG. [[DelvEd]]'s compressor does not appear to produce optimal results (it often generates numerous Copy operations where one Run operation could do the job more efficiently, for example), so in theory it could have had better compression performance. In any case, though, this amounts to less than 100 kB of absolute saved. 
+Cythera stores most of its graphics in a format which we call Delver Sprite Graphics (although perhaps "Delver Compressed Graphics" would be a better term). Unfortunately, a custom graphics format was employed, rather than a standard format like GIF or PNG. This was a curious choice, since libpng was available and permissively licensed in 1995.
 
-The compression implementation in [[delv]] is about 4%-30% better than that of DelvEd in terms of the size of the compressed files, mainly by making appropriate use of the run length encoding opcodes. It is probable that delv's algorithm is much slower than DelvEd's, though, even allowing for the fact that delv is written in Python and DelvEd was written in C++.
+== Performance ==
+Despite the fact that the format was custom made for this application, its design seems surprisingly convoluted, with bits packed in everywhere. It manages about a 4.3% savings over PNG. [[DelvEd]]'s compressor does not appear to produce optimal results (it often generates numerous Copy operations where one Run operation could do the job more efficiently, for example), so in theory it could have had better compression performance. In any case, though, this amounts to less than 100 kB of absolute saved. 
+
+The compression implementation in [[delv]] is better than that of DelvEd in terms of the size of the compressed files, mainly by making appropriate use of the run length encoding opcodes. It is probable that delv's algorithm is vastly slower than DelvEd's, though, even allowing for the fact that delv is written in Python and DelvEd was written in C++.
+
+||||||'''All Compressed Graphics'''||
+||'''Original Size (DelvEd's Compressor)'''||'''Size in PNG'''||'''delv's Compressor'''||
+||1,735,476 bytes ||1,571,763 bytes||1,610,826 bytes||
+||||||'''Unsized Graphics Only'''||
+||1,028,645 bytes ||1,006,790 bytes||968,131 bytes||
+
+Unsurprisingly, given the design and implementation resources available to a major graphics format, PNG comes out ahead in many cases. To be fair, I don't know if libpng in 1995 had as good of performance, and, implemented more optimally (i.e. without underusing the run-length encoding opcodes), Glenn's compression scheme ''does'' still outperform PNG on everything except the "sized" detail images.
+
+It takes delv about 2 minutes to compress all the data except the sized graphics (subindex 131), and about five minutes in total. We have no information about how long it would take DelvEd to compress Cythera's graphics.
 
 == Nature of the Format ==
 The format in files are organized as a sequence of drawing commands interspersed with pixel data. The decompressed image produced is treated in a strictly linear manner; the drawing position cursor advances with no backtracking or skipping pixels. Certain commands can copy pixels that have already been drawn - this copying is always with reference to the linear sequence of pixels already drawn, and not with reference to the underlying file or command structure.
