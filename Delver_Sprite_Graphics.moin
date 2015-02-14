@@ -63,7 +63,7 @@ The index is 0bCCCBBBBBBBB. It can be calculated as Byte0 | (Byte1&0xE0)<<3.
 
 Starting from -1*(index+1), (where the cursor is 0, the previous pixel is -1, and so forth), copy a total ''Length''+3 pixels to the cursor. If there are less than ''Length''+3 pixels, the copied pixels are repeated to fill the required length.
 
-The maximum distance that can be copied from is -2048, but the short form's maximum copy length is only 10.
+The maximum distance that can be copied from is -1024, but the short form's maximum copy length is only 10.
 
 === Long Copy (0x80-0xBF) ===
 ||||||||||||||||'''Run (3-Byte form)'''||
