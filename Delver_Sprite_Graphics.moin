@@ -72,7 +72,7 @@ The maximum distance that can be copied from is -1024, but the short form's maxi
 ||0b10||0bAAAAAA||0bBBB||0bCCCCC||0bDDDDDD||0bEE||8-bit Indexed Color Pixels||
 
 Copy length is ''Length'' + 3. The index is -(0bDDDDDDBBBAAAAA + 1), same semantics as Short Copy, including for following literals if any there be.
-The maximum copy length is 34, and the maximum copy distance is 16384.
+The maximum copy length is 34, and the maximum copy distance is 32768.
 
 === Long Run (0xF0-0xF7) ===
 ||||||||'''Run (3-Byte form)'''||
