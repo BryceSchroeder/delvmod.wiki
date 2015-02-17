@@ -146,8 +146,12 @@ For the convenience of anyone undertaking to edit Delver Sprite Graphics, provid
 
 Here is the file in PNG format: [[attachment:sprite_template.png]] XCF: [[attachment:sprite_template.xcf]]
 
+GIMP Palette for Cythera: [[attachment:Cythera-Colors.gpl]] (Note that using this palette is not enough if you are creating an image ''de novo'' for importation by redelv or dsencoder, it needs to be the color map of your indexed-color image. When you convert to indexed color in GIMP, it provides you the option to use a custom palette - choose this one. Also, uncheck any option to remove unused colors.)
+
 [[LinearBee]] can view individual resources in this format, and save them to PNG.
 
 A simple tool, [[dsencoder.py]], is available to convert graphics back into the sprite format. 
+
+
 
 Archived notes and working theories: [[Cythera Graphics Working Page]]
