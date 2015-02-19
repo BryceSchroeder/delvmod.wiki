@@ -19,6 +19,8 @@ Unsurprisingly, given the design and implementation resources available to a maj
 It takes delv about 2 minutes to compress all the data except the sized graphics (subindex 131), and about five minutes in total. We have no information about how long it would take DelvEd to compress Cythera's graphics.
 
 == Nature of the Format ==
+The format is a sliding-window compression scheme similar to LZ77.
+
 The format in files are organized as a sequence of drawing commands interspersed with pixel data. The decompressed image produced is treated in a strictly linear manner; the drawing position cursor advances with no backtracking or skipping pixels. Certain commands can copy pixels that have already been drawn - this copying is always with reference to the linear sequence of pixels already drawn, and not with reference to the underlying file or command structure.
 
 Note that although the decoded image has two dimensions - width and height - the decompression commands are totally agnostic to this, and see the image as just a linear sequence of pixels. They are displayed ordered left to right, then top to bottom.
