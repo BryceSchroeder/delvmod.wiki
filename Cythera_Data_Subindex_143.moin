@@ -1,4 +1,5 @@
-Appears to contain music. According to Glenn Andreas, the music is in a format called "QTMA".
+Appears to contain music. According to Glenn Andreas, the music is in "QTMA" format, i.e. QuickTime Music Architecture.
+The format is documented here: https://developer.apple.com/legacy/library/documentation/QuickTime/RM/MusicAndAudio/qtma/qtma.pdf
 
 
 {{{
