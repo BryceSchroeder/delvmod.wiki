@@ -56,7 +56,7 @@ Broadly, this file contains most of Cythera's content, such as maps, scripts, sp
  * [[Cythera Data Subindex 141]] - Contains [[Delver Sprite Graphics|compressed graphics]] for the props and tiles.
  * [[Cythera Data Subindex 142]] - General graphics (e.g. signs, drawers, the background texture.)
  * [[Cythera Data Subindex 143]] - Contains music.
- * [[Cythera Data Subindex 144]] - Contains sounds (unknown format; uncompressed; different rate)
+ * [[Cythera Data Subindex 144]] - Contains sounds ([[asnd Format]])
  * [[Cythera Data Subindex 239]] - Contains binary resources of tremendously varying lengths (16 bytes to 131kb)
 
 
