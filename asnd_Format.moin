@@ -9,7 +9,7 @@ The format of sounds stored in subindex 144 identifies itself by a magic number 
 ||Flags|| uint16 || Usually 0 ||
 ||Sample Data || sint16[] || Duration*1024 + 512 Samples Follow||
 
-The meaning of the flags is unknown.
+The meaning of the flags is unknown. All of the sounds are monaural (as we would expect).
 
 == Sample Format ==
 The samples are big-endian, 16-bit signed integers. There is no compression. Note that although the samples are 16 bit, the data all range from -128 to +127, i.e. 8 bit - the high bits are unused.
