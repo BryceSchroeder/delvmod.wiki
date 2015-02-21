@@ -1,0 +1,15 @@
+The format of sounds stored in subindex 144 identifies itself by a magic number as 'asnd'. It stores uncompressed sound in a rather odd and inefficient (in terms of disk storage) format. The name 'asnd' might refer to the "Ambrosia Sound Tool," which Delver uses.
+
+== Header ==
+
+||'''Item'''||'''Type'''||'''Value'''||
+||Magic Number|| char[4] || 'asnd' (0x61736E64) ||
+||Duration|| uint32 ||  (see below) ||
+||Sample Rate || uint16 || Frequency in Hz ||
+||Flags|| uint16 || Usually 0 ||
+||Sample Data || sint16[] || Duration*1024 + 512 Samples Follow||
+
+The meaning of the flags is unknown.
+
+== Sample Format ==
+The samples are big-endian, 16-bit signed integers. There is no compression. Note that although the samples are 16 bit, the data all range from -128 to +127, i.e. 8 bit - the high bits are unused.
