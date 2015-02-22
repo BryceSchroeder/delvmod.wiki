@@ -1,3 +1,30 @@
+== Header ==
+The map begins with a 32-byte header.
+
+||'''Field'''||'''Type'''||'''Value'''||
+||Width||uint16||Width of the map, in tiles.||
+||Height||uint16||Height of the map, in tiles.||
+||Flags?||uint16||Always 0||
+||Size of roof data||uint16||0x40*size words (uint16) of roof data follow the header.||
+||Size of roof data||uint16|| Always the same. ||
+||Horizontal edge propagation||uint8||See below||
+||Vertical edge propagation||uint8||See below||
+||North exit port||uint16||Where does the player go if exiting off the north edge?||
+||East exit port||uint16||Same, but for east edge||
+||South exit port||uint16||Same, but for south edge||
+||West exit port||uint16||Same, but for west edge||
+||Padding||char[12]||Always 0s.||
+
+If an edge propagation parameter is 0, the world past the edge of the map appears black. (Also, the player cannot exit the map by walking off it, except to the north?) 
+If it is an integer (at least 1,2,4 and 8 are legal values) the world past the edge of the map is instead formed by copying the edge tiles, and this parameter controls the length of the repeated pattern. 
+
+Maps should not exceed 4096x4096 in size because prop coordinates are 12-bit.
+
+
+
+
+
+
 See [[Cythera Map Working Page]]
 
 Starts with two short integers, probably the dimensions of the map, e.g resource 8026:
