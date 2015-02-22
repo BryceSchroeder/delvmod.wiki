@@ -8,10 +8,11 @@ Starts with two short integers, probably the dimensions of the map, e.g resource
 
 Some other stuff, the meaning of which is yet to be elucidated, beyond that the overlined bytes are zero if there is not an extended block: 
 {{{
-                   _____   _____
+                   __A__   __B__
              00 00 00 00   00 00 04 04  00 00 00 8E
 00 00 00 8F  00 00 00 00   00 00 00 00  00 00 00 00
 }}}
+A == B, it seems. There will be A*0x80 bytes between the end of the header (byte index 0x20, the 33rd byte of the resource from the first) and the start of the map data.
 
 The total header size is 32 bytes.
 
