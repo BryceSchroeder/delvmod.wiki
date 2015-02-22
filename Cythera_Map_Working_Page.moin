@@ -1,4 +1,8 @@
 Interpreting the map data...
+The 10,11 bytes:
+00 00 - can't exit from map edge and no propagation of edge tiles
+XX YY  - length of pattern repeat to fill with (at least 1,2,4,8 are valid values)
+
 
 Headers  {{{
 8000  00 20 00 20 00 00 00 00 00 00 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
