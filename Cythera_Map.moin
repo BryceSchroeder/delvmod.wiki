@@ -35,6 +35,7 @@ Immediately follows the roof data (or header, if no roof data). It is stored lef
 ||'''Field'''||'''Type'''||'''Value'''||
 ||Map tiles||uint16[width*height]||Tiles making up the map||
 
+Note that the tiles can be [[Composed Tiles]]
 
 == Notes ==
 
