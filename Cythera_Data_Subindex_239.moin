@@ -2,7 +2,7 @@ These resources are very heterogeneous and low-entropy. Their purpose, if indeed
 
 [[Narthex]] used to become confused by some of these resources, thinking they are encrypted when they are in fact not. This is because their resource IDs lead to a degenerate case of the random number generator, causing all bytes 00 to be converted to the same value. Namely: F004, F00C, F014. Thus the entropy doesn't appear to change and Narthex defaults to guessing (wrongly) it is encrypted.
 
-Resources [[F008]], [[F004]] and [[F002]] have their own articles.
+Resources [[F013]], [[F008]], [[F004]] and [[F002]] have their own articles.
 
 
 {{{
@@ -23,7 +23,7 @@ Index 15, ID F00F Length: 1024 bytes     Probably an array of bytes. The values 
 Index 16, ID F010 Length: 16384 bytes    Low entropy, many nulls, non-null areas clustered together with possible header short. Interpreter memory image?
 Index 17, ID F011 Length: 32768 bytes    Mostly nulls, some scattered nonzero bytes. Interpreter memory image?
 Index 18, ID F012 Length: 32768 bytes    Similar to F011.
-Index 19, ID F013 Length: 131072 bytes   First 0x600 bytes relatively high entropy, the rest nulls. Weak evidence of 2-byte structure.
+Index 19, ID F013 Length: 131072 bytes   Composed Tile information
 Index 20, ID F014 Length: 123 bytes      Unterminated list of {short, null terminated string} pairs of varying length. Possibly interface related ("_WindWidth")
 Index 21, ID F015 Length: 179 bytes      Same format is F015, strings of very unclear purpose "Od_Trough1" and so forth, "Bellows" "Shutter" "Candle". May relate to the StoreRef field of props - debugging symbols?
 Index 22, ID F016 Length: 8192 bytes     No obvious structure, bytes are all 00 or 8x.
