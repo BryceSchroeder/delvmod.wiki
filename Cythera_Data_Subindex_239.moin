@@ -2,12 +2,12 @@ These resources are very heterogeneous and low-entropy. Their purpose, if indeed
 
 [[Narthex]] used to become confused by some of these resources, thinking they are encrypted when they are in fact not. This is because their resource IDs lead to a degenerate case of the random number generator, causing all bytes 00 to be converted to the same value. Namely: F004, F00C, F014. Thus the entropy doesn't appear to change and Narthex defaults to guessing (wrongly) it is encrypted.
 
-Resources [[F013]], [[F008]], [[F004]] and [[F002]] have their own articles.
+Resources [[F013]], [[F008]], [[F004]], [[F002]] and [[F000]] have their own articles.
 
 
 {{{
  ---- SUBINDEX 239 ---- 
-Index 0, ID F000 Length: 2048 bytes      Appears to contain 1024 2-byte integers, all entries after the first 396 being 0x0000.
+Index 0, ID F000 Length: 2048 bytes      Relates prop types to tiles. An array of 2-byte integers that are tile IDs. 
 Index 1, ID F001 Length: 66 bytes        Appears to contain 33 2-byte integers.
 Index 2, ID F002 Length: 32768 bytes     Appears to be 8192 4-byte records or perhaps integers. Many are 0x00000000. May be the tile attributes (walkability, etc)
 Index 4, ID F004 Length: 5786 bytes      Contains object names.
