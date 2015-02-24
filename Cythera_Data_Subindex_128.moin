@@ -1,3 +1,20 @@
+These resources contain lists of prop records, which describe objects in maps of the corresponding index. E.g. Object List 8129 is associated with Map 8029.
+Each record is 16 bytes. 
+
+||'''Field'''||'''Type'''||'''Value'''||
+|| Flags? || uint8 || 00 for objects in the level ||
+|| Coordinates X, Y|| 12 bits, 12 bits || Position of the object (or, points to index of prop this is inside) ||
+|| Aspect || 6 bits || Visual aspect (added to base tile ID, e.g. for animations) ||
+|| Prop type || 10 bits || What manner of dingus is this (index into F000 to determine what tile to use)||
+|| d1 || uint8 || First persistence data field ||
+|| d2 || uint8 || Second persistence data field ||
+|| Other Proper Reference? || uint32? || ||
+|| Storage reference || uint16 || Reference to the under-utilized storage mechanism used by bellows, troughs, shutters and candlesticks. ||
+|| Unknown || uint16 || ||
+
+
+== Working Notes
+
 Seems to contain lists of objects in maps of the corresponding index.
 E.g. Object List 8129 is associated with Map 8029.
 
