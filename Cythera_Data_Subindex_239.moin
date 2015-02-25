@@ -17,12 +17,12 @@ Index 8, ID F008 Length: 2048 bytes      Contains monster stats
 Index 9, ID F009 Length: 16384 bytes       Appears to be 1024 16-byte records, of which the first 64 are populated.
 Index 10, ID F00A Length: 1024 bytes       All zeros.
 Index 11, ID F00B Length: 5448 bytes       681 8-byte records, no visible length or terminator, some of which (not including the last) are zeros.
-Index 12, ID F00C Length: 4096 bytes       Slim evidence favors 2-byte records. Very high entropy. The last nonzero record is the 382nd of 2048.
+Index 12, ID F00C Length: 4096 bytes       Slim evidence favors 2-byte records. Very high entropy. The last nonzero record is the 382nd of 2048. Might have Tile IDs.
 Index 13, ID F00D Length: 500 bytes        166 3-byte records consisting of a short and a char. The list is terminated by 0x0000 (n.b. not 0x0000 0x00)
 Index 15, ID F00F Length: 1024 bytes       Probably an array of bytes. The values 00, 0E, 01-04 are the only seen. (All bits in the lower nybble.)
-Index 16, ID F010 Length: 16384 bytes    Contains faux prop information (6 bit aspect + 10 bit prop type) for each of 0x2000 the tiles, indexed by tile ID.)
-Index 17, ID F011 Length: 32768 bytes      Mostly nulls, some scattered nonzero bytes. Interpreter memory image?
-Index 18, ID F012 Length: 32768 bytes      Similar to F011.
+Index 16, ID F010 Length: 16384 bytes    Contains faux prop information (1 bit rotation, 5 bit aspect, 10 bit prop type) for each of 0x2000 the tiles, indexed by tile ID.)
+Index 17, ID F011 Length: 32768 bytes    Prop X offsets, in pixels, 1 byte per each of 32 aspects
+Index 18, ID F012 Length: 32768 bytes    Prop Y offsets, same format as F011
 Index 19, ID F013 Length: 131072 bytes   Composed Tile information
 Index 20, ID F014 Length: 123 bytes        Unterminated list of {short, null terminated string} pairs of varying length. Possibly interface related ("_WindWidth")
 Index 21, ID F015 Length: 179 bytes        Same format is F015, strings of very unclear purpose "Od_Trough1" and so forth, "Bellows" "Shutter" "Candle". May relate to the StoreRef field of props - debugging symbols?
