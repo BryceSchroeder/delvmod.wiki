@@ -22,7 +22,7 @@ These are 16-byte records. They probably initialize props on the map.
 
 Note that, per gandreas, altering these records should only affect creating a new game. Indeed, the [[Cythera Player File]] appears to contain resources of this type (81xx) although the IDs are slightly sparse.
 
-Resource 8105, Farmhouse cellar. A fine example, as it contains only two objects. (The ladder and the kidnapped lady Ariadne.)
+Resource 8105, Farmhouse cellar. A fine example, as it contains only two objects. (The ladder and the kidnapped lady Ariadne or maybe an egg)
 {{{
 00    001,003   08 2A   00 09   00 00 00 00  00 00 00 00
 42    003,003   20 5D   04 04   00 00 00 00  00 00 00 00
@@ -35,7 +35,7 @@ The ladder is located at 1,2 on the map (zero-based coordinates). But Cythera us
 
 Although, the ladder is a multi-tile prop (32x64). It lives in 8E38+1,2. Prop images start at 0x8E20, or 8E1C if roofs are counted. None of these appear to relate.
 
-The second entry might be Ariadne. 
+The second entry might be Ariadne, or an egg. 
 
 Gandreas has this to say about props - albeit presumably props in memory: 
 {{{
