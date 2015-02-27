@@ -1,6 +1,6 @@
 == General Nature ==
 
-The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption protects some parts of the file from casual examination; it must be admitted that despite its cryptographic weakness, it was nonetheless apparently sufficient to secure the file throughout Cythera's period of commercial viability.
+The Delver Archive (DelvTechWiki's name for it, the file format is not publicly named) is a resource container file. That is, it aggregates many logically separate resources into one file. A form of weak encryption is intended to protect some parts of the file from casual examination.
 
 The design is broadly similar to the resource fork familiar to all classic Mac programmers, although it almost totally lacks metadata - the Cythera executable is relied upon to know what the resources are and what should be done with them. The format uses four-byte integers for resource sizes and offsets throughout, so it can in principle store a maximum of four gigabytes of data. This would seem to be amply sufficient for its purposes. 
 
@@ -98,7 +98,7 @@ The purpose of bitwise ORing m with 1 is likely to avoid the case of m=0, which 
 
 === Algorithm ===
 
-The algorithm essentially combines the output of a pseudorandom number generator with the cleartext to yield the ciphertext. It does this byte-by-byte and there is no padding or salts. This implies that a one-byte change to the cleartext at an offset ''n'' will result in a one-byte change to the ciphertext at offset ''n'', and that the ciphertext is exactly as long as the plaintext. For these and other reasons, such as the cryptographic insufficiency of extremely elementary PRNG used, this algorithm is not secure. That being said, it did seem to have successfully secured Cythera against miscreants attempting to bypass its registration checks for the whole duration of its commercial viability, and the data file is first known to have been decrypted in 2014, some 15 years after the release of the game. 
+The algorithm essentially combines the output of a pseudorandom number generator with the cleartext to yield the ciphertext. It does this byte-by-byte and there is no padding or salts. This implies that a one-byte change to the cleartext at an offset ''n'' will result in a one-byte change to the ciphertext at offset ''n'', and that the ciphertext is exactly as long as the plaintext. For these and other reasons, such as the cryptographic insufficiency of extremely elementary PRNG used, this algorithm is not secure. 
 
 In any case, even if a stronger algorithm not susceptible to trivial attacks had been used, it is not truly possible to secure a game's data file by encrypting it -  by necessity the encryption key must be provided to the user along with the algorithm for decrypting it, in order that the game can decrypt the data and play it. The best that can be hoped for is to make the key and algorithm inconvenient to retrieve by hiding them in the executable.
 
