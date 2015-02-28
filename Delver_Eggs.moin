@@ -1,0 +1,12 @@
+
+Working notes.
+
+Egg in odemia 566, 
+
+Object type = 0x0E4 (same as chicken)
+
+d1 = ??? d2 = Percent chance to occur?
+
+aspect = 0
+
+Contents: Prop type = kind of monster. d1 = ai type or flags?  d2 = quantity of this monster to produce.
