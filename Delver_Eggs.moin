@@ -1,12 +1,19 @@
-
 Working notes.
 
 Egg in odemia 566, 
 
 Object type = 0x0E4 (same as chicken)
+What determines if it is a one-shot egg?
 
 d1 = ??? d2 = Percent chance to occur?
 
 aspect = 0
 
 Contents: Prop type = kind of monster. d1 = ai type or flags?  d2 = quantity of this monster to produce.
+
+||'''AI Type'''||'''Effect'''||'''Combat?'''||
+|| 0 || Do nothing? || No ||
+|| 8 || Stand guard || Yes ||
+|| 10 || wander randomly (about origin?) || No ||
+|| 15 || pace horizontally || No ||
+|| 16 || pace vertically || No ||
