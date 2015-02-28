@@ -1,4 +1,7 @@
 These resources contain lists of prop records, which describe objects in maps of the corresponding index. E.g. Object List 8129 is associated with Map 8029.
+
+[[List of Prop Types]] may be helpful.
+
 Each record is 16 bytes. 
 
 ||'''Field'''||'''Type'''||'''Value'''||
