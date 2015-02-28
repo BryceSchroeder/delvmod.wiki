@@ -13,6 +13,7 @@ Contents: Prop type = kind of monster. d1 = ai type or flags?  d2 = quantity of 
 
 ||'''AI Type'''||'''Effect'''||'''Combat?'''||
 || 0 || Do nothing? || No ||
+|| 6 || Look for trouble || Yes ||
 || 8 || Stand guard || Yes ||
 || 10 || wander randomly (about origin?) || No ||
 || 15 || pace horizontally || No ||
