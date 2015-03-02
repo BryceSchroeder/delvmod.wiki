@@ -8,8 +8,8 @@ This contains lists of things. Some of them seem to be globals that are referred
  ---- SUBINDEX 1 ---- 
 Index 1, ID 0201 Length: 2553 bytes
 		List of character names (Hector, Magpie, etc.)
-                The list is packed cstrings. Preceding it are 4-byte records consisting of an irregularly increasing integer
-                (goes up by 2-9ish) and the constant value 0x6508 (usually.)
+                The list is packed cstrings. Preceding it are 4-byte records with an constant value 0x9165 
+                (usually) and an integer pointing to the offset of a string.
 Index 3, ID 0203 Length: 111 bytes
 		List of class names (mage, ect.)
 Index 4, ID 0204 Length: 934 bytes
