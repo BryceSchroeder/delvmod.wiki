@@ -10,3 +10,12 @@ The redelv Prop List editor has fairly powerful searching functionality. Obvious
 ||&||Value bitwise-anded with X is not zero|| Flags: &0x01 ||
 ||!&||Value bitwise-anded with X is zero|| Flags: !&0x18 ||
 ||(No operator)||Value is exactly X || Index: 35 ||
+||/||Value in cell contains the regular expression X||PropType: /(goat)|(chicken) ||
+||||''Another Example:''||PropType: /door||
+
+Match conditions are ordinarily integers (decimal, with no prefix, or hexidecimal, prefixed with 0x) but can also have one of three special formats used for matching locations.
+||||||'''redelv match operand formats'''||
+||'''Operator'''||'''Condition'''||'''Example'''||
+||x,y||Location in coordinates||Location: 23,10||
+||#x||Inside character inventory||Location: #1||
+||@x||Inside container||Location: @559||
