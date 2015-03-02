@@ -1,0 +1,12 @@
+The redelv Prop List editor has fairly powerful searching functionality. Obviously, one can type a value into the "Search by..." bar and see only props matching that value. But if instead of putting just a number in the field, you can specify a matching condition other than "exactly equal." 
+
+||||||'''redelv match conditions'''||
+||'''Operator'''||'''Condition'''||'''Example'''||
+||>||Value is greater than X||Flags: >0||
+||<||Value is less than X||Index: <0xFF||
+||>=||||Value is greater than or equal to X||
+||<=||||Value is less than or equal to X||
+||!=||Value is not equal to X||d2: !=10||
+||&||Value bitwise-anded with X is not zero|| Flags: &0x01 ||
+||!&||Value bitwise-anded with X is zero|| Flags: !&0x18 ||
+||(No operator)||Value is exactly X || Index: 35 ||
