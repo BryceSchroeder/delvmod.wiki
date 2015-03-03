@@ -18,3 +18,4 @@
 
 
 == Working Notes ==
+Scripts for an object are located in 0x1000 + proptype.
