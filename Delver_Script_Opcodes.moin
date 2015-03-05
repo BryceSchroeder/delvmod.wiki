@@ -10,6 +10,7 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 ||43 ww ww ww ww|| push (wwwwwwww)||Push word onto the stack|| Is the word 3 bytes or 4? The field is 4, at any rate||
 ||44 (chars) 00 || push "chars" ||Push a null-terminated string onto the stack||||
 ||||||''Arithmetic''||
+||4A|| add || Pop two operands from the stack, add, and push result onto the stack || ||
 ||4B|| sub || Pop two operands from the stack, subtract, and push result onto the stack || ||
 ||4C|| mul || Pop two operands from the stack, multiply, and push result onto the stack || ||
 ||||||''Comparisons''||
@@ -17,6 +18,9 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 ||||||''Bitwise Operations''||
 ||5A|| shl || Left shift || ||
 ||||||''Data Structures''||
-||62 xx||field xx||Replace the top stack item with the value retrieved from its field xx||||
+||62 xx||field .xx||Replace the top stack item with the value retrieved from its field xx||||
 ||||||''Subroutines''||
 ||81 aa bb|| || || Always starts functions/methods. aa might be number of args, bb number of local variables?||
+||||||''Local variables''||
+||82 aa|| push &locals[a]||Push reference to local variable onto the stack.||Maybe it is only for storing?||
+||8D aa|| push locals[a]||Push local variable onto the stack.||||
