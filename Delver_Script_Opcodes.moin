@@ -12,11 +12,11 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 ||||||''Arithmetic''||
 ||4B|| sub || Pop two operands from the stack, subtract, and push result onto the stack || ||
 ||4C|| mul || Pop two operands from the stack, multiply, and push result onto the stack || ||
-||81 aa bb|| || || Always starts functions/methods. aa might be number of args, bb number of local variables?||
 ||||||''Comparisons''||
 ||51|| gt || Greater than || Not known if it pushes a truth value onto the stack or sets a flag. (Probably the former, though)||
 ||||||''Bitwise Operations''||
 ||5A|| shl || Left shift || ||
 ||||||''Data Structures''||
 ||62 xx||field xx||Replace the top stack item with the value retrieved from its field xx||||
- 
+||||||''Subroutines''||
+||81 aa bb|| || || Always starts functions/methods. aa might be number of args, bb number of local variables?||
