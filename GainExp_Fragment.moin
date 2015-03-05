@@ -60,3 +60,5 @@ This sequence of constants is the same as the GainExp fragment.
    40 
 8B 41 00 40
 }}}
+
+See also [[Delver Script Opcodes]]
