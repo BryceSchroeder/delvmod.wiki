@@ -1,0 +1,22 @@
+S0 - top of stack; S1 - item below S0 on stack; S2 - item below S1, etc.
+P0 - function call parameter 1; P1 - parameter 2; etc.
+
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||||||''Parameters''||
+||3n||push argv[n]||Push call parameter n onto the stack||
+||||||''Immediate data''||
+||40|| || || Is there a register? ||
+||41 bb||push (bb)||Push byte onto stack||
+||43 ww ww ww ww|| push (wwwwwwww)||Push word onto the stack|| Is the word 3 bytes or 4? The field is 4, at any rate||
+||44 (chars) 00 || push "chars" ||Push a null-terminated string onto the stack||||
+||||||''Arithmetic''||
+||4B|| sub || Pop two operands from the stack, subtract, and push result onto the stack || ||
+||4C|| mul || Pop two operands from the stack, multiply, and push result onto the stack || ||
+||81 aa bb|| || || Always starts functions/methods. aa might be number of args, bb number of local variables?||
+||||||''Comparisons''||
+||51|| gt || Greater than || Not known if it pushes a truth value onto the stack or sets a flag. (Probably the former, though)||
+||||||''Bitwise Operations''||
+||5A|| shl || Left shift || ||
+||||||''Data Structures''||
+||62 xx||field xx||Replace the top stack item with the value retrieved from its field xx||||
+ 
