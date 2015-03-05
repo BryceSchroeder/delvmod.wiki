@@ -26,3 +26,37 @@ A search for resources containing 0x000064, 0x00FFFF and 0xFFFFFF (i.e. 100, 655
 }}}
 
 This sequence of constants is the same as the GainExp fragment. 
+
+0E8B
+{{{
+81 02 01 
+   82 00 30 62 1A 
+   40 
+   8D 00 31 4A 
+   43 00 00 FF FF // if oldexp + amount < 0x0ffff
+   4F 
+   40 
+   00 23 
+   86 1A 30 
+   40 
+   30 62 1A 31 4A 
+   40 
+   88 00 2D 
+   86 1A 30 
+   40 
+   43 00 00 FF FF // char.exp = 0x0ffff
+   40 
+   8D 30 62 1A 
+   41 01       // 1 << (char.level  or char.leevl -1 
+   30 62 1B 
+   41 01      // char.level - 1 or 1 << 
+   4B 5A 
+   41 64     // * 100
+   4C 51 
+   40 
+   00 48 
+   9F 0E 86 30 
+   41 01        // probably parameter char,1)
+   40 
+8B 41 00 40
+}}}
