@@ -15,7 +15,7 @@ But then we have this...
 }}}
 
 There are three bytes before the string begins, all of which is completely accounted for.
-The 0A presumably terminates the string, but WHAT MARKS THE BEGINNING? 
+The 0x0A presumably terminates the string as well as printing it to the console, but WHAT MARKS THE BEGINNING? 
 Why doesn't the VM execute Y (0x59) as an opcode? Granted, we don't know for sure that 0x59 is a valid
 opcode (0x5A is ''left shift'', so it could be right shift or something) but many opcodes are perfectly
 valid ascii printing characters, e.g. 0x4A is the ''add'' opcode, and the ASCII letter 'J'. 
