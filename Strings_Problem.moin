@@ -48,3 +48,18 @@ Output:
 You can't dig here!
 Foo
 }}}
+
+{{{
+81 01 00 "You can't dig here! 00 Squirrels 0A 8B 41 00 40
+
+Output:
+You can't dig here!Squirrels
+}}}
+
+
+{{{
+81 01 00 "You can't dig here! 00 Squirrels 00 8B 41 00 40
+
+Output:
+You can't dig here!Squirrels
+}}}
