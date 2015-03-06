@@ -15,7 +15,8 @@ But then we have this...
 }}}
 
 There are three bytes before the string begins, all of which is completely accounted for.
-The 0x0A presumably terminates the string as well as printing it to the console, but WHAT MARKS THE BEGINNING? 
+The 0x0A is just a linefeed, leaving open the question of termination (perhaps any nonprinting character
+terminates it) but WHAT MARKS THE BEGINNING? 
 Why doesn't the VM execute Y (0x59) as an opcode? Granted, we don't know for sure that 0x59 is a valid
 opcode (0x5A is ''left shift'', so it could be right shift or something) but many opcodes are perfectly
 valid ascii printing characters, e.g. 0x4A is the ''add'' opcode, and the ASCII letter 'J'. 
@@ -23,8 +24,9 @@ valid ascii printing characters, e.g. 0x4A is the ''add'' opcode, and the ASCII 
 This does not leave any nice possibilities that I have thought of so far:
   * 'Y' is a special case. (And at least ' ' is also handled this way, if so.)
   * The VM sees the local stack is empty and infers that it can't be an opcode
+  * The default is string-to-output, not code or even string-to-stack (although perhaps it is string-to-stack and the caller is printing it.)
 
-It also appears that many things besides 0x00 or 0x0A can terminate a string, including at least 8x series opcodes - perhaps any nonprinting character.
+It also appears that many things besides 0x00 can terminate a string, including at least 8x series opcodes - perhaps any nonprinting character.
 This falls more into the expected range of weird optimizations, though.
 
 == Mutations ==
