@@ -1,0 +1,28 @@
+A problem in decyphering the Delver scripting system is how strings are stored.
+
+Often, it's something like this
+{{{
+0x44 "A null-terminated string"      <- push a cstring onto the stack
+}}}
+And all is good.
+
+But then we have this...
+{{{
+3039:                             
+    81 01 00                       New subroutine with one parameter and no local variables                
+    You can't dig here! 0A         This prints a string to the console
+    8B 41 00 40                    Return nothing (or possibly 0, but more likely nothing)
+}}}
+
+There are three bytes before the string begins, all of which is completely accounted for.
+The 0A presumably terminates the string, but WHAT MARKS THE BEGINNING? 
+Why doesn't the VM execute Y (0x59) as an opcode? Granted, we don't know for sure that 0x59 is a valid
+opcode (0x5A is ''left shift'', so it could be right shift or something) but many opcodes are perfectly
+valid ascii printing characters, e.g. 0x4A is the ''add'' opcode, and the ASCII letter 'J'. 
+
+This does not leave any nice possibilities that I have thought of so far:
+  * 'Y' is a special case. (And at least ' ' is also handled this way, if so.)
+  * The VM sees the local stack is empty and infers that it can't be an opcode
+
+It also appears that many things besides 0x00 or 0x0A can terminate a string, including at least 8x series opcodes - perhaps any nonprinting character.
+This falls more into the expected range of weird optimizations, though.
