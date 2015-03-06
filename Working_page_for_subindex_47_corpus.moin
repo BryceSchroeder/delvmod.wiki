@@ -90,59 +90,63 @@ Index 67, ID 3043 Length: 161 bytes
 === 7-byte Subindex 47 Resources ===
 {{{
 3001, 3009, 300D, 300E, 3010, 3011, 3014, 3035:
-    81 01 00                           
-    8B 41 00 40
+    81 01 00               SubXXXX(arg1):                        
+    8B 41 00 40                return 0 # Maybe this is returning none? What is the calling convention?
+
+
 
 3006, 300A, 301B, 303D:  
-    81 02 00                           
-    8B 41 00 40
+    81 02 00              SubXXXX(arg1,arg2):            
+    8B 41 00 40               return 0
 
 300B:
-    81 03 00                           
-    8B 41 00 40
+    81 03 00              SubXXXX(arg1,arg2,arg3):
+    8B 41 00 40               return 0
 
 }}}
 
 === 11-byte === 
 {{{
 3003:
-    81 01 00   
-    8B 41 00 40             
-    8B 41 00 40
+    81 01 00            Sub3003(arg1):
+    8B 41 00 40             return 0  # Maybe it has a side effect on the return stack?
+    8B 41 00 40             return 0 ??
 }}}
 
 === 14-byte Subindex 47 Resources ===
 {{{
 3002: 
-    81 01 00   
-    8B 43 50 00 FF FF 40    
-    8B 41 00 40
+    81 01 00                   Sub3002(arg1):
+    8B 43 50 00 FF FF 40           return 0x5000FFFF, 0
+    8B 41 00 40                    
 
 3012, 3013, 3018:
-    81 01 00   
-    8B 43 50 00 00 01 40    
+    81 01 00                   Sub30xx(arg1):
+    8B 43 50 00 00 01 40           return 0x50000001, 0
     8B 41 00 40
 
 3017, 303E:
-    81 02 00   
-    8B 43 50 00 00 00 40    
+    81 02 00                  Sub30xx(arg1,arg2):
+    8B 43 50 00 00 00 40           return 0x50000000, 0
     8B 41 00 40
 }}}
 
 === 19-byte subindex 47 resource 3021 ===
 {{{
-    81 05 00
-    8B 9C 0C 00 31 40 30 32 33 34 40 40
+    81 05 00                                  Sub3021(arg1,arg2,arg3,arg4,arg5):
+    8B                                            return Sub9C0C??(arg2)(arg1,arg3,arg4,arg5), 0
+       9C 0C 00 31 40 
+         30 32 33 34    40 40           
     8B 41 00 40
 }}}
 
 === 27-39 bytes and selected longer ones ===
 {{{
 
-3039: 27 bytes
-    81 01 00   
-    You can't dig here! 0A   
-    8B 41 00 40
+3039: 27 bytes                                
+    81 01 00                           Sub3039(arg1):                     
+    You can't dig here! 0A                 print "You can't dig here!"
+    8B 41 00 40                            return 0
 300C:
     81 01 00      
     You are met with stony silence. 0A                           
