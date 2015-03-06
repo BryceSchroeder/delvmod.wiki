@@ -26,3 +26,25 @@ This does not leave any nice possibilities that I have thought of so far:
 
 It also appears that many things besides 0x00 or 0x0A can terminate a string, including at least 8x series opcodes - perhaps any nonprinting character.
 This falls more into the expected range of weird optimizations, though.
+
+== Mutations ==
+{{{
+3039:                             
+    81 01 00                                       
+    44 You can't dig here! 0A        
+    8B 41 00 40                   
+
+Output:
+DYou can't dig here!
+}}}
+
+{{{
+3039:                             
+    81 01 00                                       
+    44 You can't dig here! 0A Foo 0A      
+    8B 41 00 40 
+
+Output:
+You can't dig here!
+Foo
+}}}
