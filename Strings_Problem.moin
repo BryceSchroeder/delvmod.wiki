@@ -63,3 +63,5 @@ You can't dig here!Squirrels
 Output:
 You can't dig here!Squirrels
 }}}
+
+Substituting 00 for 0A results in no linefeed. Omitting it entirely has the same result.
