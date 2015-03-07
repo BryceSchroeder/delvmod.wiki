@@ -3,17 +3,18 @@
     90 01 
        00 00 00 01                 ; Method 24
 
-    81 01 01                       ; Method 02
-       82 00    45 00 B4 
-          90 08             ; 90 nn must be analogous to A0 nn...
-             90 1F 00 32    ; Here we see 901F, with global meaning
-             90 1F 00 44    ; Possibly this is static local data for this method, only loaded 
-             90 1F 00 53    ; once into a global table?
-             90 1F 00 68 
-             90 1F 00 7B 
-             90 1F 00 8B 
-             90 1F 00 9D 
-             90 1F 00 B3 
+    81 01 01                       ; Method 02 (Returns name of object)
+       82 00                   ; local00 = ...
+          45 00 B4             ;  Load 0xb4 bytes onto stack
+             90 08             ;  90 nn must be analogous to A0 nn...
+                90 1F 00 32    ;  Here we see 901F, with global meaning
+                90 1F 00 44    ;   Possibly this is static local data for this method, only loaded 
+                90 1F 00 53    ;   once into a global table? It has been determined that this is 
+                90 1F 00 68    ;   loaded each time the game starts, at least.
+                90 1F 00 7B 
+                90 1F 00 8B 
+                90 1F 00 9D 
+                90 1F 00 B3 
          32: "Sustenance Potion" 00
          44: "Healing Potion" 00
          53: "Mage's Friend Potion" 00
@@ -22,19 +23,24 @@
          8B: "Clear Mind Potion" 00
          9D: "Smith's Friend Potion" 00
          B3: "Far Sight Potion" 00
-         40
-       8B    00    30    62 03    46    40 
-       8B    41 00   40 
+         40 ; finish storing into local00
+       8B   ; return stack push (...   
+          00    ; push local00                   ; replacing with 00 41 03 46 40 causes them to all be called
+          30    ; push arg0                         ; free motion potions (aspect 3). Also, strmode output
+          62 03 ; get field3  - presumably .aspect      ;  of this method is not displayed
+          46    ; probably an array get-item operation -  0x4A is arithmetical add.
+          40 ; ... )
+       8B    41 00   40    ; probably returns the result code 0/success
 
-    81 01 00                        ; Method 09
+    81 01 00                        ; Method 09 (Use)
        8D    48 13 40 00  "Whom should quaff potion?" 0A   
-          8B    41 08   40 
+          8B    41 08   40  ; Probably tells it this needs UseOn
           8B    41 00   40 
 
-    81 02 00                        ; Method 0A
-       9C 0A 00    30   62 03    40    31    63 40    40 
-       A7    30    40 
-       8B    41 00    40 
+    81 02 00                        ; Method 0A (UseOn?)      ; The resources 0A00-0A07 are individual scripts mediating potion effects.
+       9C    0A 00    30   62 03    40    31    63 40    40   ; call 0A00[self.aspect] (target.field40) ; or maybe 63 40 is a cast to Monster?
+       A7    30    40       ;  deletes the potion (removing it causes the potion to persist.)
+       8B    41 00    40    ; return OK
 
     A0 07 
        50 00 FF FF 00 27 
