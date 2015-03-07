@@ -1,0 +1,46 @@
+{{{
+01 10 
+    90 01 00 00 00 01 
+
+    81 01 01 
+       82 00    45 00 B4 
+          90 08 
+             90 1F 00 32 
+             90 1F 00 44 
+             90 1F 00 53 
+             90 1F 00 68 
+             90 1F 00 7B 
+             90 1F 00 8B 
+             90 1F 00 9D 
+             90 1F 00 B3 
+         32: "Sustenance Potion" 00
+         44: "Healing Potion" 00
+         53: "Mage's Friend Potion" 00
+         68: "Free Motion Potion" 00
+         7B: "Antidote Potion" 00
+         8B: "Clear Mind Potion" 00
+         9D: "Smith's Friend Potion" 00
+         B3: "Far Sight Potion" 00
+         40
+       8B    00    30    62 03    46    40 
+       8B    41 00   40 
+
+    81 01 00 
+       8D    48 13 40 00  "Whom should quaff potion?" 0A   
+          8B    41 08   40 
+          8B    41 00   40 
+
+    81 02 00 
+       9C 0A 00    30   62 03    40    31    63 40    40 
+       A7    30    40 
+       8B    41 00    40 
+
+    A0 07 
+       50 00 FF FF 00 27 
+       90 1F 00 02 00 24 
+       90 1F 00 08 00 02 
+       90 1F 00 D0 00 09 
+       50 00 FF FF 67 65 
+       50 00 FF FF 00 0F 
+       90 1F 00 FB 00 0A
+}}}
