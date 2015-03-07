@@ -5,7 +5,7 @@ Index 1, ID 0101 Length: 1246 bytes
 
 
 A curious finding is that resource 0201 is indeed a list of character names. But the resource 0218 is the list of sign text, not 0202 (which does not even exist. There is likewise no resource 0200, 
-and tile names appear to be stored in resource F004. (This resource also contains object names, so I hesitate to match it to 'gTileNames' in any case, absent more information on if objects and tiles are unified in some respect.))
+and tile names appear to be stored in resource F004.
 
 Entries 96-116 at least appear to relate to events that the Interface can issue.
 
