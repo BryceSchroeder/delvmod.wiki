@@ -5,10 +5,10 @@
 
     81 01 01                       ; Method 02
        82 00    45 00 B4 
-          90 08 
-             90 1F 00 32 
-             90 1F 00 44 
-             90 1F 00 53 
+          90 08             ; 90 nn must be analogous to A0 nn...
+             90 1F 00 32    ; Here we see 901F, with global meaning
+             90 1F 00 44    ; Possibly this is static local data for this method, only loaded 
+             90 1F 00 53    ; once into a global table?
              90 1F 00 68 
              90 1F 00 7B 
              90 1F 00 8B 
