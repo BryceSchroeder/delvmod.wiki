@@ -67,3 +67,21 @@ You can't dig here!Squirrels
 }}}
 
 Substituting 00 for 0A results in no linefeed. Omitting it entirely has the same result.
+
+Putting an address right after 81 01 00 resulted in it being printed.
+8D seems to be the if-statement.
+{{{
+8D (code leaving truth value on top of stack) 40 ADDR ; Branch to addr if true. 
+}}}
+
+0 is false and 1 is true, at least.
+
+{{{
+88 ADDR
+}}}
+Branch unconditionally to addr. Parser will be in stringmode when it gets there. N.B. no termination (0x40) required.
+
+{{{
+82 nn 40
+}}}
+Local variable assignment
