@@ -22,7 +22,7 @@ Assembles to:
 }}}
 
 
-== Assignment statement == 
+== Assignment statement ==
 {{{
     set foo to ( ... )
 }}}
@@ -45,4 +45,50 @@ Assembles to:
 == Signal statement ==
 {{{
    signal n with ( ... )
+}}}
+
+
+
+Example: Potion object
+{{{
+table
+
+Unkn: 
+    data ( 0x00000001 )
+
+Look: 
+    function (self) 
+      with (potion_names)
+      set potion_names to (
+        push data (
+          "Sustenance Potion"
+          "Healing Potion"
+          "Mage's Friend Potion"
+          "Free Motion Potion"
+          "Antidote Potion"
+          "Clear Mind Potion"
+          "Far Sight Potion"
+        )
+      )
+      return (
+        push potion_names
+        push self
+        field .aspect
+        index
+      )
+      return ( push success )
+
+
+
+
+table: dispatch with (
+    0x5000 0xFFFF 0x0027
+    this   Unkn   0x0024
+    this   Look   look  
+    this   Use    use
+    0x5000 0xFFFF 0x6765
+    0x5000 0xFFFF 0x000F
+    this   UseOn  useon
+)
+
 }}}
