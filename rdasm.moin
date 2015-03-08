@@ -51,6 +51,14 @@ Assembles to:
 
 Example: Potion object
 {{{
+# example of an include
+include delver
+
+# example of a macro
+define SUCCESS ( return ( push 0x00 ) )
+
+# put the address of the table here (the engine expects this
+# for objects):
 table
 
 Unkn: 
@@ -76,10 +84,19 @@ Look:
         field .aspect
         index
       )
-      return ( push success )
+      SUCCESS
 
-
-
+Use:
+    function (self)
+      if ( global 0x13 ) 0
+      "Whom should quaff potion?\n"
+      return ( push USE_ON_CHARACTER )
+      SUCCESS 
+UseOn:
+    function(self, target)
+      call_array POTION_SCRIPTS (self field .aspect) with (target cast 0x40)
+      delete (self)
+      SUCCESS
 
 table: dispatch with (
     0x5000 0xFFFF 0x0027
@@ -92,3 +109,5 @@ table: dispatch with (
 )
 
 }}}
+
+48 - global?
