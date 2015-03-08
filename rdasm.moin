@@ -1,0 +1,48 @@
+''This page describes functionality that isn't finished yet. It may change a lot.''
+
+rdasm is an assembly language targeting the [[81 ... 40 Script Type]]. It is an alternative to developing scripts in the original [[Delver Script]] language compiled by [[DelvEd]], now known only through the [[GainExp Fragment]]. An invention of the [[redelv]] project, it is not known if there was any analog to it in the original Delver Engine toolchain developed by Glenn Andreas - one might speculate that a symbolic debugging facility existed. 
+
+The scripting system is based around statements of various sorts, although it also has a stack used for arithmetic and argument passing. (It could be considered a hybrid stack machine.)
+This is reflected in rdasm, which may look a little different from what one would expect a stack machine assembly language to look.
+
+== If statement ==
+
+{{{ 
+    if ( ... ) then label
+}}}
+
+Assembles to:
+{{{
+    8D ... 40 label-position
+}}}
+
+== Goto statement ==
+{{{
+    go to label
+}}}
+
+
+== Assignment statement == 
+{{{
+    set foo to ( ... )
+}}}
+
+== Complex Assignment statement ==
+{{{
+    set ( ... ) to ( ... )
+}}}
+
+== Script call statement ==
+{{{
+    call ressym with ( ... )
+}}}
+
+== System call statements ==
+{{{
+   syscallname with ( ... )
+}}}
+
+== Signal statement ==
+{{{
+   signal n with ( ... )
+}}}
