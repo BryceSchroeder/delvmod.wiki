@@ -33,7 +33,7 @@
        8B    41 00   40    ; probably returns the result code 0/success
 
     81 01 00                        ; Method 09 (Use)
-       8D    48 13 40 00  "Whom should quaff potion?" 0A   
+       8D    48 13 40 00 F3 "Whom should quaff potion?" 0A   
           8B    41 08   40  ; Probably tells it this needs UseOn - might also specify that it has to be on a character, as well
           8B    41 00   40 
 
