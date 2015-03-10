@@ -1,0 +1,5 @@
+List of globals, as used e.g. by the ''global XX' opcode, and global-setting command in [[Delver Scripts]].
+
+||'''Global'''||'''redelv Name'''||'''Description'''||'''Type'''||
+||0x09||-- ||The player character||Unknown||
+||0x05||-- ||The player character||Unknown||
