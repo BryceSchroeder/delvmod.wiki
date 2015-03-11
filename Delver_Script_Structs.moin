@@ -1,5 +1,5 @@
-||'''Prop'''||||||
-||'''Byte'''||'''Name'''||'''Comment'''||
+||||||'''Prop'''||
+||'''Field'''||'''Name'''||'''Comment'''||
 ||00||flags||UNCHECKED||
 ||01||x||UNCHECKED (you need to set both x and y to set an inside-other-prop location)||
 ||02||y||UNCHECKED||
