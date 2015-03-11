@@ -1,9 +1,19 @@
 ||||||||||'''Arithmetic'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||4A||add||pops two numbers from the stack, adds them, and pushes the result onto it.||||
+||4B||sub||pops two numbers from the stack, subtracts the upper from the lower, and pushes the result onto it.||||
+||4C||mul||pops two numbers from the stack, multiplies them, and pushes the result onto it.||||
+||4D||div||pops two numbers from the stack, divides the lower by the upper, and pushes the quotient onto it.||||
+||4E||mod||pops two numbers from the stack, divides the lower by the upper, and pushes the remainder onto it.||||
+
+||||||||||'''Constant values'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||41 XX||push.b||Push a signed 1-byte integer onto the stack||||
+||42 XX XX||push.s||Push a signed 2-byte integer onto the stack||||
 
 
 
-
+x13=19 x3=3
 
 ''Note: This below is out of date''
 Opcode 0x5E - what is it?
