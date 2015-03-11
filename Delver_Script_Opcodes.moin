@@ -6,16 +6,20 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Local Variables and Parameters'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||0x||pushl N||S <- locals[N]||Push the Nth local variable onto the stack.||
-||3x||pusha N||S <- args[N]||Push the Nth argument of the function onto the stack.||
+||0x||pushl x||S <- locals[x]||Push the xth local variable onto the stack.||
+||3x||pusha x||S <- args[x]||Push the xth argument of the function onto the stack.||
 
 
 ||||||||||'''Constant values'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||41 xx||pushb||S <- xx||Push a signed 1-byte integer onto the stack||
 ||42 xxxx||pushs||S <- xxxx||Push a signed 2-byte integer onto the stack||
-||43 xxxxxxxx||pushw||||
+||43 ffxxxxxx||pushw ffxxxxxx||Push a [[Word]]. (If ff=00, xxxxxx is a 24-bit signed integer||
 ||44 ... 00||pushc||S <- null terminated string ...||||
+
+||||||||||'''Globals'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||48 xx||global xx||S <- globals[xx]||See [[List of Globals]]||
 
 
 ||||||||||'''Arithmetic'''||
@@ -50,11 +54,12 @@ Lower-case letters are single hex digits.
 ||5C||and||S <- S1 && S0||||
 ||5D||or||S <- S1 or S0||||
 ||5E||not||S <- !S0||||
-||''5f''||op5F||S <- 0||Apparent behavior.||
+||''5F''||op5F||S <- 0||Apparent behavior.||
 
 ||||||||||'''Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||86 ff L 40 R 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
+||8A V 40||print||print V0||Can display booleans, strings, and objects.||
 
 x13=19 x3=3
 
