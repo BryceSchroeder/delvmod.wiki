@@ -53,6 +53,7 @@ Lower-case letters are single hex digits.
 ||''5f''||op5F||S <- 0||Apparent behavior.||
 
 ||||||||||'''Statements'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||86 ff L 40 R 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
 
 x13=19 x3=3
