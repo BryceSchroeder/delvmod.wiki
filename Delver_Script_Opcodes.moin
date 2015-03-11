@@ -61,10 +61,15 @@ Lower-case letters are single hex digits.
 ||5E||not||S <- !S0||||
 ||''5F''||op5F||S <- 0||Apparent behavior.||
 
+||||||||||'''Structure Fields'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||62 ff||field ff||S <- S0.ff||See [[Delver Script Structs]] for the field values.||
+
 ||||||||||'''Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||86 ff L 40 R 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
 ||8A V 40||print||print V0||Can display booleans, strings, and objects.||
+
 
 x13=19 x3=3
 
