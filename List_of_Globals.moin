@@ -1,5 +1,23 @@
 List of globals, as used e.g. by the ''global XX' opcode, and global-setting command in [[Delver Scripts]].
 
 ||'''Global'''||'''redelv Name'''||'''Description'''||'''Type'''||
-||0x09||-- ||The player character||Unknown||
-||0x05||-- ||The player character||Unknown||
+||0x00|| -- ||prints "9"||
+||0x01|| -- ||prints "morning" (probably time of day)||
+||0x02|| -- || Player character (name?) ||||
+||0x03|| -- || prints "???"||
+||0x04|| -- || printed "38572" (keeps adding 11 each movement)||
+||0x05||-- ||The player character (as a prop?)||Unknown||
+||0x06|| -- || print "5"||
+||0x07|| -- || prints "5" ||
+||0x08|| -- || prints None ||
+||0x09||-- ||The player character (also works as a prop...)||Unknown||
+||0x0A|| -- || Not printable ||
+||0x0b|| -- || prints None ||
+||0x0c|| -- || prints 100||
+||0x0e|| -- || prints 1 ||
+||0x0f|| -- || 25 ||
+||0x10|| -- || 8 ||
+||0x11|| -- || None ||
+||0x12|| -- || 0 ||
+||0x13|| -- || true ||
+||0x14-0x19|| -- ||None||
