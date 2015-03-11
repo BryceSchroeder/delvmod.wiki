@@ -18,6 +18,10 @@ Lower-case letters are single hex digits.
 ||44 ... 00||pushc||S <- null terminated string ...||||
 ||45 nnnn||pushd [ ... ]||S <- nnnn bytes of data ||At least arrays (0x90..) and tables (0xA0..) can be pushed.||
 
+||||||||||'''Indexing'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||46||S <- S1[S0]||Both lists and dictionaries can be indexed.||
+
 ||||||||||'''Globals'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||48 xx||global xx||S <- globals[xx]||See [[List of Globals]]||
