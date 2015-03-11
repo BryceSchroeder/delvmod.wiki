@@ -1,10 +1,22 @@
 The stack values are S0 (top of stack), S1 (the value below the top) etc, and are popped if not otherwise specified. E.g. we say
 S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the upper, and pushes the quotient onto it."
 
+If a statement involves multiple stacks, they will be designated by capital letters with analogous numbering.
+Lower-case letters are single hex digits.
+
+||||||||||'''Local Variables and Parameters'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||0x||pushl N||S <- locals[N]||Push the Nth local variable onto the stack.||
+||3x||pusha N||S <- args[N]||Push the Nth argument of the function onto the stack.||
+
+
 ||||||||||'''Constant values'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||41 XX||pushb||Push a signed 1-byte integer onto the stack||||
-||42 XX XX||pushs||Push a signed 2-byte integer onto the stack||||
+||41 xx||pushb||S <- xx||Push a signed 1-byte integer onto the stack||
+||42 xxxx||pushs||S <- xxxx||Push a signed 2-byte integer onto the stack||
+||43 xxxxxxxx||pushw||||
+||44 ... 00||pushc||S <- null terminated string ...||||
+
 
 ||||||||||'''Arithmetic'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
@@ -39,6 +51,9 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 ||5D||or||S <- S1 or S0||||
 ||5E||not||S <- !S0||||
 ||''5f''||op5F||S <- 0||Apparent behavior.||
+
+||||||||||'''Statements'''||
+||86 ff L 40 R 40||set.attr||L0.ff <- R0||||
 
 x13=19 x3=3
 
