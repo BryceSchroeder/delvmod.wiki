@@ -20,7 +20,7 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Indexing'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||46||S <- S1[S0]||Both lists and dictionaries can be indexed.||
+||46||index||S <- S1[S0]||Both lists and dictionaries can be indexed.||
 
 ||||||||||'''Globals'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
