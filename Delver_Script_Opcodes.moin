@@ -36,7 +36,7 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 ||||||||||'''Logical Operations'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||5C||and||S <- S1 && S0||||
-||5D||or||S <- S1 \|| S0||||
+||5D||or||S <- S1 or S0||||
 ||5E||not||S <- !S0||||
 ||''5f''||op5F||S <- 0||Apparent behavior.||
 
