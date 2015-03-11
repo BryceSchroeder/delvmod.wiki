@@ -14,7 +14,7 @@ Lower-case letters are single hex digits.
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||41 xx||pushb||S <- xx||Push a signed 1-byte integer onto the stack||
 ||42 xxxx||pushs||S <- xxxx||Push a signed 2-byte integer onto the stack||
-||43 ffxxxxxx||pushw ffxxxxxx||S <- ffxxxxxx||Push a [[Word]]. (If ff=00, xxxxxx is a 24-bit signed integer||
+||43 fxxxxxxx||pushw fxxxxxxx||S <- fxxxxxxx||Push a [[Word]]. (If ff=00, xxxxxx is a 24-bit signed integer||
 ||44 ... 00||pushc||S <- null terminated string ...||||
 ||45 nnnn||pushd [ ... ]||S <- nnnn bytes of data ||At least arrays (0x90..) and tables (0xA0..) can be pushed.||
 
