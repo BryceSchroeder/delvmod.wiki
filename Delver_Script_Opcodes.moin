@@ -29,11 +29,16 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 ||56||andb||S <- S1 & S0||||
 ||57||orb||S <- S1 | S0||||
 ||58||xorb||S <- S1 ^ S0||||
-||59||not||S <- ~S0||||
+||59||notb||S <- ~S0||||
 ||5A||lsh||S <- S0 << S1||||
 ||5B||rsh||S <- S0 >> S1||||
 
-
+||||||||||'''Logical Operations'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||5C||and||S <- S1 && S0||||
+||5D||or||S <- S1 || S0||||
+||5E||not||S <- !S0||||
+||''5f''||op5F||S <- 0||Apparent behavior.||
 
 x13=19 x3=3
 
