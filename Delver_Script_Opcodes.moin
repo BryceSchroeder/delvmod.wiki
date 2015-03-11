@@ -3,8 +3,8 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 
 ||||||||||'''Constant values'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||41 XX||push.b||Push a signed 1-byte integer onto the stack||||
-||42 XX XX||push.s||Push a signed 2-byte integer onto the stack||||
+||41 XX||pushb||Push a signed 1-byte integer onto the stack||||
+||42 XX XX||pushs||Push a signed 2-byte integer onto the stack||||
 
 ||||||||||'''Arithmetic'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
@@ -13,6 +13,7 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 ||4C||mul||S <- S1 * S0||||
 ||4D||div||S <- S1 / S0||||
 ||4E||mod||S <- S1 % S0||||
+||55||neg||S <- -S0||||
 
 ||||||||||'''Comparisons'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
@@ -22,6 +23,16 @@ S <- S1 % S0 to mean "pops two numbers from the stack, divides the lower by the 
 ||52||ge||S <- S1 >= S0||||
 ||53||ne||S <- S1 != S0||||
 ||54||eq||S <- S1 == S0||||
+
+||||||||||'''Bitwise Operations'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||56||andb||S <- S1 & S0||||
+||57||orb||S <- S1 | S0||||
+||58||xorb||S <- S1 ^ S0||||
+||59||not||S <- ~S0||||
+||5A||lsh||S <- S0 << S1||||
+||5B||rsh||S <- S0 >> S1||||
+
 
 
 x13=19 x3=3
