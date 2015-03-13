@@ -74,7 +74,7 @@ Lower-case letters are single hex digits.
 ||||||||||'''Unknown Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 || 84 A 40 B 40 C 40 || || Unknown || See 3005 ||
-|| 93 S... 40|| See 0816.||
+|| 93 S... 40|| || || See 0816.||
 
 
 ||||||||||'''Unknown Expressions'''||
@@ -87,8 +87,8 @@ Lower-case letters are single hex digits.
 
 
 ''Note: This below is out of date''
-
-
+What is going on with 080E and 1802, with nested functions...
+080c
 Spell: sleep
 {{{
 8D 
