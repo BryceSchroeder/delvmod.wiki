@@ -67,14 +67,23 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||86 ff L 40 R 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
-||8A V 40||print||print V0||Can display booleans, strings, and objects.||
+||86 ff L... 40 R... 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
+||8A V... 40||print||print V0||Can display booleans, strings, and objects.||
+
+||||||||||'''Unknown Statements'''||
+|| 84 A... 40 B... 40 C... 40||--||Unknown.||See 3005|| 
+|| 93 S... 40|| See 0816.||
+
+||||||||||'''Unknown Expressions'''||
+|| 6A xx xx || -- ||Unknown|| See 0E87||
 
 
-x13=19 x3=3
+
+
+
 
 ''Note: This below is out of date''
-Opcode 0x5E - what is it?
+
 
 Spell: sleep
 {{{
@@ -115,4 +124,5 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 ||81 aa bb|| || || Always starts functions/methods. aa might be number of args, bb number of local variables?||
 ||||||''Local variables''||
 ||82 aa|| push &locals[a]||Push reference to local variable onto the stack.||Maybe it is only for storing?||
+
 ||8D aa|| push locals[a]||Push local variable onto the stack.||||
