@@ -71,11 +71,13 @@ Lower-case letters are single hex digits.
 ||8A V... 40||print||print V0||Can display booleans, strings, and objects.||
 
 ||||||||||'''Unknown Statements'''||
-|| 84 A... 40 B... 40 C... 40||--||Unknown.||See 3005|| 
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+|| 84 A... 40 B... 40 C... 40|| ||Unknown.||See 3005|| 
 || 93 S... 40|| See 0816.||
 
 ||||||||||'''Unknown Expressions'''||
-|| 6A xx xx || -- ||Unknown|| See 0E87||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+|| 6A xx xx ||   ||Unknown|| See 0E87||
 
 
 
