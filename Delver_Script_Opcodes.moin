@@ -73,8 +73,9 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Unknown Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+|| 84 A 40 B 40 C 40 || || Unknown || See 3005 ||
 || 93 S... 40|| See 0816.||
-|| ||84 A... 40 B... 40 C... 40|| ||Unknown.||See 3005|| 
+
 
 ||||||||||'''Unknown Expressions'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
