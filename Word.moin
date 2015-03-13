@@ -3,7 +3,7 @@
 ||0x1 xxxxxxx|| Pointer?||
 ||0x2 xxxxxxx|| see 1806 ||
 ||0x3 iii rrrr|| Resource rrrr, index entry iii (not sure if non-array resources can be loaded)||
-||0x4040 0001||Player character name. What is it generally?||See 0809, 'wher' functionality.||
+||0x404000 cc||Character cc. ||E.g. 0x40400001 is the player character.||
 ||0x5 000 0000|| False value||
 ||0x5 000 0001|| True value||
 ||0x5 000 FFFF|| None value||
