@@ -5,6 +5,18 @@ rdasm is an assembly language targeting the [[81 ... 40 Script Type]]. It is an 
 The scripting system is based around statements of various sorts, although it also has a stack used for arithmetic and argument passing. (It could be considered a hybrid stack machine.)
 This is reflected in rdasm, which may look a little different from what one would expect a stack machine assembly language to look.
 
+
+
+
+
+
+
+
+
+
+
+'' Stuff below is out of date: ''
+
 == If statement ==
 
 {{{ 
