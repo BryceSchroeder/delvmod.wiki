@@ -71,10 +71,16 @@ Lower-case letters are single hex digits.
 ||8A V... 40||print||print V0||Can display booleans, strings, and objects.||
 
 
+||||||||||'''System'''||
+||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||A7 T... 40||del ( ... )|| Deletes T0. Has been tested with props.||Does it work on other sorts of things?||
+
+
 ||||||||||'''Unknown Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 || 84 A 40 B 40 C 40 || || Unknown || See 3005 ||
 || 93 S... 40|| || || See 0816.||
+
 
 
 ||||||||||'''Unknown Expressions'''||
