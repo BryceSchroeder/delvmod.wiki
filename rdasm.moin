@@ -1,4 +1,6 @@
 ''This page describes functionality that isn't finished yet. It may change a lot.''
+Replacement working page: [[rdasm2]]
+
 
 rdasm is an assembly language targeting the [[81 ... 40 Script Type]]. It is an alternative to developing scripts in the original [[Delver Script]] language compiled by [[DelvEd]], now known only through the [[GainExp Fragment]]. An invention of the [[redelv]] project, it is not known if there was any analog to it in the original Delver Engine toolchain developed by Glenn Andreas - one might speculate that a symbolic debugging facility existed. 
 
