@@ -1,3 +1,31 @@
+{{{
+81 04 00               func 4 args, 0 locals         def func(arg0,arg1,arg2,arg3):
+
+  86 0B                setfield 0x0B                     arg3.field_0B = arg0
+     33                argv[3]
+   40                  end-lhs
+     30                argv[0]
+   40                  end-rhs
+
+  86 00                setfield 0x00                     arg3.field_00 = 0x10
+     33                argv[3]
+   40                  end-lhs
+     41 10             push-byte 0x10                    return True
+  40                   end-rhs
+
+
+  8B                   return
+    43 50 00 00 01     push-word True
+  40                   end-return
+
+  8B                   return 
+    41 00              push-byte 0
+  40                   end-return
+
+}}}
+
+
+
 === Opcode 8B ===
 {{{
 8B 30 41 0C 4B 41 04 4D 40
