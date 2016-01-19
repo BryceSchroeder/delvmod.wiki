@@ -75,8 +75,8 @@ Lower-case letters are single hex digits.
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||A7 T... 40||del ( ... )|| Deletes T0. Has been tested with props.||Does it work on other sorts of things?||
 ||AC S... 40||randint||S <- randint(min=S1,max=S0)||Generates a random integer from min to max inclusive.||
-||C1 S... 40||setbit||setbit(object=S1, whichbit=S0||Sets a bit (e.g. applies a status effet)||
-||C2 S... 40||cearbit||clearbit(object=S1, whichbit=S0||Clears a bit/flag (e.g. cures poisoning)||
+||C1 S... 40||setbit||setbit(object=S1, whichbit=S0)||Sets a bit (e.g. applies a status effet)||
+||C2 S... 40||cearbit||clearbit(object=S1, whichbit=S0)||Clears a bit/flag (e.g. cures poisoning)||
 ||C4 S... 40||testbit||S <- testbit(object=S1, whichbit=S0)||e.g. 9 as the second parameter tests for poisoning||
 ||D3 S... 40||playsound||playsound(which=S2, x=S1, y=S0)||Plays a sound; the which parameter is the low byte of the sound resid.||
 ||E1 S... 40||magicaura||magicaura(whom=S1, color=S0)||Makes a prop glow as when casting a spell. Color is a word (0x43 .. .. .. ..), low byte is color.||
