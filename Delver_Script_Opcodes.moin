@@ -149,3 +149,4 @@ If true, player character is male
     49 05 00 00 10 
   40 01 FF
 }}}
+This predicate only occurs as such. It would be interesting to find any other examples of 0x49. The sequence after it is also very puzzling. You would think this would either be a property of the player character or more likely a global variable, but apparently not.
