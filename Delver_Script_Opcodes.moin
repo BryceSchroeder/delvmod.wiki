@@ -142,3 +142,10 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 ||82 aa|| push &locals[a]||Push reference to local variable onto the stack.||Maybe it is only for storing?||
 
 ||8D aa|| push locals[a]||Push local variable onto the stack.||||
+
+If true, player character is male
+{{{
+  8D 
+    49 05 00 00 10 
+  40 01 FF
+}}}
