@@ -73,6 +73,7 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||A6 T... 40||???||???||Seein in 1A21, Rune_of_Pain.UseAt()||
 ||A7 T... 40||del ( ... )|| Deletes T0. Has been tested with props.||Does it work on other sorts of things?||
 ||A8 S... 40||createprop(short, proptype, byte,byte||Creates props. ||see 0x1878:0x966, Sabinate gives the pc a mushroom.(0x0001,0x010f,0,0)||
 ||||||||||At least the upper bits of the proptype are flags or maybe aspect?. e.g. pelagon giving 4th shard: (1,0x825,0,0) - glowing crystal is 0x025. last two numbers might be the persistence values, first might be the destination.)||
