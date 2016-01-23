@@ -206,12 +206,12 @@ class Paper(DObj):
         LA9:
         if self.aspect >= 2: goto LD6
  
-        call_resource(0x0E64, (self, ref(0x3000,0x0219) + self.d1, 33, 3, 38, 44, 0x000000B6, 0x000000B8))
+        call_resource(0x0E64, (self, resource(0x0219) + self.d1, 33, 3, 38, 44, 0x000000B6, 0x000000B8))
 
         goto LF4
 
         LD6:
-        call_resource(0x0E65, (self, ref(0x3000,0x0219) + self.d1, 17, 39, 52, 0x000000BC, 0x00000095))
+        call_resource(0x0E65, (self, resource(,0x0219) + self.d1, 17, 39, 52, 0x000000BC, 0x00000095))
 
         LF4:
         return
