@@ -74,6 +74,7 @@ Lower-case letters are single hex digits.
 ||||||||||'''Flow Control'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||8D C... 40 aa aa||ifn||Goto aaaa if not C0||The basic conditional. (Tested)||
+||88 aa aa||goto||Branch unconditionally to aa aa||||
 
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
