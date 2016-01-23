@@ -41,3 +41,5 @@ global9 cast: Bellerophon
 
 
 }}}
+
+Casting semantics: casting will make istype stop saying it is part of the old type, even if the new type inherits from the old type. If you cast from prop to character and access a prop field on the casted object, it will only work if the prop was indeed part of a character - if it wasn't, None is returned even for fields that a prop does have.
