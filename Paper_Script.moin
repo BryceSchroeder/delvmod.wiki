@@ -1,4 +1,7 @@
 1086, paper, object 
+
+Disassembly:
+
 {{{
 object DObj
   .Look: [0x00000001]
@@ -160,3 +163,56 @@ object DObj
 ||0027||nil||
 ||DOBj.Examine||0x1086:0x0008||
 ||000D||nil||
+
+
+{{{
+class Paper(DObj):
+    Look = [1]
+
+    def Examine(self):
+        self.Use()
+
+    def Use(self):
+        if self.d1 != 0: goto L71
+        local1 = None
+        if not self.field11: goto L3B 
+        local1 = self.field12[0x102]
+
+        L3B:
+        if local1 == None: goto L61
+    
+        call_resource(0x0E64, (self, local1, 33, 3, 38, 44, 0x000000B6, 0x000000B8))
+        goto L6E
+
+        L61:
+        print "It is blank.\n"
+
+        goto L00F4
+
+        L71:
+        if self.d1 != 0xFF: goto LA9
+
+        if not opDB(self): goto L89
+
+        return
+
+        L89:
+        local2 = op9B(0x04, (self, self.d2, 50, 50, 1, 1))
+
+        print ref(0x3000, 0x0221) + self.D2
+
+        goto LF4
+  
+        LA9:
+        if self.aspect >= 2: goto LD6
+ 
+        call_resource(0x0E64, (self, ref(0x3000,0x0219) + self.d1, 33, 3, 38, 44, 0x000000B6, 0x000000B8))
+
+        goto LF4
+
+        LD6:
+        call_resource(0x0E65, (self, ref(0x3000,0x0219) + self.d1, 17, 39, 52, 0x000000BC, 0x00000095))
+
+        LF4:
+        return
+}}}
