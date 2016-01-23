@@ -1,8 +1,8 @@
 ||||||'''Prop'''||
 ||'''Field'''||'''Name'''||'''Comment'''||
 ||00||flags||UNCHECKED||
-||01||x||UNCHECKED (you need to set both x and y to set an inside-other-prop location)||
-||02||y||UNCHECKED||
+||01||x|| (you need to set both x and y to set an inside-other-prop location)||
+||02||y||||
 ||03||aspect||Current [[Aspect]] of the prop||
 ||04||prop_type||[[List of Prop-Tile Associations]], [[List of Prop Types]] ||
 ||05||unknown||||
