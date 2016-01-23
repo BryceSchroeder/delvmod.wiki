@@ -9,3 +9,9 @@
 ||06||d1|| First persistence data byte||
 ||07||d2|| Second persistence data byte||
 ||08||d3|| d1 and d2 as one 16-bit persistence value ||
+
+
+=== Cast Opcode (0x63) Working Area ===
+Sightings: 6300 in res 10F4 (landking amulet), the global for the current character (48 09) is cast to 00 in the system call E1 (magicaura). Curiously the spell scripts (which obviously make heavy use of magicaura) do not consistently perform this cast. My guess is that it is a down cast (perhaps from Character to Prop) and it isn't actually necessary since all Characters are Props. 
+
+But experimentally, it is necessary to cast a prop (obtained as what was passed to the 3039 dig action script by a shovel) to a character (possibly, 63 40) to retrieve character-specific properties like magic points or nutrition. 
