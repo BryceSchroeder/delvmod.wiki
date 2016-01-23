@@ -127,8 +127,24 @@ object DObj
       
       goto Label00F4
 
-      
-        
+      Label00D6:
+      call 0x0E65
+        arg Self
+        word 0x3000:0x0219
+        arg Self
+        field Prop.D1
+        add
+        byte 0x11
+        byte 0x27
+        byte 0x34
+        word 0x000000BC
+        word 0x00000095
+      end
+ 
+      Label00F4:
+      return
+        byte 0
+      end
         
   empty 0x000E
   empty 0x0024
