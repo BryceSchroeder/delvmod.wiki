@@ -71,9 +71,9 @@ Lower-case letters are single hex digits.
 ||86 ff L... 40 R... 40||set.attr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
 ||8A V... 40||print||print V0||Can display integers, booleans, strings, and objects.||
 
-|||||||||'''Flow Control'''||
+||||||||||'''Flow Control'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||8D C... 40 aa aa||ifn||Goto aaaa if not C0||The basic conditional.||
+||8D C... 40 aa aa||ifn||Goto aaaa if not C0||The basic conditional. (Tested)||
 
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
