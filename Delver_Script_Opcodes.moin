@@ -59,7 +59,7 @@ Lower-case letters are single hex digits.
 ||5C||and||S <- S1 && S0||||
 ||5D||or||S <- S1 or S0||||
 ||5E||not||S <- !S0||||
-||''5F''||op5F||S <- 0||Apparent behavior.||
+||5F||len||S <- len(S0)||Works on strings and arrays. Unindexible things return 0.||Does it work on dicts?||
 
 ||||||||||'''Structure Fields'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
