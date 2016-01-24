@@ -19,14 +19,14 @@ function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8)
   L018:
   set x1
     call 0x0EAC
-      global 0x05
+      global Globals.PlayerCharacter
       short 0x00D6
     end
   end
 
   set x2
     opF5
-      global 0x05
+      global Globals.PlayerCharacter
       short 0x00CD
     end
   end
@@ -200,7 +200,7 @@ function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8)
   end
 
   setattr 0x26
-    global 0x05
+    global Globals.PlayerCharacter
   to
     local x8
     randint
@@ -224,7 +224,7 @@ function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8)
   end
 
   setattr 0x26
-    global 0x05
+    global Globals.PlayerCharacter
   to
     local x8
     randint 
