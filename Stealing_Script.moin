@@ -1,3 +1,15 @@
+0EAC, little mechanics script called to check for Thievery (but not the binary skill Awareness.)
+{{{
+def f0EAC(skillHaver, skillID):
+    skillval = getskill(skillHaver, skillID)
+    if not skillval: 
+        return 0
+    if not (skillval.field03 & 0x10)
+        return skillval.field03 
+    return 0
+    
+}}}
+
 300F, stealing/"borrowing" Awareness/Stealing script.
 {{{
 def Steal(arg0):
@@ -6,9 +18,9 @@ def Steal(arg0):
   if op60_24(x0):
       return None
 
-  thieveryLevel = call_resource(0x0EAC, (gPlayerCharacter, 0x00D6)) #1
+  thieveryLevel = call_resource(0x0EAC, (gPlayerCharacter, Skills.Thievery))   # 0x1AD6 is "Thievery"
 
-  hasAwareness = opF5(gPlayerCharacter, 0x00CD) # 2
+  hasAwareness = opF5(gPlayerCharacter, Skills.Awareness) # 0x1ACD is "Awareness"
 
   if not (hasAwareness or thieveryLevel): 
       return True
