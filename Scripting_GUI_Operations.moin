@@ -26,6 +26,12 @@ This seems to be the no-frills version of the call.
 0x8F06 is the automap background.
 
 ||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 08||gui button||parent, caption, int?, int?, int?, int?||
+in inkwell: (window, "Write it", 0x0000010E, 0x000000A8, 0x46, 0x20)
+
+
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
 ||9B 0F||||
 
 Seen in 1098 (lute) with arg list (window, 0,0,0x5a,0x34, 0x19, [0x0000000f, 0x0000000c, 0x00000009, 0x00000006, 0x00000003])
