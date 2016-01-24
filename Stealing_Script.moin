@@ -1,4 +1,98 @@
 300F, stealing/"borrowing" Awareness/Stealing script.
+{{{
+def Steal(arg0):
+  x0 = gUnknown_10.field20 # odd since global 0x10 prints as an integer...
+
+  if op60_24(x0):
+      return None
+
+  x1 = call_resource(0x0EAC, (gPlayerCharacter, 0x00D6))
+
+  x2 = opF5(gPlayerCharacter, 0x00CD)
+
+  if not (x2 or x1): 
+      return True
+  
+  myWindow = gui_window(260, 130)
+
+  if x1:
+      gui_text(myWindow, "You sense that somebody is watching you 'borrow' that...",
+               50,10,200,64)
+  else:
+      gui_text(myWindow, "That doesn't seem to belong to you...",
+               50,10,200,64)
+
+  gui_10(myWindow, arg0, 10, 10)
+
+  if x1:
+      takeButton = gui_button(myWindow, "Steal/s", 10, 90, 96, 32)
+  else:
+      takeButton = gui_button(myWindow, "Take/s",  10, 90, 96, 32)
+
+  leaveButton = gui_button(myWindow, "Leave/l/\x1B", 154, 90, 96, 32)
+
+  x6 = True
+
+  L131:
+  if (1): goto L164 # !!!
+      x7 = myWindow.field37
+
+      if x7 != takeButton: 
+          goto L14F
+      x6 = True
+      goto L164
+
+      L14F:
+      if x7 != leaveButton:
+          goto L161
+      x6 = False
+      goto L164
+
+      L161:
+      goto L131
+  L164:
+  op93(myWindow)  # close
+
+  if not x6:
+      goto L239
+
+  if not x1:
+      goto L239
+
+   L171:
+   if not (x1 > 0):
+       goto L1DF
+
+   x1 -= 1
+
+   if random(0,6) != 3:
+       goto L1DC
+
+   x8 = ["Your shoe's untied...", "Is that Alaric?", None]
+   
+   Globals.PlayerCharacter.field26 = x8[random(0, len(x8)]
+
+   return None
+
+   goto L171
+
+   L1DF:
+   x8 = ["Look over there!", "Is that Elvis?", "Don't mind me..."]
+
+   Globals.PlayerCharacter.field26 = x8[random(0,len(x8))]
+
+   return True
+
+   L239:
+   return x6, True
+
+   L23C:
+   return True
+
+   
+      
+  
+}}}
 
 {{{
 function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8) 
