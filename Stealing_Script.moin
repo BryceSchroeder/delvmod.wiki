@@ -1,0 +1,74 @@
+300F, stealing/"borrowing" Awareness/Stealing script.
+
+{{{
+function (arg0) (x0, x1, x2, x3, x4, x5, x6,x7,x8) 
+  set x0
+    global 0x10 ; odd, since this prints as an integer
+    field 0x20
+  end
+
+  ifn 
+    local x0
+    op60 0x24
+  then L018
+
+  return 
+    word None
+  end
+
+  L018:
+  set x1
+    call 0x0EAC
+      global 0x05
+      short 0x00D6
+    end
+  end
+
+  set x2
+    opF5
+      global 0x05
+      short 0x00CD
+    end
+  end
+
+  ifn
+    local x2
+    local x1
+    or
+  then L23C
+
+  set x3
+    gui_window 
+      word 0x000104
+      word 0x000082
+    end
+  end
+
+  ifn
+    local x1
+  then L096
+
+  gui_text
+    local x3
+    string "You sense that somebody is watching you 'borrow' that..."
+    byte 0x32
+    byte 0x0A
+    word 0x00000C8
+    byte 0x40
+  end
+  
+  goto L0CC
+  
+  L096:
+  gui_text
+    local x3
+    string "That doesn't seem to belong to you..."
+    byte 0x32
+    byte 0x0A
+    word 0x00000C8
+    byte 0x40
+  end
+
+  L0CC:
+  gui_button
+}}}
