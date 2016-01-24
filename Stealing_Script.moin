@@ -1,7 +1,7 @@
 300F, stealing/"borrowing" Awareness/Stealing script.
 
 {{{
-function (arg0) (x0, x1, x2, x3, x4, x5, x6,x7,x8) 
+function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8) 
   set x0
     global 0x10 ; odd, since this prints as an integer
     field 0x20
@@ -70,5 +70,81 @@ function (arg0) (x0, x1, x2, x3, x4, x5, x6,x7,x8)
   end
 
   L0CC:
-  gui_button
+  gui_10
+    local x3
+    arg a0
+    byte 0x0A
+    byte 0x0A
+  end
+
+  ifn
+    local x1
+  then L0F5
+
+  set x4
+    gui_button
+      local x3
+      string "Steal/s"
+      byte 0x0A
+      byte 0x5A
+      byte 0x60
+      byte 0x20
+    end
+  end
+
+  goto L10C
+
+  L0F5:
+  set x4
+    gui_button
+      local x3
+      string "Take/s"
+      byte 0x0A
+      byte 0x5A
+      byte 0x60
+      byte 0x20
+    end
+  end
+  
+  L10C:
+  set x5
+    gui_button
+      local x3
+      string "Leave/l/\x1B"
+      word 0x000009A
+      byte 0x5A
+      byte 0x60
+      byte 0x20
+    end
+  end
+
+  set x6
+    word true
+  end
+
+  ifn 
+    byte 1  ; <-- !!!
+  then L164
+  
+  ; Dead code, or how buttons work?
+  set x7
+    local x3
+    field 0x37
+  end
+
+  ifn
+    local x7
+    local x4
+    eq
+  then L14F
+
+  set x6
+    word true
+  end
+ 
+  goto L164
+
+  L14F:
+  
+
 }}}
