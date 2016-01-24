@@ -6,16 +6,16 @@ def Steal(arg0):
   if op60_24(x0):
       return None
 
-  x1 = call_resource(0x0EAC, (gPlayerCharacter, 0x00D6))
+  thieveryLevel = call_resource(0x0EAC, (gPlayerCharacter, 0x00D6)) #1
 
-  x2 = opF5(gPlayerCharacter, 0x00CD)
+  hasAwareness = opF5(gPlayerCharacter, 0x00CD) # 2
 
-  if not (x2 or x1): 
+  if not (hasAwareness or thieveryLevel): 
       return True
   
   myWindow = gui_window(260, 130)
 
-  if x1:
+  if thieveryLevel:
       gui_text(myWindow, "You sense that somebody is watching you 'borrow' that...",
                50,10,200,64)
   else:
@@ -24,7 +24,7 @@ def Steal(arg0):
 
   gui_10(myWindow, arg0, 10, 10)
 
-  if x1:
+  if thieveryLevel:
       takeButton = gui_button(myWindow, "Steal/s", 10, 90, 96, 32)
   else:
       takeButton = gui_button(myWindow, "Take/s",  10, 90, 96, 32)
@@ -45,23 +45,23 @@ def Steal(arg0):
   op93(myWindow)  # close
 
   if not x6:
-      return x6, True
+      return x6
 
-  if not x1:
-      return x6, True
+  if not thieveryLevel:
+      return x6
 
-   while (x1 > 0):
-       x1 -= 1
+   while (thieveryLevel > 0):
+       thieveryLevel -= 1
        if random(0,6) != 3:
            continue
        x8 = ["Your shoe's untied...", "Is that Alaric?", None]
-       Globals.PlayerCharacter.field26 = x8[random(0, len(x8)]
+       Globals.PlayerCharacter.talkBalloon = x8[random(0, len(x8))]
        return None
 
   
 
    x8 = ["Look over there!", "Is that Elvis?", "Don't mind me..."]
-   Globals.PlayerCharacter.field26 = x8[random(0,len(x8))]
+   Globals.PlayerCharacter.talkBalloon = x8[random(0,len(x8))] # field26, text balloon
    return True
 
    
