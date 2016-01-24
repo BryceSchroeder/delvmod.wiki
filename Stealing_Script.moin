@@ -33,24 +33,15 @@ def Steal(arg0):
 
   x6 = True
 
-  L131:
-  if (1): goto L164 # !!!
+  while 1:
       x7 = myWindow.field37
+      if x7 == takeButton: 
+          x6 = True
+          break
+      if x7 == leaveButton:
+          x6 = False
+          break
 
-      if x7 != takeButton: 
-          goto L14F
-      x6 = True
-      goto L164
-
-      L14F:
-      if x7 != leaveButton:
-          goto L161
-      x6 = False
-      goto L164
-
-      L161:
-      goto L131
-  L164:
   op93(myWindow)  # close
 
   if not x6:
