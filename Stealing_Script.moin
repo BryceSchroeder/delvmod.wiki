@@ -145,6 +145,110 @@ function (a0) (x0, x1, x2, x3, x4, x5, x6,x7,x8)
   goto L164
 
   L14F:
-  
+  ifn
+    local x7
+    local x5
+    eq
+  then  L161
 
+  set x6
+    word false
+  end
+
+  goto L164
+ 
+  L161:
+  goto L131 ; Event loop?
+
+  L164:  ; dead code would end
+  op93
+    local x3
+  end
+
+  ifn
+    local x6
+  then L239
+
+  ifn
+    local x1
+  then L239
+
+  ifn 
+    local x1
+    byte 0
+    gt
+  then L1DF
+
+  set x1
+    local x1
+    byte 1
+    sub
+  end
+
+  ifn
+    randint
+      byte 0
+      byte 6
+    end
+    byte 3
+    eq
+  then L1DC
+
+  set x8
+    data ["Your shoe's untied...", "Is that Alaric?", void]
+  end
+
+  setattr 0x26
+    global 0x05
+  to
+    local x8
+    randint
+      byte 0
+      local x8
+      op5F ; Len?
+    end
+    index
+  end
+
+  return
+    word None
+  end
+ 
+  L1DC: 
+  goto L171 ; loopback
+
+  L1DF:
+  set x8
+    data ["Look over there!", "Is that Elvis?", "Don't mind me..."]
+  end
+
+  setattr 0x26
+    global 0x05
+  to
+    local x8
+    randint 
+      byte 0
+      local x8
+      op5F ; len?
+    end
+    index
+  end
+
+  return
+    word true
+  end
+
+  L239:
+  return
+    local x6
+  end
+
+  L23C:
+  return
+    word true
+  end
+
+  return
+    byte 0
+  end
 }}}
