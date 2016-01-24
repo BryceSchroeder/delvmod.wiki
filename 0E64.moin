@@ -1,10 +1,12 @@
 A script in subindex 13, believed to have something to do with displaying papers with aspect < 2. (papers with aspect >= 2, but not 0xff, are handled by 0E65)
-It is called from 1086.Use with the parameters A2=0x11, A3=0x27, A4=0x34, A5=0x000000BC, A6=0x00000095
+It is called from 1086.Use with the parameters A2=0x21, A3=0x03, A4=0x26, A5=0x2C, A6=0x000000BC, A7=0x00000095
 
-It uses gui_create with parameters (prop, A2=0x11, A3=0x27, A4=0x34, A5=0x000000BC, A6=0x00000095)
+It uses gui_create with parameters (prop, A3=0x11, A4=0x27, A5=0x34, A6=0x000000BC, A7=0x00000095)
+
+What I assume is the scrolling text widget (theText) has one of its attributes (0x41) set to A2.
 
 {{{
-function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, X1)
+function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, theText)
   ifn 
     opDB
       arg thePaper
@@ -27,7 +29,7 @@ function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, X1)
     end
   end
 
-  set X1
+  set theText  ; Scroll text widget?
     gui_0x06
       local theWindow
       arg messageText
@@ -39,7 +41,7 @@ function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, X1)
   end
 
   setattr 0x41 of
-    local X1
+    local theText
   to
     arg A2
   end
