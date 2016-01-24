@@ -20,7 +20,7 @@ def Steal(arg0):
 
   thieveryLevel = call_resource(0x0EAC, (gPlayerCharacter, Skills.Thievery))   # 0x1AD6 is "Thievery"
 
-  hasAwareness = opF5(gPlayerCharacter, Skills.Awareness) # 0x1ACD is "Awareness"
+  hasAwareness = getskill(gPlayerCharacter, Skills.Awareness) # 0x1ACD is "Awareness"
 
   if not (hasAwareness or thieveryLevel): 
       return True
