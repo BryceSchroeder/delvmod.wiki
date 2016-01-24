@@ -100,7 +100,7 @@ Lower-case letters are single hex digits.
 ||DB S... 40||haswindow||haswindow(someprop)|| If someprop has a window open, return true and bring the window to the front. Otherwise return false.||
 ||E1 S... 40||magicaura||magicaura(whom=S1, color=S0)||Makes a prop glow as when casting a spell. Color is a word (0x43 .. .. .. ..), low byte is color.||
 ||E2 S... 40||shooteffect||shooteffect(src_x,src_y,dst_x,dst_y,tile_id, ?, ?, optional?)||Coordinates are in level-space not screen-space. 1A22, 1A1D, 1A12||
-||F5 S... 40||???||???||Observed in 301A||
+||F5 S... 40||getskill||getskill(possibleSkillHaver, skillID)||Returns the skill object instance for a character, or None if untrailed.||
 
 
 ||||||||||'''Unknown Statements'''||
