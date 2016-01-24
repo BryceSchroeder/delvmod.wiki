@@ -82,6 +82,7 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||9B ww S... 40||gui ww ... end||[[Scripting GUI Operations]].||
 ||9D S... 40||???||???||Seems to return a string. Used in 301A)||
 ||9F rr rr S... 40||call rrrr ... end||Call the function in resource rrrr with the stack S as arguments.||
 ||A6 T... 40||???||???||Seein in 1A21, Rune_of_Pain.UseAt()||
