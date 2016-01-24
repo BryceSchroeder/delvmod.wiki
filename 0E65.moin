@@ -1,0 +1,38 @@
+A script in subindex 13, believed to have something to do with displaying papers with aspect >= 2. (papers with aspect < 2, but not 0xff, are handled by 0E64)
+
+{{{
+function (A0,A1,A2,A3,A4,A5,A6) (X0)
+  ifn 
+    opDB
+      arg A0
+    end
+  then L000E
+
+  return
+    byte 0
+  end
+
+  set X0
+    gui_create 
+      arg A0
+      arg A2
+      arg A3
+      arg A4
+      arg A5
+      arg A6
+    end
+  end
+
+  gui_0x07
+    local X0
+    arg A1
+    byte 0
+    byte 0
+    A5
+    A6
+  end
+
+  return
+    byte 0
+  end
+}}}
