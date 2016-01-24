@@ -6,11 +6,11 @@ List of globals, as used e.g. by the ''global XX' opcode, and global-setting com
 ||0x02|| -- || Player character (name?) ||||
 ||0x03|| -- || prints "???"||
 ||0x04|| -- || printed "38572" (keeps adding 11 each movement)||
-||0x05||-- ||The player character (as a prop?)||Unknown||
+||0x05||-- ||The player character (as a Character?)||Unknown||
 ||0x06|| -- || print "5"||
 ||0x07|| -- || prints "5" ||
 ||0x08|| -- || prints None ||
-||0x09||-- ||The active/current character (||Unknown||
+||0x09||-- ||The active/current character ||Unknown||
 ||0x0A|| -- || Not printable ||
 ||0x0b|| -- || prints None ||
 ||0x0c|| -- || prints 100||
