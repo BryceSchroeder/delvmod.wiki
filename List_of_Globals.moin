@@ -14,6 +14,7 @@ List of globals, as used e.g. by the ''global XX' opcode, and global-setting com
 ||0x0A|| -- || Not printable ||
 ||0x0b|| -- || prints None ||
 ||0x0c|| -- || prints 100||
+||0x0d|| -- || true ||
 ||0x0e|| -- || prints 1 ||
 ||0x0f|| -- || 25 ||
 ||0x10|| -- || 8 ||
