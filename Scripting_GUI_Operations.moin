@@ -1,2 +1,2 @@
-||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||'''Explanation'''||
-||9B 04||gui create||creator, graphic, int?, int?, int?, int?||||
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||'''Explanation'''||'''Examples'''||
+||9B 04||gui create||creator, graphic, int?, int?, int?, int?||Makes a new window. graphic - in 8Fxx series.||1086 for maps, wanted posters||
