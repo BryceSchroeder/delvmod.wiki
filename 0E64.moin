@@ -1,0 +1,50 @@
+A script in subindex 13, believed to have something to do with displaying papers with aspect < 2. (papers with aspect >= 2, but not 0xff, are handled by 0E65)
+It is called from 1086.Use with the parameters A2=0x11, A3=0x27, A4=0x34, A5=0x000000BC, A6=0x00000095
+
+It uses gui_create with parameters (prop, A2=0x11, A3=0x27, A4=0x34, A5=0x000000BC, A6=0x00000095)
+
+{{{
+function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, X1)
+  ifn 
+    opDB
+      arg thePaper
+    end
+  then L000E
+
+  return
+    byte 0
+  end
+ 
+  L000E:
+  set theWindow
+    gui_create 
+      arg thePaper
+      arg A3
+      arg A4
+      arg A5
+      arg A6
+      arg A7
+    end
+  end
+
+  set X1
+    gui_0x06
+      local theWindow
+      arg messageText
+      byte 0
+      byte 0
+      arg A6
+      arg A7
+    end
+  end
+
+  setattr 0x41 of
+    local X1
+  to
+    arg A2
+  end
+
+  return
+    byte 0
+  end
+}}}
