@@ -3,7 +3,8 @@ It is called from 1086.Use with the parameters A2=0x21, A3=0x03, A4=0x26, A5=0x2
 
 It uses gui_create with parameters (prop, A3=0x11, A4=0x27, A5=0x34, A6=0x000000BC, A7=0x00000095)
 
-What I assume is the scrolling text widget (theText) has one of its attributes (0x41) set to A2.
+What I assume is the text widget (theText) has one of its attributes (0x41) set to A2. It seems to affect the typeface.
+  0x21 - regular black font. 0x00 regular white font. 0x23 bold black font.
 
 {{{
 function (theObject,messageText,A2,A3,A4,A5,A6,A7) (theWindow, theText)
