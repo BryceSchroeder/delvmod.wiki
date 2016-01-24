@@ -10,7 +10,7 @@ List of globals, as used e.g. by the ''global XX' opcode, and global-setting com
 ||0x06|| -- || print "5"||
 ||0x07|| -- || prints "5" ||
 ||0x08|| -- || prints None ||
-||0x09||-- ||The player character (also works as a prop...)||Unknown||
+||0x09||-- ||The active/current character (||Unknown||
 ||0x0A|| -- || Not printable ||
 ||0x0b|| -- || prints None ||
 ||0x0c|| -- || prints 100||
