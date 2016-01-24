@@ -1,2 +1,20 @@
-||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||'''Explanation'''||'''Examples'''||
-||9B 04||gui create||creator, graphic, int?, int?, int?, int?||Makes a new window. graphic - in 8Fxx series.||1086 for maps, wanted posters||
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 04||gui create||parent, graphic, int?, int?, int?, int?||
+
+Makes a new window. graphic - in 8Fxx series. Returns a "System Object" (probably the window.)
+A zoom box from the parent prop will be created when the window opens, and a woosh sound.
+
+Examples:
+1086 for maps, wanted posters
+
+
+in 0EA9 (selling stuff): gui_create (0x0000015E, 0x0000012C) (no parent!)
+
+1098 (lute): gui_create(self, 0x12, 1, 0x18, 0x5A, 0x34)
+
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 0F||||
+
+Seen in 1098 with arg list (window, 0,0,0x5a,0x34, 0x19, [0x0000000f, 0x0000000c, 0x00000009, 0x00000006, 0x00000003])
+(probably the notes made by the instrument passed in an array)
