@@ -1,3 +1,6 @@
+Mere conjecture - 93 S... 40 might wait on response from the window.
+Nope, calling it causes the window to close right away. Maybe that's because I didn't have a window with working buttons, though.
+
 ||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
 ||9B 04||gui create||parent, graphic, int?, int?, int?, int?||
 
@@ -26,8 +29,26 @@ This seems to be the no-frills version of the call.
 0x8F06 is the automap background.
 
 ||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 06||gui text||parent, caption, int?, int?, int?, int?||
+in inkwell: (window, "What do you want to write?", 0x14, 0x14, 0x0000012C, 0x20)
+in 0E64 (called by paper): (window, messagetext, 0, 0, arg, arg)
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
 ||9B 08||gui button||parent, caption, int?, int?, int?, int?||
 in inkwell: (window, "Write it", 0x0000010E, 0x000000A8, 0x46, 0x20)
+
+in 300F (stealing warnings from awareness or being observed while stealing):
+gui_button(local3, "Steal/s",      0x0a, 0x5a, 0x60, 0x20)  (s is the keyboard shortcut.)
+gui_button(local3, "Leave/l/\x1B", 0x9a, 0x5a, 0x60, 0x20)  (l is the keyboard shortcut.)
+gui_button(local3, "Take/s",       0x0a, 0x5a, 0x60, 0x20)  
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 14||gui textbox||parent, default_content, int?, int?, int?, int?||
+in inkwell: (window, "Write Something", 0x14, 0x3C, 0x0000012C, 0x60)
+
+Returns the textbox, its field 0x37 contains the text.
+
+these last four parameters, man... addresses? If they are they aren't for the resource or relative to function beginning or that +3...
 
 
 
