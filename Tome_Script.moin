@@ -78,7 +78,7 @@
   
   "You already know that spell.\n"
 
-  goto LABEL025E
+  goto SKIP_TO_END
 
   DOES_NOT_KNOW_ALREADY:
   set_local castingSkill (
@@ -109,7 +109,7 @@
       push_local castingSkill
       push_local local1
     )
-  ) then LABEL023F
+  ) then FAILED_TO_LEARN
 
   set_attribute Object_50.Field_0B (
     push_local castingSkill 
@@ -117,7 +117,87 @@
     push_global gPlayerCharacter
   )
 
+  set_local local2 (
+    push_byte 0x00
+  )
+  set_local local3 (
+    opA0 (; nb not table
+      push_word 0x1:0000004
+      push_byte 0x00
+      push_byte 0x00
+      push_word 0x0000080
+    ) 
+  )
+
+  OP8C_LABEL:
+  op8C (
+    opA0 (
+      push_word 0x1:0000004
+      push_byte 0x01
+    )
+  ) then LEARNED_SPELL
   
+  if_not (
+    get_skill (
+      push_local local1
+      push_local local3
+    ) 
+  ) then SKIP_INCREMENT
+  
+  set_local local2 (
+    push_local local2
+    push_byte 0x01
+    add
+  )
+
+  SKIP_INCREMENT:
+
+  set_local local3 (
+    opA0 (
+      push_word 0x1:0000004
+      push_byte 0x02
+    )
+  )
+
+  goto OP8C_LABEL
+  
+  LEARNED_SPELL:
+  "You now know the spell '"
+  print (
+    op9D 0x02 (
+      push_local castingSkill
+    )
+  )
+  "', giving you "
+  print (
+    push_local local2
+  )
+  " of "
+  print (
+    call_resource 0x0EB5 ( 
+      push_local local1
+    )
+  )
+  " spells possible.\nTo cast it, select it from the character's"
+  " skill list.\n"
+  goto SKIP_TO_END
+
+  FAILED_TO_LEARN:
+  "You fail to learn '"
+  print (
+    op9D 0x02 (
+      push_local local2
+    )
+  )
+  "'.\n"
+  delete (
+    castingSkill
+  )
+
+  SKIP_TO_END:
+  return (
+    push_byte 0x00
+  )
 }
 
 .Field0015: None
