@@ -1,0 +1,66 @@
+1105, Tome
+
+{{{
+#object DObj
+
+; 0x0047-0x009C
+.Examine: function (self) {
+  "It is a tome that teaches the spell '"
+  set_local theSpell (
+    opAD (
+      push_byte 0x1C
+      push_byte 0x00
+      push_byte 0x00
+      push_byte 0x00
+      push_argument self
+      get_field Prop.Aspect
+      push_byte 0x00
+      push_byte 0x00
+    )
+  )
+
+  set_local theSpell (
+    push_local theSpell
+    cast 0x50
+  )
+
+  print (
+    op9D 0x02 (
+      push_local theSpell
+    )
+  )
+
+  "'.\n"
+
+  op9D 0x08 (
+    push_local theSpell
+  )
+
+  delete (
+    push_local theSpell
+  )
+
+  return (
+    push_byte 0x00
+  )  
+}
+
+; 0x009D-
+.Use:
+
+.Field0015: None
+
+.Field0027: None
+
+.Field0032: None
+
+; 0x0002-0x0046
+.AskedAbout: array {
+  "Many a spell has been learned from a tome like that."
+  array {
+    0x000004A
+  }
+}
+
+.Field0D6D: None
+}}}
