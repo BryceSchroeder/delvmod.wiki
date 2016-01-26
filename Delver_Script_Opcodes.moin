@@ -83,7 +83,7 @@ Lower-case letters are single hex digits.
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||9B ww S... 40||gui ww ... end||[[Scripting GUI Operations]].||
-||9D S... 40||call_method(S...)||Calls a method of an object S0||How does the method receive arguments? Same stack?||
+||9D S... 40||call_method(S...)||Calls a method of an object||push object first, then arguments||
 ||9F rr rr S... 40||call rrrr ... end||Call the function in resource rrrr with the stack S as arguments.||
 ||A6 T... 40||???||???||Seein in 1A21, Rune_of_Pain.UseAt()||
 ||A7 T... 40||del ( ... )|| Deletes T0. Has been tested with props.||It seems it works on other sorts of things... 1105||
