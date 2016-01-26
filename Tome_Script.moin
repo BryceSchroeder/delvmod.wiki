@@ -25,14 +25,14 @@
   )
 
   print (
-    op9D 0x02 (
+    call_method DObj.Look( ; 9D02
       push_local theSpell
     )
   )
 
   "'.\n"
 
-  op9D 0x08 (
+  call_method DObj.Examine( ; 9D08
     push_local theSpell
   )
 
@@ -105,7 +105,7 @@
   )
 
   if_not (
-    op9D 0x1A (
+    call_method 0x1A ( ; Object_50.Method_1A
       push_local castingSkill
       push_local local1
     )
@@ -164,7 +164,7 @@
   LEARNED_SPELL:
   "You now know the spell '"
   print (
-    op9D 0x02 (
+    call_method DObj.Look (
       push_local castingSkill
     )
   )
@@ -185,7 +185,7 @@
   FAILED_TO_LEARN:
   "You fail to learn '"
   print (
-    op9D 0x02 (
+    call_method DObj.Look (
       push_local local2
     )
   )
