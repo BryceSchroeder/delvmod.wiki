@@ -13,7 +13,7 @@
       push_byte 0x00
       push_byte 0x00
       push_argument self
-      get_field Prop.Aspect
+      get_field Prop.Data1
       push_byte 0x00
       push_byte 0x00
     )
@@ -46,7 +46,79 @@
 }
 
 ; 0x009D-
-.Use:
+.Use: function (self) {
+  set_local castingSkill (
+    call_resource 0x0EAC (  ; See also Stealing Script
+      push_global gPlayerCharacter
+      push_short 0x00C3     ; 1AC3 is the casting skill.
+    )
+  )
+  if_not (
+    push_local castingSkill
+    logical_not
+  ) then HAS_CASTING_SKILL
+
+  "You have not even learned the fundamentals of magic "
+  "- attempting to learn a spell is beyond you.\n"
+
+  return ( 
+    push_word None
+  )
+
+
+  HAS_CASTING_SKILL:
+  if_not (
+    get_skill (
+      push_global gPlayerCharacter
+      push_argument self
+      get_field Prop.Data1
+      
+    )
+  ) then DOES_NOT_KNOW_ALREADY 
+  
+  "You already know that spell.\n"
+
+  goto LABEL025E
+
+  DOES_NOT_KNOW_ALREADY:
+  set_local castingSkill (
+    opAD ( ; creating an object with fields??
+      push_byte 0x1C
+      push_byte 0x00
+      push_byte 0x00
+      push_byte 0x00
+      push_argument self
+      get_field Prop.Data1
+      push_byte 0x00
+      push_byte 0x00
+    )
+  )
+
+  set_local castingSkill (
+    push_argument self
+    cast 0x50
+  )
+
+  set_local local1 (
+    push_global gPlayerCharacter
+    cast Character
+  )
+
+  if_not (
+    op9D 0x1A (
+      push_local castingSkill
+      push_local local1
+    )
+  ) then LABEL023F
+
+  set_attribute Object_50.Field_0B (
+    push_local castingSkill 
+  ) to (
+    push_global gPlayerCharacter
+  )
+
+  
+}
 
 .Field0015: None
 
