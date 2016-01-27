@@ -98,6 +98,7 @@ Lower-case letters are single hex digits.
 ||C2 S... 40||clearbit||clearbit(object=S1, whichbit=S0)||Clears a bit/flag (e.g. cures poisoning)||
 ||C4 S... 40||testbit||S <- testbit(object=S1, whichbit=S0)||e.g. 9 as the second parameter tests for poisoning||
 ||D3 S... 40||playsound||playsound(which=S2, x=S1, y=S0)||Plays a sound; the which parameter is the low byte of the sound resid.||
+||D6 S... 40||???||???||Seen in character scripts e.g. 180D||
 ||DB S... 40||haswindow||haswindow(someprop)|| If someprop has a window open, return true and bring the window to the front. Otherwise return false.||
 ||E1 S... 40||magicaura||magicaura(whom=S1, color=S0)||Makes a prop glow as when casting a spell. Color is a word (0x43 .. .. .. ..), low byte is color.||
 ||E2 S... 40||shooteffect||shooteffect(src_x,src_y,dst_x,dst_y,tile_id, ?, ?, optional?)||Coordinates are in level-space not screen-space. 1A22, 1A1D, 1A12||
