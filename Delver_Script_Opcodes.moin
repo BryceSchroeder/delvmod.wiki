@@ -90,7 +90,7 @@ Lower-case letters are single hex digits.
 ||A8 S... 40||createprop(short, proptype, byte,byte||Creates props. ||see 0x1878:0x966, Sabinate gives the pc a mushroom.(0x0001,0x010f,0,0)||
 ||||||||||At least the upper bits of the proptype are flags or maybe aspect?. e.g. pelagon giving 4th shard: (1,0x825,0,0) - glowing crystal is 0x025. last two numbers might be the persistence values, first might be the destination.)||
 ||AC S... 40||randint||S <- randint(min=S1,max=S0)||Generates a random integer in [min, max). e.g. S1=1,S0=7 would be the results from a d6.||
-||AD S... 40||createat||seems to add objects to the world model||Seen in 301A and elsewhere with a large number of parameters, mostly byte 0, first is byte 0x1C.||
+||AD S... 40||createat||seems to add objects to the world model||[[Opcode AD]] Seen in 301A and elsewhere with a large number of parameters, mostly byte 0, first is byte 0x1C.||
 ||BF S... 40||changezone||changezone(wipeeffect,zoneport,flags)||flags for camera bump on wipeeffect?||
 ||||||||||flags - 1 party follows, 2 - teleporter effect; wipeeffect - 0 instant, 1 or d box wipe, c wipe down, b up, a right,9 left||
 ||C1 S... 40||setbit||setbit(object=S1, whichbit=S0)||Sets a bit (e.g. applies a status effet)||
