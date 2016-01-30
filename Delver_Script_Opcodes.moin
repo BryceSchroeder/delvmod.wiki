@@ -70,7 +70,6 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Statements'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
-||80||???||???||Appears in a bitwise context||e.g. 1B5E||
 ||82 ll R... 40||set ll ... end ||Local ll <- R0||||
 ||84 L... 40 I... 40 R... 40||setindex L... at ... to ... end||L0[I0] = R0||see 1087, writing on a paper||
 ||86 ff L... 40 R... 40||setattr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
