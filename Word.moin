@@ -9,3 +9,20 @@
 ||0x5 000 0001|| True value||
 ||0x5 000 FFFF|| None value||
 ||0xrrrr ffff|| Resource rrrr-0x8000, offset ffff||
+
+ === Unraveling 0x40xxxxxx ===
+
+{{{
+10E5 - Guard object. 
+Method_000C(self): 
+   local0 = 0x40400064  ; 0x0064 - "Gate Guard"
+   call_method 0x0c (local0)
+   return 0
+
+
+
+
+
+
+
+}}}
