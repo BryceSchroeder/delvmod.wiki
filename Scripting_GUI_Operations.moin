@@ -45,19 +45,6 @@ gui_button(local3, "Steal/s",      0x0a, 0x5a, 0x60, 0x20)  (s is the keyboard s
 gui_button(local3, "Leave/l/\x1B", 0x9a, 0x5a, 0x60, 0x20)  (l is the keyboard shortcut.)
 gui_button(local3, "Take/s",       0x0a, 0x5a, 0x60, 0x20)  
 
-||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
-||9B 11||gui spinner||parent,y,w,h||
-Field3E, 3F set min and max integer values. field37 contains the value (set to set the default.)
- 
-
-||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
-||9B 14||gui textbox||parent, default_content, x,y,w,h||
-in inkwell: (window, "Write Something", 0x14, 0x3C, 0x0000012C, 0x60)
-
-Returns the textbox, its field 0x37 contains the text.
-
-these last four parameters, man... addresses? If they are they aren't for the resource or relative to function beginning or that +3...
-Coordinates?
 
 
 ||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
@@ -71,6 +58,22 @@ lyre (window, 0,0,0x55,0x000000A7, 0x2f, [0x12, 0x0f, 0x0c, 0x09, 0x06, 0x03])
 two in  panpipes (1099)- 
  (window, 0,0,0x000000a0,0x61,0x4c,[0xf,0xc,0x9,0x7,0x3])
  (window, 0,0,0x000000a0,0x61,0x4c,[0xf,0xc,0x9,0x6,0x3])
+
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 11||gui spinner||parent,x, y,w,h||
+Field3E, 3F set min and max integer values. field37 contains the value (set to set the default.)
+ 
+
+||'''Binary format'''||'''Mnemonic'''||'''Parameters'''||
+||9B 14||gui textbox||parent, default_content, x,y,w,h||
+in inkwell: (window, "Write Something", 0x14, 0x3C, 0x0000012C, 0x60)
+
+Returns the textbox, its field 0x37 contains the text.
+
+--these last four parameters, man... addresses? If they are they aren't for the resource or relative to function beginning or that +3...--
+Coordinates?
+
 
 
 {{attachment:sleep.png}}
