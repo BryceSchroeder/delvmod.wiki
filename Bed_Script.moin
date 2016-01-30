@@ -1,0 +1,34 @@
+100E, bed.
+
+{{{
+class Bed(DObj):  
+    Field22 = None
+    Field00 = None 
+    def Use(self):
+        local0 = 0 
+        if global(0x12) != 2:
+            local0 = 4
+
+        LABEL019:
+    if self.data1:
+        if self.data1 == 0xFF:
+            "It looks like somebody else is staying here - perhaps another bed...\n"
+            return 0
+
+        if self.data1 != Op49(0x03010016):
+            "You need to pay the inkeeper first.\n"
+            return 0
+
+        local0 = Op49(0x03010012)[Op49(0x03010016)]
+
+    bedX = self.x
+    bedY = self.y  
+ 
+    if bed.aspect == 3:
+        bedY -= 1
+    else:
+        bedX -= 1
+
+    local3 = OpCB(word 0x10000004, 0, bedX, bedY)
+
+}}}
