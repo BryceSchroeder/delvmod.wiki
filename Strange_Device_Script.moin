@@ -1,0 +1,35 @@
+1175, strange device
+
+{{{
+class StrangeDevice(DObj):
+
+   Field27 = None # sic
+
+   Field2037 = None
+
+   # 0x0002
+   AskedAbout = ["Fascinating.  Clearly of Seldane construction, but for what purpose?, 
+                 [People.Timon]
+                ]
+
+   # 0x0057
+   Field24 = [0x0000004]
+
+   # 0x005D
+   Field27 = [0x0000008]
+
+   # 0x0225
+   def Use(self): 
+
+   # 0x03CA
+   def Examine(self): 
+
+   
+
+
+
+   
+
+
+   
+}}}
