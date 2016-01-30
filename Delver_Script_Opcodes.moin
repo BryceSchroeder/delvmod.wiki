@@ -175,3 +175,16 @@ If true, player character is male
   40 01 FF
 }}}
 This predicate only occurs as such. It would be interesting to find any other examples of 0x49. The sequence after it is also very puzzling. You would think this would either be a property of the player character or more likely a global variable, but apparently not.
+
+The only other 49.05 sequence:
+{{{   Curing Alaric
+82 05
+  49 05 01 01 10
+  48 05
+  62 20
+  46
+40
+
+}}}
+
+49 sequences are seen, e.g. 49.03 in the bed (100E) or 49.00 in various places.
