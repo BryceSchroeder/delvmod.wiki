@@ -25,7 +25,7 @@ Lower-case letters are single hex digits.
 ||||||||||'''Globals'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
 ||48 xx||global xx||S <- globals[xx]||See [[List of Globals]]||
-
+||49 xx xx xx xx||???||Uncertain, might have to do with zone local state...||... but then apparently the PC's gender is accessed with it.||
 
 ||||||||||'''Arithmetic'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
