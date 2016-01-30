@@ -31,4 +31,11 @@ class Bed(DObj):
 
     local3 = OpCB(word 0x10000004, 0, bedX, bedY)
 
+    labelF2:
+    while not OpCB(word 0x10000004, 1): 
+        if local3 and (Character)local3 != gCurrent:
+            "Somebody is already asleep there!\n"
+            return 0
+        local3 = OpCB(word 0x10000004, 2))
+        ; 144
 }}}
