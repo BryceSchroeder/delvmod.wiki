@@ -83,6 +83,7 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''System'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||90 promptlist 00 pp pp ||Add a conversation response. pp pp is the offset to the next alternative.||||
 ||93 S... 40||close ( ... )||Seen in 100E, 0816||Seems to close / finish a gui element.||
 ||9B ww S... 40||gui ww ... end||[[Scripting GUI Operations]].||
 ||9D S... 40||call_method(S...)||Calls a method of an object||push object first, then arguments||
@@ -94,6 +95,7 @@ Lower-case letters are single hex digits.
 ||||||||||At least the upper bits of the proptype are flags or maybe aspect?. e.g. pelagon giving 4th shard: (1,0x825,0,0) - glowing crystal is 0x025. last two numbers might be the persistence values, first might be the destination.)||
 ||AC S... 40||randint||S <- randint(min=S1,max=S0)||Generates a random integer in [min, max). e.g. S1=1,S0=7 would be the results from a d6.||
 ||AD S... 40||createat||seems to add objects to the world model||[[Opcode AD]] Seen in 301A and elsewhere with a large number of parameters, mostly byte 0, first is byte 0x1C.||
+||B9 S... 40||join_party(S0)||The character joins the party. Must be a real character, not a monster.||It isn't necessary to cast the thing to 0x40, yet this only works on Characters||
 ||BF S... 40||changezone||changezone(wipeeffect,zoneport,flags)||flags for camera bump on wipeeffect?||
 ||||||||||flags - 1 party follows, 2 - teleporter effect; wipeeffect - 0 instant, 1 or d box wipe, c wipe down, b up, a right,9 left||
 ||C1 S... 40||setbit||setbit(object=S1, whichbit=S0)||Sets a bit (e.g. applies a status effet)||
@@ -107,6 +109,7 @@ Lower-case letters are single hex digits.
 ||DD S... 40||???||???(which,value)||in 1825, set when gator boots given to player and when he starts working on them - probably sets a timer. value seems to be in days.||
 ||E1 S... 40||magicaura||magicaura(whom=S1, color=S0)||Makes a prop glow as when casting a spell. Color is a word (0x43 .. .. .. ..), low byte is color.||
 ||E2 S... 40||shooteffect||shooteffect(src_x,src_y,dst_x,dst_y,tile_id, ?, ?, optional?)||Coordinates are in level-space not screen-space. 1A22, 1A1D, 1A12||
+||F2 S... 40||add_quest||add_quest(stringtableref) Add item to to-do list.||Works with a 0x3000xxxx+n string table reference, not a string directly.||
 ||F5 S... 40||getskill||getskill(possibleSkillHaver, skillID)||Returns the skill object instance for a character, or None if untrailed.||
 
 
