@@ -86,7 +86,8 @@ Lower-case letters are single hex digits.
 ||93 S... 40||close ( ... )||Seen in 100E, 0816||Seems to close / finish a gui element.||
 ||9B ww S... 40||gui ww ... end||[[Scripting GUI Operations]].||
 ||9D S... 40||call_method(S...)||Calls a method of an object||push object first, then arguments||
-||9F rr rr S... 40||call rrrr ... end||Call the function in resource rrrr with the stack S as arguments.||
+||9E pp pp S... 40||call_this pppp (S...)||Call this resource at offset pppp, with S as arguments.||
+||9F rr rr S... 40||call_resource rrrr ... end||Call the function in resource rrrr with the stack S as arguments.||
 ||A6 T... 40||???||???||Seein in 1A21, Rune_of_Pain.UseAt()||
 ||A7 T... 40||del ( ... )|| Deletes T0. Has been tested with props.||It seems it works on other sorts of things... 1105||
 ||A8 S... 40||createprop(short, proptype, byte,byte||Creates props. ||see 0x1878:0x966, Sabinate gives the pc a mushroom.(0x0001,0x010f,0,0)||
@@ -98,6 +99,7 @@ Lower-case letters are single hex digits.
 ||C1 S... 40||setbit||setbit(object=S1, whichbit=S0)||Sets a bit (e.g. applies a status effet)||
 ||C2 S... 40||clearbit||clearbit(object=S1, whichbit=S0)||Clears a bit/flag (e.g. cures poisoning)||
 ||C4 S... 40||testbit||S <- testbit(object=S1, whichbit=S0)||e.g. 9 as the second parameter tests for poisoning||
+||C5 S... 40||emit_signal||emit_signal(id)||Raises a signal to which other objects might react. E.g. 1175 Strange Device and 100A, stone door||
 ||D3 S... 40||playsound||playsound(which=S2, x=S1, y=S0)||Plays a sound; the which parameter is the low byte of the sound resid.||
 ||D6 S... 40||???||???||Seen in character scripts e.g. 180D||
 ||DB S... 40||haswindow||haswindow(someprop)|| If someprop has a window open, return true and bring the window to the front. Otherwise return false.||
