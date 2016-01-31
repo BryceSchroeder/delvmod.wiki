@@ -1,6 +1,9 @@
 Mere conjecture - 93 S... 40 might wait on response from the window.
 Nope, calling it causes the window to close right away. Maybe that's because I didn't have a window with working buttons, though.
 
+Mostly explicit-event-loop based like classic Mac OS, but callbacks seem to be possible as well, see for example 1175, Strange Device - the buttons may function this way, with widget field39 being the callback.
+
+
 hypothesis:
 the four ints are probably x,y,w,h. If there is no parent, then you just have w,h.
 
