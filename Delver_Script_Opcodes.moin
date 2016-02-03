@@ -102,6 +102,7 @@ Lower-case letters are single hex digits.
 ||C2 S... 40||clearbit||clearbit(object=S1, whichbit=S0)||Clears a bit/flag (e.g. cures poisoning)||
 ||C4 S... 40||testbit||S <- testbit(object=S1, whichbit=S0)||e.g. 9 as the second parameter tests for poisoning||
 ||C5 S... 40||emit_signal||emit_signal(id)||Raises a signal to which other objects might react. E.g. 1175 Strange Device and 100A, stone door||
+||D2 S... 40||playmusic||It takes three integer parameters (instrument, pitch, duration?) and seems to block until the note is finished.||
 ||D3 S... 40||playsound||playsound(which=S2, x=S1, y=S0)||Plays a sound; the which parameter is the low byte of the sound resid.||
 ||D6 S... 40||???||???||Seen in character scripts e.g. 180D||
 ||DB S... 40||haswindow||haswindow(someprop)|| If someprop has a window open, return true and bring the window to the front. Otherwise return false.||
