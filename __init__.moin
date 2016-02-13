@@ -1,4 +1,4 @@
-Disassembly of the script 3000, tentatively identified as the default `__init__` method.
+Disassembly of the script 3000, tentatively identified as the default `__init__` method. Is there any proof that 40 is Character and not Monster? Maybe 48 = Character and 40 = Monster.
 
 {{{
 function (arg0) {
