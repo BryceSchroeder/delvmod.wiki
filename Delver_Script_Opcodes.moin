@@ -73,6 +73,7 @@ Lower-case letters are single hex digits.
 ||82 ll R... 40||set ll ... end ||Local ll <- R0||||
 ||84 L... 40 I... 40 R... 40||setindex L... at ... to ... end||L0[I0] = R0||see 1087, writing on a paper||
 ||86 ff L... 40 R... 40||setattr||L0.ff <- R0||See [[Delver Script Structs]] for the field values.||
+||87 gg R... 40 ||setglobal||global gg <- R0||Tentative identification.||
 ||8A V... 40||print||print V0||Can display integers, booleans, strings, and objects. objects (arrays etc) are printed as <xxxxyyyy> where xxxx is the resource in which they occur plus 0x8000 and yyyy is the offset in the resource.||
 
 ||||||||||'''Flow Control'''||
