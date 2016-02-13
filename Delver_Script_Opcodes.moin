@@ -87,7 +87,7 @@ Lower-case letters are single hex digits.
 ||90 promptlist 00 pp pp ||Add a conversation response. pp pp is the offset to the next alternative.||||
 ||93 S... 40||close ( ... )||Seen in 100E, 0816||Seems to close / finish a gui element.||
 ||9B ww S... 40||gui ww ... end||[[Scripting GUI Operations]].||
-||9D S... 40||call_method(S...)||Calls a method of an object||push object first, then arguments||
+||9D mm S... 40||call_method_mm(S...)||Calls a method mm of an object||push object first, then arguments||
 ||9E pp pp S... 40||call_this pppp (S...)||Call this resource at offset pppp, with S as arguments.||
 ||9F rr rr S... 40||call_resource rrrr ... end||Call the function in resource rrrr with the stack S as arguments.||
 ||A6 T... 40||???||???||Seein in 1A21, Rune_of_Pain.UseAt()||
