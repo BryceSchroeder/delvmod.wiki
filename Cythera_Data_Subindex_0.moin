@@ -5,9 +5,68 @@ Index 1, ID 0101 Length: 1246 bytes
 
 
 This resource appears to be a table with 127 entries. It is direct mode script data of a `table`. It differs from most symbol tables by containing a tremendous number of redundant entries (`0: None`) which might suggest that the position in a symbol table is significant somehow, contrary to earlier thinking. The table associates some of its keys with strings which appear to be symbol names.
+A particularly curious question is why some keys are followed immediately by another entry with "None" as the value, for example:
+
+{{{
+    81030324 3026
+    5000FFFF 3026 
+}}}
 
 ||Key||Value||
-||
+||3022||ToggleLock||
+||0200||gTileNames||
+||0201||gCharNames||
+||0202||gSigns||
+||3028||Draw||
+||300E||Attack||
+||1664||DisplaySign||
+||1665||DisplayScrol||
+||1666||DisplayContainer||
+||1667||DisplayInstrument||
+||1000||DefaultZone||
+||1700||setbit||
+||1701||clrbit||
+||1702||tstbit||
+||1703||setworktype||
+||1704||getworktype||
+||1705||heal||
+||1706||curepoison||
+||1707||raisedead||
+||1708||enhorse||
+||1709||adjint||
+||170A||adjdex||
+||170B||adjstr||
+||170C||adjexp||
+||170D||adjlevel||
+||170E||getinjury||
+||170F||ispoisoned||
+||1710||ishorsed||
+||1711||deckarma||
+||1712||inckarma||
+||1713||inparty||
+||300D||CanHold||
+||3000||`__init__`||
+||3001||Look||
+||3002||Examine||
+||3003||Use||
+||3004||UseOn||
+||3005||UseAt||
+||3006||Talk||
+||3007||Wear||
+||3008||UnWear||
+||3009||CanWear||
+||300A||CanUnWear||
+||300B||Enter||
+||1640||DoDoor||
+||1641||DoToggle||
+||1642||DoLockable||
+||1643||DoKey||
+||1644||DoToggleLock||
+||1645||DoVolumeCheck||
+||1646||DoFood||
+||1647||DoClock||
+||1648||SpillOut||
+||300C||Signal||
 
 
 
