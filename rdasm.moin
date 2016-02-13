@@ -4,9 +4,9 @@ It is believed that the original language used to write scripts for Cythera was 
 == Modes ==
 RDASM can operate in two modes, `object` and `direct`. In Direct mode, the output is a single entity of some sort (usually a `function`, but also e.g. an `array` or `table`). In Object mode, the output is, unsurprisingly, an object, which contains a dispatch table at the end and a pointer to the table's position at the beginning. Which mode is appropriate to use depends on what resource type the assembled code is going to be placed into. The `hints` module of `delv` knows which objects go where for [[Cythera]].
 
-== Direct Mode ==
+=== Direct Mode ===
 In direct mode, code is output according to its order in the source file. There is no header. Direct mode is specified with the keyword `direct` before any coding source lines, though as direct mode is the default, its usage is optional. 
 
-== Object Mode ==
+=== Object Mode ===
 In object mode, the first two bytes of the output are the offset to a dispatch table containing an index of the object's fields, which is generated automatically from the contents of the source file.
 The assembled source is placed after the offset. Finally, the dispatch table is written out. Object mode is specified with the keyword `object` before any coding source lines.
