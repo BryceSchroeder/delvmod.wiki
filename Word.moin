@@ -8,6 +8,8 @@
 ||0x5 000 0000|| False value||
 ||0x5 000 0001|| True value||
 ||0x5 000 FFFF|| None value||
+||0x6 xxx xxxx|| Crashes interpreter for x=0||
+||0x7 xxx xxxx|| Crashes interpreter for x=0||
 ||0xrrrr ffff|| Resource rrrr-0x8000, offset ffff||
 
 === 0x20.xxxxxx ===
