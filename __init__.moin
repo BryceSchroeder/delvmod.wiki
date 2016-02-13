@@ -1,0 +1,13 @@
+Disassembly of the script 3000, tentatively identified as the default `__init__` method.
+
+{{{
+function (arg0) {
+  if (istype(arg0, 0x48)) {
+    local0 = cast_48(arg0)
+    if (local0) {
+      call_method_00(local0, local0, arg0)
+    }
+  }
+  return 0;
+}
+}}}
