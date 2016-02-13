@@ -4,6 +4,17 @@ Index 1, ID 0101 Length: 1246 bytes
 }}}
 
 
+This resource appears to be a table with 127 entries. It is direct mode script data of a `table`. It differs from most symbol tables by containing a tremendous number of redundant entries (`0: None`) which might suggest that the position in a symbol table is significant somehow, contrary to earlier thinking. The table associates some of its keys with strings which appear to be symbol names.
+
+||Key||Value||
+||
+
+
+
+
+== Archived Information ==
+
+
 A curious finding is that resource 0201 is indeed a list of character names. But the resource 0218 is the list of sign text, not 0202 (which does not even exist. There is likewise no resource 0200, 
 and tile names appear to be stored in resource F004.
 
