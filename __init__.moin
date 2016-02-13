@@ -9,6 +9,10 @@ It does not seem to be called for the equipment of the ruffians.
 It is called on obsidian.
 It does not appear to be called when the game starts, nor for Alaric giving the amulet.
 
+a tentacle : something (48/1f)
+
+It is called on chickens in Odemia ("something (48/1d)"), and as I entered, on a person sleeping (None), a guard (something (48/7), and interestingly, one in which the argument was 'something (48/7)' and the value of local0 was 64.
+
 
 {{{
 function (arg0) {
