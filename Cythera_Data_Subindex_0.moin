@@ -12,6 +12,26 @@ A particularly curious question is why some keys are followed immediately by ano
     5000FFFF 3026 
 }}}
 
+It may be that the table is out of date, only for some half-implemented debugging purpose and it offers little information except for giving the symbolic names of various things otherwise only known to us by a number (e.g. names of methods.)
+
+The items in the table below fall into four series: 02xx, 16xx 17xx, and 30xx.
+It has been conjectured, chiefly since 0201 is indeed the resource ID of the character names array, that the 02xx entries are the names of global variables. Unfortunately, 0200 does not contain tile names (they are in F004, in fact), and the test of signs is in 0218. Another problem for the hypothesis is that 16xx and 17xx are not valid resource IDs for Cythera Data. (Itself a bit curious, since 15xx and 18xx _are_, and the resource types are generally densely packed under 3000 with only one other exception.
+
+In the case of the 16xx names:
+||1664||DisplaySign||
+||1665||DisplayScroll||
+||1666||DisplayContainer||
+||1667||DisplayInstrument||
+While there are no 16xx resources, the resource called to display a paper calls both (under different circumstances) 0E64 and 0E65. Musical instruments seem to display themselves without calling a helper script, with lots of 9B oo series GUI operations. Crates do call 0E66 (as well as 0E41 and 0E48). While tantalizing, it is quite unclear what, if any connection there could be here - if anything it seems to support the thesis that 0101 is "dead" debugging symbol data, and that at one time in the past the helper scripts that now live in 0Exx lived in 16xx. 
+
+||1711||deckarma||
+||1712||inckarma||
+||1706||curepoison||
+The 17xx series can have identifications made with the 0Fxx resources analogously, although the identification is at this point very tentative, based chiefly on 0F11 and 0F12, which do indeed appear to be decrementing and incrementing a global variable. Further research is needed, especially in relation to e.g. 0F06, which very much does not appear to cure poison. (The antidote potion does not call it, and it does not contain C2(30,41 09)40 / `clear_bit (arg0, 9)` or something to that effect - perhaps it is fossil code, with poison having been implemented differently. The 0f06 script says character.field14 &= 0xFFFFFFD, which does indeed appear to be clearing a flag. Perhaps the opcode C2 was added later and these are equivalent, but 9 seems an extremely odd way to encode the bitmask used to clear poison (conjecturally) in 0F06. The bit cleared has the value 2, its position is at 1 from the LSB or 26 from the MSB.)
+
+I tested manually manipulating field14 (modified the shovel to bitwise OR it with 2) and found that it did indeed poison the character, so the probable situation here is that the opcodes C1/C2 i.e. setbit/clearbit became available later and this helper script was previously used. writing setbit(character, POISONED) is more elegant than writing a helper function for each status effect, but it's unclear why it had to be an opcode since the VM has a full compliment of the needed bitwise operators.)
+
+
 ||Key||Value||
 ||3022||ToggleLock||
 ||0200||gTileNames||
@@ -20,7 +40,7 @@ A particularly curious question is why some keys are followed immediately by ano
 ||3028||Draw||
 ||300E||Attack||
 ||1664||DisplaySign||
-||1665||DisplayScrol||
+||1665||DisplayScroll||
 ||1666||DisplayContainer||
 ||1667||DisplayInstrument||
 ||1000||DefaultZone||
