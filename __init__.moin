@@ -1,5 +1,15 @@
 Disassembly of the script 3000, tentatively identified as the default `__init__` method. Is there any proof that 40 is Character and not Monster? Maybe 48 = Character and 40 = Monster.
 
+Code injection has shown that this script is called when a monster is hatched from an egg. It is not called when some new objects (e.g. a potion) are created, but it was seen to be called when seedpods were created in the swamp.
+
+The istype clause is triggered when asps are created - the value of local0 is printed as "something (48/14)"
+For a seedpod, it is not triggered.
+For ruffians, local0 is "something (48/1)"
+It does not seem to be called for the equipment of the ruffians.
+It is called on obsidian.
+It does not appear to be called when the game starts, nor for Alaric giving the amulet.
+
+
 {{{
 function (arg0) {
   if (istype(arg0, 0x48)) {
