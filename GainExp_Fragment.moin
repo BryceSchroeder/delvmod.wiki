@@ -10,7 +10,7 @@ rpgutil GainExp(char,amount):
         AdjCharLevel(char,1)
 }}}
 
-This fragment of code was of tremendous use in reverse engineering the Delver scripting language - it would not be going to far to say that it was our [[https://en.wikipedia.org/wiki/Rosetta_Stone|Rosetta Stone]]. Indeed that analogy goes farther than one might think -- much as cartouches with proper names allowed the hieroglyphic text of the Rosetta Stone to be aligned with the other languages on the stele, the numerical constants seen in the GainExp fragment allowed the text of the program to be matched up with the bytecode. (Unlike the Rosetta Stone, where the various languages were all helpfully stuck together on one stele, the bytecode of the GainExp fragment also had to be ''found'' first, among the huge amount of compiled bytecode. This was also done by using the integer constants, as alluded to below.) 
+This fragment of code was of tremendous use in reverse engineering the Delver scripting language - it would not be going too far to say that it was our [[https://en.wikipedia.org/wiki/Rosetta_Stone|Rosetta Stone]]. Indeed that analogy goes farther than one might think -- much as cartouches with proper names allowed the hieroglyphic text of the Rosetta Stone to be aligned with the other languages on the stele, the numerical constants seen in the GainExp fragment allowed the text of the program to be matched up with the bytecode. (Unlike the Rosetta Stone, where the various languages were all helpfully stuck together on one stele, the bytecode of the GainExp fragment also had to be ''found'' first, among the huge amount of compiled bytecode. This was also done by using the integer constants, as alluded to below.) 
 
 
 
