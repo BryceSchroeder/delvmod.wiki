@@ -37,6 +37,7 @@ table (
    78:array(5 6)
    0xabcd:table(4:3 6:None)
 )
+}}}
 
 === String ===
 {{{
