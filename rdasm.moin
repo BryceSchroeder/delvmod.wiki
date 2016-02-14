@@ -68,8 +68,11 @@ object DObj  ; puts the assembler into object mode
 )
 }}}
 
-== Definitions and Includes ==
+== Definitions, Includes and Comments ==
 These are non-code-generating items.
+
+=== Comments ===
+Comments proceed from a semicolon `;` to the end of the line.
 
 === Includes ===
 {{{
