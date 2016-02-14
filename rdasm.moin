@@ -9,4 +9,110 @@ In direct mode, code is output according to its order in the source file. There 
 
 === Object Mode ===
 In object mode, the first two bytes of the output are the offset to a dispatch table containing an index of the object's fields, which is generated automatically from the contents of the source file.
-The assembled source is placed after the offset. Finally, the dispatch table is written out. Object mode is specified with the keyword `object` before any coding source lines.
+The assembled source is placed after the offset. Finally, the dispatch table is written out. Object mode is specified with the keyword `object` before any coding source lines. Object takes one parameter, optionally, which is the name of a class. 
+
+
+== Top-Level Structures ==
+Top-level structures are ones that can be encountered in direct mode, or inside an immediate data operation. 
+
+=== Array ===
+{{{
+array (
+  42
+  "Foo"
+  array(1 2 3)
+  -19 -3
+  "Bar"
+)
+
+}}}
+
+Items in an array can be words, strings, or other arrays or tables. 
+
+=== Table ===
+{{{
+table (
+   42:"bob" 
+   4:true
+   78:array(5 6)
+   0xabcd:table(4:3 6:None)
+)
+
+=== String ===
+{{{
+"This is a null-terminated string."
+}}}
+
+=== Function ===
+{{{
+function (arg1 arg2 argN) (
+   set_local mylocal (
+     push_byte 1
+     push_argument argN
+     add
+   )
+   return (
+     push_byte 0
+   )
+)
+}}}
+
+
+== Objects ==
+{{{
+object DObj  ; puts the assembler into object mode
+.Look: function (self) (
+  return (
+    push_string "You see a hamster."
+  )
+)
+}}}
+
+== Definitions and Includes ==
+These are non-code-generating items.
+
+=== Includes ===
+{{{
+include 'cythera'
+}}}
+
+By default, the search path is delv's headers folder, which will be who-knows-where in your python installation. 
+
+=== Definitions ===
+Definitions occur in header files mainly, though you can put them anywhere before they are used. These are simply constants or a family of constants with a symbolic name.
+There are two forms - one that will make a bunch of constants that can be accessed as DefName.Foo as in the first example below, which can also be referred to by the `object` mode keyword.
+The other is for a single constant, as in the second example below.
+{{{
+define DObj (
+  Look: 0x0002
+  Examine: 0x0008
+  Use: 0x0009
+  UseOn: 0x000A
+  UseAt: 0x000B
+  Talk: 0x000C
+)
+
+define gKarma 0x0C
+}}}
+
+== Literals ==
+{{{
+"This is a null-terminated string (i.e. a CString)"
+'This is a sequence of characters with no termination.'
+
+0 -3 +42   ; These are decimal integers
+0x2A       ; This is a hex integer
+0b00101010 ; This is a binary integer
+
+<5000FFFF>      ; This is a Delver word literal. The digits are hex.
+<1337:32>       ; Resource 1337, offset +32
+<1337+15>    
+  
+true false None ; These are atoms
+
+
+
+}}}
+
+== Opcodes ==
+Inside functions
