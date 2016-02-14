@@ -113,7 +113,7 @@ true false None ; These are atoms
 $0x0C           ; Assembles to <20 00 00 0C>
 &0x0C           ; Assembles to <10 00 00 0C>
 
-0x06@0x40                   ; Assembles to <40400006>
+0x0006@0x40                 ; Assembles to <40400006>
 Characters.Hector@Character ; Assembles to <40400006>, if you include 'cythera'
 
 
