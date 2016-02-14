@@ -38,7 +38,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||5D||logical_or||or||Boolean operation.||
 ||5E||logical_not||not||Boolean operation.||
 ||5F||get_length||len||length of object on top of stack.||
-||60||unobserved_60||ub60||''Unobserved.''||
+||60||unknown_60||un60||Seen in 10EA, 184A (both potion related?)||
 ||61 xx xx||unknown_61||un61 x||Observed in `301A`||
 ||62 ff||get_field f||field f||Get a field of a structure.||
 ||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
