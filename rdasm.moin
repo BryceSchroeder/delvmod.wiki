@@ -99,16 +99,22 @@ define gKarma 0x0C
 {{{
 "This is a null-terminated string (i.e. a CString)"
 'This is a sequence of characters with no termination.'
+{DEADBEEF} ; This is a sequence of binary data with no termination.
 
 0 -3 +42   ; These are decimal integers
 0x2A       ; This is a hex integer
 0b00101010 ; This is a binary integer
 
-<5000FFFF>      ; This is a Delver word literal. The digits are hex.
-<1337:32>       ; Resource 1337, offset +32
-<1337+15>    
-  
+<5000FFFF>      ; This is a Delver word literal. The digits are hex. They can optionally have spaces.
+0x1337.0x32     ; Resource 0x1337, offset 0x32 - Assembles to <93370032>
+0x1337[3]       ; Resource 0x1337, index 3 (only applicable to resources containing indexable items.)     
+                ; Assembles to <30031337>
 true false None ; These are atoms
+$0x0C           ; Assembles to <20 00 00 0C>
+&0x0C           ; Assembles to <10 00 00 0C>
+
+0x06@0x40                   ; Assembles to <40400006>
+Characters.Hector@Character ; Assembles to <40400006>, if you include 'cythera'
 
 
 
