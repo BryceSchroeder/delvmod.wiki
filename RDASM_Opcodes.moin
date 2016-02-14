@@ -188,14 +188,14 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||F3||unobserved_F3||ubF3||''Unobserved''||
 ||F4||unobserved_F4||ubF4||''Unobserved''||
 ||F5 ... 40||get_skill (...)||skill (...)||skillhaver,skillID||
-||F6||unobserved_F6||ubF6||''Unobserved''||
+||F6 ... 40||unknown_F6 (...)||unF6 (...)||two parameters, 1141 crystal ball||
 ||F7||unobserved_F7||ubF7||''Unobserved''||
 ||F8||unobserved_F8||ubF8||''Unobserved''||
 ||F9||unobserved_F9||ubF9||''Unobserved''||
 ||FA||unobserved_FA||ubFA||''Unobserved''||
 ||FB||unobserved_FB||ubFB||''Unobserved''||
-||FC||unobserved_FC||ubFC||''Unobserved''||
-||FD||unobserved_FD||ubFD||''Unobserved''||
+||FC ... 40||unknown_FC (...)||unFC (...)||1cc3, Omen gives automap  (true)||
+||FD ... 40||unknown_FD||ubFD||''140a and other outdoor? location scripts. one byte parameter''||
 ||FE||unobserved_FE||ubFE||''Unobserved''||
 ||FF||unobserved_FF||ubFF||''Unobserved''||
 == Opcodes by function ==
