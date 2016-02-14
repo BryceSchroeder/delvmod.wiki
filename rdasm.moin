@@ -121,4 +121,26 @@ Characters.Hector@Character ; Assembles to <40400006>, if you include 'cythera'
 }}}
 
 == Opcodes ==
-Inside functions
+Inside functions, opcodes occur. Broadly these can be divided into two categories, statements and others. Statements start with bytes (probably) 0x80 or higher, others are less. 
+Only statements can occur at the 'top level' of a function, i.e. outside of a statement. Other opcodes only occur inside statements. If their (<0x80) values were to occur outside a statement, they would be interpreted as literal text and streamed to the console or conversation dialogue box (depending on the circumstances.)
+
+What exactly constitutes being 'inside' a statement depends on the statement. For example, the print statement has the format `8A ... 40`, and what's between the 8A and the 40 is "inside." Some other statements may have multiple consecutive insides, separated by 40, for example set_index has three, `84 ... 40 ... 40 ... 40`, corresponding to the array, the index, and the value to set it to. Other statements taking multiple parameters have only a single inside, and take more items from the evaluation stack than just the top. It is unclear why they are not all implemented in this way; there does not seem to be any good reason to have multiple stacks in a statement, but that's the way it is.
+
+In RDASM, each evaluation stack is represented by a set of parenthesis, thus we have e.g. {{{
+; myArray[10] += 1;
+set_index (push_local myArray) (push_byte 10) (
+  push_local myArray       
+  push_byte 10
+  index
+  push_byte 1
+  add
+  )              
+
+}}}
+
+Some opcodes contain immediate values as part of their binary format. For example, opcode ``push_byte xx`` pushes a byte onto the evaluation stack, and its binary format is `41 xx` where `xx` is the byte. These integers may immediately follow the opcode name, or may occur after the last evaluation stack is closed, e.g. `if_not (push_local var1) SKIP`
+
+== Labels and Symbols ==
+Valid first characters for symbols are a-z, A-Z, and _. Subsequent characters can also include the digits 0-9 and the `-` character.
+
+Labels are defined by following a symbol with a colon and placing it in the program text. A label beginning with a `.` will be local to the function in which it is defined.
