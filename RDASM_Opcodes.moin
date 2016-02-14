@@ -13,7 +13,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
 ||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
-||47||||||||
+||47||''Unobserved.''||||||
 
 
 == Opcodes by function ==
