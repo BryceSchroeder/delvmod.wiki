@@ -14,7 +14,20 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
 ||47||||||''Unobserved.''||
-
+||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
+||49 xx xx xx xx||||||''Undecyphered.''||
+||4A||add||add||The usual arithmetic operation.||
+||4B||subtract||sub||The usual arithmetic operation.||
+||4C||multiply||mul||The usual arithmetic operation.||
+||4D||divide||div||The usual arithmetic operation.||
+||4E||modulus||mod||The usual arithmetic operation.||
+||4F||less_than||lt||The usual inequality.||
+||50||less_than_or_equal||le||The usual inequality.||
+||51||greater_than||gt||The usual inequality.||
+||52||greater_than_or_equal||ge||The usual inequality.||
+||53||not_equal||ne||The usual inequality.||
+||54||equal||eq||The usual equality.||
+||55||negative||neg||Unitary minus arthmetic operation.||
 
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
