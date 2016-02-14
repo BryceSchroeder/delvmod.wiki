@@ -102,9 +102,54 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||9D mm ... 40||call_method m (...)||method m (...)||Call a method of the object at the bottom of the stack with the arguments on top||
 ||9E pp pp ... 40||call_subroutine p (...)||sub p (...)||Call a subroutine in the same file.||
 ||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
-
-
-
+||A0||unobserved_A0||ubA0||''Unobserved''||
+||A1||unobserved_A1||ubA1||''Unobserved''||
+||A2||unobserved_A2||ubA2||''Unobserved''||
+||A3||unobserved_A3||ubA3||''Unobserved''||
+||A4||unobserved_A4||ubA4||''Unobserved''||
+||A5||unobserved_A5||ubA5||''Unobserved''||
+||A6 ... 40||unknown_A6 (...)||unA6 (...)||Seen in `1A21`||
+||A7 ... 40||delete (...)||del (...)||Deletes an object.||
+||A8 ... 40||create_prop (...)||createprop (...)||createprop(short,proptype,byte?,byte?)||
+||A9||unobserved_A9||ubA9||''Unobserved''||
+||AA||unobserved_AA||ubAA||''Unobserved''||
+||AB||unobserved_AB||ubAB||''Unobserved''||
+||AC ... 40||random_integer (...)||rand (...)||rand(min,max) (value in `[min,max)` )||
+||AD ... 40||create_at (...)||create (...)||See in 301A||
+||AE||unobserved_AE||ubAE||''Unobserved''||
+||AF||unobserved_AF||ubAF||''Unobserved''||
+||B0||unobserved_B0||ubB0||''Unobserved''||
+||B1||unobserved_B1||ubB1||''Unobserved''||
+||B2||unobserved_B2||ubB2||''Unobserved''||
+||B3||unobserved_B3||ubB3||''Unobserved''||
+||B4||unobserved_B4||ubB4||''Unobserved''||
+||B5||unobserved_B5||ubB5||''Unobserved''||
+||B6||unobserved_B6||ubB6||''Unobserved''||
+||B7||unobserved_B7||ubB7||''Unobserved''||
+||B8||unobserved_B8||ubB8||''Unobserved''||
+||B9 ... 40||join_party (...)||join (...)||Cause a character to join the party.||
+||BA||unobserved_B8||ubB8||''Unobserved''||
+||BB||unobserved_BB||ubBB||''Unobserved''||
+||BC||unobserved_BC||ubBC||''Unobserved''||
+||BD||unobserved_BD||ubBD||''Unobserved''||
+||BE||unobserved_BE||ubBE||''Unobserved''||
+||BF ... 40||change_zone (...)||zone (...)||Change zone (wipeeffect,zoneport, flags)||
+||C0||unobserved_C0||ubC0||''Unobserved''||
+||C1 ... 40||set_bit (...)||set (...)||setbit(object,whichbit)||
+||C2 ... 40||clear_bit (...)||clear (...)||clearbit(object,whichbit)||
+||C3||unobserved_C3||ubC3||''Unobserved''||
+||C4 ... 40||test_bit (...)||test (...)||testbit(object,whichbit)||
+||C5 ... 40||emit_signal (...)||emit (...)||emit(id)||
+||C6||unobserved_C6||ubC6||''Unobserved''||
+||C7||unobserved_C7||ubC7||''Unobserved''||
+||C8||unobserved_C8||ubC8||''Unobserved''||
+||C9||unobserved_C9||ubC9||''Unobserved''||
+||CA||unobserved_CA||ubCA||''Unobserved''||
+||CB ... 40||unknown_CB||unCB||two parameters. 109E||
+||CC||unobserved_CC||ubCC||''Unobserved''||
+||CD||unobserved_CD||ubCD||''Unobserved''||
+||CE||unobserved_CE||ubCE||''Unobserved''||
+||CF||unobserved_CF||ubCF||''Unobserved''||
 
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
