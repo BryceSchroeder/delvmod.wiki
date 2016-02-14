@@ -1,0 +1,20 @@
+This is a list of opcodes used by [[RDASM]].
+
+== Opcodes by code ==
+The opcodes are here numerically ordered by the first byte, with missing entries for as-yet unknown or incompletely known opcodes.
+
+||Binary format||RDASM Name||Mnemonic||Short Description / notes||
+||ii (0 <= i <= 2F)||push_local i||pl i||Push a local variable onto the evaluation stack.||
+||3i||push_argument i||pa i||Push a function argument onto the evaluation stack.||
+||40||close||(implicit)||Close an evaluation stack.||
+||41 ii||push_byte ii||pb i||Push an immediate signed byte onto the evaluation stack.||
+||42 ii ii||push_short iiii||ps i||Push an immediate signed short onto the evaluation stack.||
+||43 ww ww ww ww||push_word w||pw w ||Push an immediate word onto the evaluation stack.||
+||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
+||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
+||46||index||idx||Index arrays and tables.||
+||47||||||||
+
+
+== Opcodes by function ==
+The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
