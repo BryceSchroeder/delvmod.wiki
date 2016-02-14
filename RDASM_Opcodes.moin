@@ -119,7 +119,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||AE||unobserved_AE||ubAE||''Unobserved''||
 ||AF||unobserved_AF||ubAF||''Unobserved''||
 ||B0||unobserved_B0||ubB0||''Unobserved''||
-||B1||unobserved_B1||ubB1||''Unobserved''||
+||B1 ... 40||unknown_B1||unB1||seen with 4 parameters in 1825 starting gator boots||
 ||B2||unobserved_B2||ubB2||''Unobserved''||
 ||B3||unobserved_B3||ubB3||''Unobserved''||
 ||B4||unobserved_B4||ubB4||''Unobserved''||
@@ -177,16 +177,16 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E8||unobserved_E8||ubE8||''Unobserved''||
 ||E9||unobserved_E9||ubE9||''Unobserved''||
 ||EA||unobserved_EA||ubEA||''Unobserved''||
-||EB||unobserved_EB||ubEB||''Unobserved''||
+||EB 40||unknown_EB ()||unEB ()||1802 magpie tour||
 ||EC||unobserved_EC||ubEC||''Unobserved''||
 ||ED||unobserved_ED||ubED||''Unobserved''||
 ||EE||unobserved_EE||ubEE||''Unobserved''||
 ||EF||unobserved_EF||ubEF||''Unobserved''||
 ||F0||unobserved_F0||ubF0||''Unobserved''||
-||F1||unobserved_F1||ubF1||''Unobserved''||
+||F1 ... 40||unknown_F1 (...)||unF1||1802, magpie plays tourguide, 1afe, regroup action||
 ||F2 ... 40||add_quest (...)||quest (...)||Works with a 0x3000xxxx+n string table reference, not a string directly.||
-||F3||unobserved_F3||ubF3||''Unobserved''||
-||F4||unobserved_F4||ubF4||''Unobserved''||
+||F3 ... 40||unknown_F3 (...)||unF3 (...)||1825 starting gator boots, 1025 crolna, other places||
+||F4 ... 40||add_keyword (...)||keyword (...)||Add a keyword to the suggested prompts the player can click. takes a string.''Untested''||
 ||F5 ... 40||get_skill (...)||skill (...)||skillhaver,skillID||
 ||F6 ... 40||unknown_F6 (...)||unF6 (...)||two parameters, 1141 crystal ball||
 ||F7||unobserved_F7||ubF7||''Unobserved''||
@@ -195,7 +195,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||FA||unobserved_FA||ubFA||''Unobserved''||
 ||FB||unobserved_FB||ubFB||''Unobserved''||
 ||FC ... 40||unknown_FC (...)||unFC (...)||1cc3, Omen gives automap  (true)||
-||FD ... 40||unknown_FD||ubFD||''140a and other outdoor? location scripts. one byte parameter''||
+||FD ... 40||unknown_FD||unFD||''140a and other outdoor? location scripts. one byte parameter''||
 ||FE||unobserved_FE||ubFE||''Unobserved''||
 ||FF||unobserved_FF||ubFF||''Unobserved''||
 == Opcodes by function ==
