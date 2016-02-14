@@ -166,5 +166,37 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||DD ... 40||set_state (...)||state (...)||Setting plot state.||
 ||DE||unobserved_DE||ubDE||''Unobserved''||
 ||DF||unobserved_DF||ubDF||''Unobserved''||
+||E0||unobserved_E0||ubE0||''Unobserved''||
+||E1 ... 40||magic_aura (...)||aura (...)||whom,color||
+||E2 ... 40||shoot_effect (...)||shoot (...)||src_x,src_y,dst_x,dst_y,tile_id, ?, ?, optional?||
+||E3||unobserved_E3||ubE3||''Unobserved''||
+||E4||unobserved_E4||ubE4||''Unobserved''||
+||E5||unobserved_E5||ubE5||''Unobserved''||
+||E6||unobserved_E6||ubE6||''Unobserved''||
+||E7||unobserved_E7||ubE7||''Unobserved''||
+||E8||unobserved_E8||ubE8||''Unobserved''||
+||E9||unobserved_E9||ubE9||''Unobserved''||
+||EA||unobserved_EA||ubEA||''Unobserved''||
+||EB||unobserved_EB||ubEB||''Unobserved''||
+||EC||unobserved_EC||ubEC||''Unobserved''||
+||ED||unobserved_ED||ubED||''Unobserved''||
+||EE||unobserved_EE||ubEE||''Unobserved''||
+||EF||unobserved_EF||ubEF||''Unobserved''||
+||F0||unobserved_F0||ubF0||''Unobserved''||
+||F1||unobserved_F1||ubF1||''Unobserved''||
+||F2 ... 40||add_quest (...)||quest (...)||Works with a 0x3000xxxx+n string table reference, not a string directly.||
+||F3||unobserved_F3||ubF3||''Unobserved''||
+||F4||unobserved_F4||ubF4||''Unobserved''||
+||F5 ... 40||get_skill (...)||skill (...)||skillhaver,skillID||
+||F6||unobserved_F6||ubF6||''Unobserved''||
+||F7||unobserved_F7||ubF7||''Unobserved''||
+||F8||unobserved_F8||ubF8||''Unobserved''||
+||F9||unobserved_F9||ubF9||''Unobserved''||
+||FA||unobserved_FA||ubFA||''Unobserved''||
+||FB||unobserved_FB||ubFB||''Unobserved''||
+||FC||unobserved_FC||ubFC||''Unobserved''||
+||FD||unobserved_FD||ubFD||''Unobserved''||
+||FE||unobserved_FE||ubFE||''Unobserved''||
+||FF||unobserved_FF||ubFF||''Unobserved''||
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
