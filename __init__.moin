@@ -15,7 +15,7 @@ a tentacle : something (48/1f)
 
 It is called on chickens in Odemia ("something (48/1d)"), and as I entered, on a person sleeping (None), a guard (something (48/7), and interestingly, one in which the argument was 'something (48/7)' and the value of local0 was 64.
 
-The significance of the second part of the 48/whatever is not known for sure, but a goat is 48/16 and the goat is the 22nd (0x16) entry in the F008 table of monster stats.
+The significance of the second part of the 48/whatever is not known for sure, but a goat is 48/16 and the goat is the 22nd (0x16) entry in the F008 table of monster stats. This pattern also holds for a ratlizard (48/18).
 So perhaps 48 is monster?
 
 
