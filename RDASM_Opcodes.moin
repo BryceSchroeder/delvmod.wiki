@@ -150,6 +150,21 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||CD||unobserved_CD||ubCD||''Unobserved''||
 ||CE||unobserved_CE||ubCE||''Unobserved''||
 ||CF||unobserved_CF||ubCF||''Unobserved''||
-
+||D0||unobserved_D0||ubD0||''Unobserved''||
+||D1||unobserved_D1||ubD1||''Unobserved''||
+||D2 ... 40||play_note (...)||note (...)||note(instrument, pitch, duration?)||
+||D3 ... 40||play_sound (...)||snd (...)||sound(which,x,y)||
+||D4||unobserved_D4||ubD4||''Unobserved''||
+||D5||unobserved_D5||ubD5||''Unobserved''||
+||D6 ... 40||unknown_D6||unD6||Observed in 180D||
+||D7 ... 40||play_sound2 (...)||snd2 (...)||Difference with D3 unknown.||
+||D8||unobserved_D8||ubD8||''Unobserved''||
+||D9||unobserved_D9||ubD9||''Unobserved''||
+||DA||unobserved_DA||ubDA||''Unobserved''||
+||DB ... 40||has_window (...)||hwind (...)||Has the prop a window?||
+||DC ... 40||check_state (...)||check (...)||1825, tracking plot events.||
+||DD ... 40||set_state (...)||state (...)||Setting plot state.||
+||DE||unobserved_DE||ubDE||''Unobserved''||
+||DF||unobserved_DF||ubDF||''Unobserved''||
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
