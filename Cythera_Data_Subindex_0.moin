@@ -31,6 +31,18 @@ The 17xx series can have identifications made with the 0Fxx resources analogousl
 
 I tested manually manipulating field14 (modified the shovel to bitwise OR it with 2) and found that it did indeed poison the character, so the probable situation here is that the opcodes C1/C2 i.e. setbit/clearbit became available later and this helper script was previously used. writing setbit(character, POISONED) is more elegant than writing a helper function for each status effect, but it's unclear why it had to be an opcode since the VM has a full compliment of the needed bitwise operators.)
 
+This leaves the 30xx series. This is very interesting since many of the names given in the list represent names for methods of objects (e.g. UseOn, Talk). The keys do not correspond to the method keys corresponding to these actions (e.g. UseOn is identified in 0101 with 3004; the method key of UseOn in objects (1xxx) is 0x000A.) 3000 does indeed appear to be [[__init__]], or at least, it is called when some objects are created (any monster hatched from an egg, and alchemical ingredients hatched from eggs, but not equipment of e.g. ruffians or objects created by dialogue scripts.)
+
+3001, which according to this would be "Look", is in fact called when a window is closed (on the originating object, e.g. closing a lyre calls it on the lyre). It is not called when a piece of cheese is eaten. It is not called when leaving an area with hatched monsters. It is not called when a scroll is used.
+
+3028, one of the mentioned resources in 0101, does not even exist (anymore?). Another resource in 30xx, not mentioned in 0101, is for digging (3039), and it's unclear why this code would not be in the shovel, which is the only object that can dig.
+
+It would appear that in any case the 3000 series represent default methods that can be overridden. The dig script 3039 after all just prints "You can't dig here!". 
+
+Something that ''is'' diggable (loose dirt, 110D) has a method 0039 (a lengthy function giving various dig results). 
+
+My conclusion, provisionally, is that the names in 0101 are out of date with the game.
+
 
 ||Key||Value||
 ||3022||ToggleLock||
