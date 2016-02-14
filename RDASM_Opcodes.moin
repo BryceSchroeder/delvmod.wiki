@@ -182,21 +182,21 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||ED||unobserved_ED||ubED||''Unobserved''||
 ||EE||unobserved_EE||ubEE||''Unobserved''||
 ||EF||unobserved_EF||ubEF||''Unobserved''||
-||F0||unobserved_F0||ubF0||''Unobserved''||
+||F0 ... 40||unknown_F0 (...)||unF0 (...)||1afe, 5 integer parameters||
 ||F1 ... 40||unknown_F1 (...)||unF1||1802, magpie plays tourguide, 1afe, regroup action||
 ||F2 ... 40||add_quest (...)||quest (...)||Works with a 0x3000xxxx+n string table reference, not a string directly.||
 ||F3 ... 40||unknown_F3 (...)||unF3 (...)||1825 starting gator boots, 1025 crolna, other places||
 ||F4 ... 40||add_keyword (...)||keyword (...)||Add a keyword to the suggested prompts the player can click. takes a string.''Untested''||
 ||F5 ... 40||get_skill (...)||skill (...)||skillhaver,skillID||
 ||F6 ... 40||unknown_F6 (...)||unF6 (...)||two parameters, 1141 crystal ball||
-||F7||unobserved_F7||ubF7||''Unobserved''||
-||F8||unobserved_F8||ubF8||''Unobserved''||
-||F9||unobserved_F9||ubF9||''Unobserved''||
-||FA||unobserved_FA||ubFA||''Unobserved''||
-||FB||unobserved_FB||ubFB||''Unobserved''||
+||F7||unobserved_F7||ubF7||''Unobserved'' 40check||
+||F8||unobserved_F8||ubF8||''Unobserved'' 40check||
+||F9||unobserved_F9||ubF9||''Unobserved'' 40check||
+||FA||unobserved_FA||ubFA||''Unobserved'' 40check||
+||FB||unobserved_FB||ubFB||''Unobserved'' 40check||
 ||FC ... 40||unknown_FC (...)||unFC (...)||1cc3, Omen gives automap  (true)||
 ||FD ... 40||unknown_FD||unFD||''140a and other outdoor? location scripts. one byte parameter''||
-||FE||unobserved_FE||ubFE||''Unobserved''||
-||FF||unobserved_FF||ubFF||''Unobserved''||
+||FE||unobserved_FE||ubFE||''Unobserved'' 40check||
+||FF||unobserved_FF||ubFF||''Unobserved'' 40check||
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
