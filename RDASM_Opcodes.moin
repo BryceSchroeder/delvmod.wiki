@@ -43,37 +43,37 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||62 ff||get_field f||field f||Get a field of a structure.||
 ||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
 ||64 cc||is_type c||type c||Checks type of an object.||
-||65||unobserved_65||ub65||''Unobserved''|| 
-||66||unobserved_66||ub66||''Unobserved''|| 
-||67||unobserved_67||ub67||''Unobserved''|| 
-||68||unobserved_68||ub68||''Unobserved''|| 
-||69||unobserved_69||ub69||''Unobserved''|| 
-||6A||unknown_6A||un6A||Undecyphered, seen in an expression in 0E87|| 
-||6B||unobserved_69||ub69||''Unobserved''|| 
-||6C||unobserved_6C||ub6C||''Unobserved''|| 
-||6D||unobserved_6D||ub6D||''Unobserved''|| 
-||6E||unobserved_6E||ub6E||''Unobserved''|| 
-||6F||unobserved_6F||ub6F||''Unobserved''|| 
-||70||unobserved_70||ub70||''Unobserved''|| 
-||71||unobserved_71||ub71||''Unobserved''|| 
-||72||unobserved_72||ub72||''Unobserved''|| 
-||73||unobserved_73||ub73||''Unobserved''|| 
-||74||unobserved_74||ub74||''Unobserved''|| 
-||75||unobserved_75||ub75||''Unobserved''|| 
-||76||unobserved_76||ub76||''Unobserved''|| 
-||77||unobserved_77||ub77||''Unobserved''|| 
-||78||unobserved_78||ub78||''Unobserved''|| 
-||79||unobserved_79||ub79||''Unobserved''|| 
-||7A||unobserved_7A||ub7A||''Unobserved''|| 
-||7B||unobserved_7B||ub7B||''Unobserved''|| 
-||7C||unobserved_7C||ub7C||''Unobserved''|| 
-||7D||unobserved_7D||ub7D||''Unobserved''|| 
-||7E||unobserved_7E||ub7E||''Unobserved''|| 
-||7F||unobserved_7F||ub7F||''Unobserved''|| 
-||80||unobserved_80||ub80||''Unobserved''|| 
-||81||unobserved_81||ub81||''Unobserved''|| 
+||65||unobserved_65||ub65||''Unobserved''||
+||66||unobserved_66||ub66||''Unobserved''||
+||67||unobserved_67||ub67||''Unobserved''||
+||68||unobserved_68||ub68||''Unobserved''||
+||69||unobserved_69||ub69||''Unobserved''||
+||6A||unknown_6A||un6A||Undecyphered, seen in an expression in 0E87||
+||6B||unobserved_69||ub69||''Unobserved''||
+||6C||unobserved_6C||ub6C||''Unobserved''||
+||6D||unobserved_6D||ub6D||''Unobserved''||
+||6E||unobserved_6E||ub6E||''Unobserved''||
+||6F||unobserved_6F||ub6F||''Unobserved''||
+||70||unobserved_70||ub70||''Unobserved''||
+||71||unobserved_71||ub71||''Unobserved''||
+||72||unobserved_72||ub72||''Unobserved''||
+||73||unobserved_73||ub73||''Unobserved''||
+||74||unobserved_74||ub74||''Unobserved''||
+||75||unobserved_75||ub75||''Unobserved''||
+||76||unobserved_76||ub76||''Unobserved''||
+||77||unobserved_77||ub77||''Unobserved''||
+||78||unobserved_78||ub78||''Unobserved''||
+||79||unobserved_79||ub79||''Unobserved''||
+||7A||unobserved_7A||ub7A||''Unobserved''||
+||7B||unobserved_7B||ub7B||''Unobserved''||
+||7C||unobserved_7C||ub7C||''Unobserved''||
+||7D||unobserved_7D||ub7D||''Unobserved''||
+||7E||unobserved_7E||ub7E||''Unobserved''||
+||7F||unobserved_7F||ub7F||''Unobserved''||
+||80||unobserved_80||ub80||''Unobserved''||
+||81||unobserved_81||ub81||''Unobserved''||
 ||82 vv ... 40||set_local v (...)||setl v (...)||Set a variable.||
-||83||unobserved_83||ub83||''Unobserved''|| 
+||83||unobserved_83||ub83||''Unobserved''||
 ||84 L... 40 I... 40 R... 40||set_index (L...) (I...) (R...)||seti (L...) (I...) (R...)||Set an item of an array L at index I to new value R.||
 ||85||unobserved_85||ub85||''Unobserved''||
 ||86 ff L... 40 R... 40||set_field f (L...) (R...)||setf f (L...) (R...)||Set L.f = R.||
@@ -84,8 +84,8 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||8B ... 40||return (...)||ret (...)||Return a value.||
 ||8C ... 40 aa aa|| branch_if (...) LABEL || if (...) LABEL||Conditional branch. (Usually for loops.)||
 ||8D ... 40 aa aa|| branch_if_not (...) LABEL || if_not (...) LABEL|| Negative-conditional branch. (Usual for if statements.)||
-||8E||unobserved_8E||ub8E||''Unobserved''|| 
-||8F||unobserved_8F||ub8F||''Unobserved''|| 
+||8E||unobserved_8E||ub8E||''Unobserved''||
+||8F||unobserved_8F||ub8F||''Unobserved''||
 
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
