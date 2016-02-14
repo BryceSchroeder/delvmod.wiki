@@ -63,6 +63,7 @@ Lower-case letters are single hex digits.
 
 ||||||||||'''Structure Fields'''||
 ||'''Opcode'''||'''DTW-Assigned Mnemonic'''||'''Explanation'''||'''Questions'''||
+||60 ??||Observed in a conditional in 0901 as 60 44||
 ||61 ?? ?? ||||||Observed in a conditional in 301A||
 ||62 ff||field ff||S <- S0.ff||See [[Delver Script Structs]] for the field values.||
 ||63 cc||Cast to cc||???||Exact semantics and cc values unknown; 63 40 appears to cast a prop to a character. Does it promote things (initialize fields)?||
