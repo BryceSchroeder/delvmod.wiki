@@ -79,7 +79,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||86 ff L... 40 R... 40||set_field f (L...) (R...)||setf f (L...) (R...)||Set L.f = R.||
 ||87 gg ... 40||set_global g (...)||setg g (...)||Set a global variable.||
 ||88 aa aa||unconditional_branch a||branch a||Go to the local address `a` unconditionally.||
-||89||unobserved_89||ub89||''Unobserved''||
+||89 ... 40 nn nn [...]||unknown_89 (...) (LABEL1 LABEL2 ... LABELn)||un89  (...) (LABEL1 LABEL2 ... LABELn)||Seen in 0E95 and Oe96. some kind of dispatch?||
 ||8A ... 40||print (...)||print (...)||Print text out to the console or conversation box, depending on context.||
 ||8B ... 40||return (...)||ret (...)||Return a value.||
 ||8C ... 40 aa aa|| branch_if (...) LABEL || if (...) LABEL||Conditional branch. (Usually for loops.)||
