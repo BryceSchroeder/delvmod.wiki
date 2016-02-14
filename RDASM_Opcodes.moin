@@ -13,9 +13,9 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
 ||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
-||47||||||''Unobserved.''||
+||47||unobserved_47||ub47||''Unobserved.''||
 ||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
-||49 xx xx xx xx||||||''Undecyphered.''||
+||49 xx xx xx xx||unknown_49 x||un49 x||''Undecyphered.''||
 ||4A||add||add||The usual arithmetic operation.||
 ||4B||subtract||sub||The usual arithmetic operation.||
 ||4C||multiply||mul||The usual arithmetic operation.||
@@ -27,7 +27,28 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||52||greater_than_or_equal||ge||The usual inequality.||
 ||53||not_equal||ne||The usual inequality.||
 ||54||equal||eq||The usual equality.||
-||55||negative||neg||Unitary minus arthmetic operation.||
+||55||negative||neg||Unitary minus arithmetic operation.||
+||56||bitwise_and||andb||Bitwise arithmetic operation.||
+||57||bitwise_or||orb||Bitwise arithmetic operation.||
+||58||bitwise_xor||xorb||Bitwise exclusive or operation.||
+||59||bitwise_not||notb||Bitwise invert operation.||
+||5A||left_shift||lsh||Left shift bitwise operation.||
+||5B||right_shift||rsh||Right shift bitwise operation.||
+||5C||logical_and||and||Boolean operation.||
+||5D||logical_or||or||Boolean operation.||
+||5E||logical_not||not||Boolean operation.||
+||5F||get_length||len||length of object on top of stack.||
+||60||unobserved_60||ub60||''Unobserved.''||
+||61 xx xx||unknown_61||un61 x||Observed in `301A`||
+||62 ff||get_field f||field f||Get a field of a structure.||
+||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
+||64 cc||is_type c||type c||Checks type of an object.||
+||65||unobserved_65||ub65||''Unobserved''|| 
+||66||unobserved_66||ub66||''Unobserved''|| 
+||67||unobserved_67||ub67||''Unobserved''|| 
+||68||unobserved_68||ub68||''Unobserved''|| 
+||69||unobserved_69||ub69||''Unobserved''|| 
+||6A||unknown_6A||un6A||Undecyphered, seen in an expression in 0E87|| 
 
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
