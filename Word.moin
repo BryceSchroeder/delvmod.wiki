@@ -45,7 +45,7 @@ It checks to see if its first argument is the hero using 0x40400001.
 40 is the cast value for casting to characters... perhaps some kinds of objects are "registered" and can be retrieved like this?
 Or is this retrieving from the prop list, and 40 is just telling it what class to return it as?
 
-40 does appear to be the type to return it as, but it also may change which list it is retrieved from. I tried 40480006 and got 'something (48/06)'
+40 does appear to be the type to return it as, but it also may change which list it is retrieved from; it's unclear. I tried 40480006 and got 'something (48/06)' I tried 40000006 and got 'Hector' (presumably as a prop). 
 
 
 
