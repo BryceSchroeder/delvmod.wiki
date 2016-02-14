@@ -86,6 +86,25 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||8D ... 40 aa aa|| branch_if_not (...) LABEL || if_not (...) LABEL|| Negative-conditional branch. (Usual for if statements.)||
 ||8E||unobserved_8E||ub8E||''Unobserved''||
 ||8F||unobserved_8F||ub8F||''Unobserved''||
+||90 cstring pp pp||conversation_prompt "foo,bar" (...)||prompt "foo,bar" (...)||
+||91||unobserved_91||ub91||''Unobserved''||
+||92||unobserved_92||ub92||''Unobserved''||
+||93 ... 40||gui_close (...)||gclose||Close a window.||
+||94||unobserved_94||ub94||''Unobserved''||
+||95||unobserved_95||ub95||''Unobserved''||
+||96||unobserved_96||ub96||''Unobserved''||
+||97||unobserved_97||ub97||''Unobserved''||
+||98||unobserved_98||ub98||''Unobserved''||
+||99||unobserved_99||ub99||''Unobserved''||
+||9A||unobserved_9A||ub9A||''Unobserved''||
+||9B ww ... 40||gui w (...)||gui w (...)||GUI operation W||
+||9C||unobserved_9C||ub9C||''Unobserved''||
+||9D mm ... 40||call_method m (...)||method m (...)||Call a method of the object at the bottom of the stack with the arguments on top||
+||9E pp pp ... 40||call_subroutine p (...)||sub p (...)||Call a subroutine in the same file.||
+||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
+
+
+
 
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
