@@ -124,6 +124,14 @@ Characters.Hector@Character ; Assembles to <40400006>, if you include 'cythera'
 
 }}}
 
+
+
+== Labels and Symbols ==
+Valid first characters for symbols are a-z, A-Z, and _. Subsequent characters can also include the digits 0-9 and the `-` character.
+
+Labels are defined by following a symbol with a colon and placing it in the program text. A label beginning with a `.` will be local to the function in which it is defined.
+
+
 == Opcodes ==
 Inside functions, opcodes occur. Broadly these can be divided into two categories, statements and others. Statements start with bytes (probably) 0x80 or higher, others are less. 
 Only statements can occur at the 'top level' of a function, i.e. outside of a statement. Other opcodes only occur inside statements. If their (<0x80) values were to occur outside a statement, they would be interpreted as literal text and streamed to the console or conversation dialogue box (depending on the circumstances.)
@@ -144,7 +152,5 @@ set_index (push_local myArray) (push_byte 10) (
 
 Some opcodes contain immediate values as part of their binary format. For example, opcode ``push_byte xx`` pushes a byte onto the evaluation stack, and its binary format is `41 xx` where `xx` is the byte. These integers may immediately follow the opcode name, or may occur after the last evaluation stack is closed, e.g. `if_not (push_local var1) SKIP`
 
-== Labels and Symbols ==
-Valid first characters for symbols are a-z, A-Z, and _. Subsequent characters can also include the digits 0-9 and the `-` character.
-
-Labels are defined by following a symbol with a colon and placing it in the program text. A label beginning with a `.` will be local to the function in which it is defined.
+The list [[Delver Script Opcodes]] contains opcodes reverse engineered (or at least identified) before this version of RDASM was designed. 
+[[RDASM Opcodes]] contains the mnemonics used by RDASM. Most mnemonics have a long form and a short form; the long form is intended to be readable, the short form is easy to type.
