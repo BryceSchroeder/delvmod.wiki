@@ -43,9 +43,9 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||62 ff||get_field f||field f||Get a field of a structure.||
 ||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
 ||64 cc||is_type c||type c||Checks type of an object.||
-||65||unobserved_65||ub65||''Unobserved''||
-||66||unobserved_66||ub66||''Unobserved''||
-||67||unobserved_67||ub67||''Unobserved''||
+||65||unobserved_65||ub65||''Unobserved'', has been looked for fairly extensively||
+||66||unobserved_66||ub66||It is unclear if it is observed in 080E||
+||67||unobserved_67||ub67||Looked for not extensively.||
 ||68||unobserved_68||ub68||''Unobserved''||
 ||69||unobserved_69||ub69||''Unobserved''||
 ||6A||unknown_6A||un6A||Undecyphered, seen in an expression in 0E87||
@@ -71,7 +71,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||7E||unobserved_7E||ub7E||''Unobserved''||
 ||7F||unobserved_7F||ub7F||''Unobserved''||
 ||80||unobserved_80||ub80||''Unobserved''||
-||81||unobserved_81||ub81||''Unobserved''||
+||81 pp ll||function (arg0 ... argp) (local0 ... locall) (...)||fun (arg0...argp) (local0...locall) (...)||Starts a function/method context.||
 ||82 vv ... 40||set_local v (...)||setl v (...)||Set a variable.||
 ||83||unobserved_83||ub83||''Unobserved''||
 ||84 L... 40 I... 40 R... 40||set_index (L...) (I...) (R...)||seti (L...) (I...) (R...)||Set an item of an array L at index I to new value R.||
