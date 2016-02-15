@@ -106,7 +106,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||A1||unobserved_A1||ubA1||''Unobserved''||
 ||A2||unobserved_A2||ubA2||''Unobserved''||
 ||A3||unobserved_A3||ubA3||''Unobserved''||
-||A4||unobserved_A4||ubA4||''Unobserved''||
+||A4||unknown_A4 (...)||unA4 (...)||See [[Distiller Script]]. (short,byte)||
 ||A5||unobserved_A5||ubA5||''Unobserved''||
 ||A6 ... 40||unknown_A6 (...)||unA6 (...)||Seen in `1A21`||
 ||A7 ... 40||delete (...)||del (...)||Deletes an object.||
@@ -174,8 +174,8 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E5||unobserved_E5||ubE5||''Unobserved''||
 ||E6||unobserved_E6||ubE6||''Unobserved''||
 ||E7||unobserved_E7||ubE7||''Unobserved''||
-||E8||unobserved_E8||ubE8||''Unobserved''||
-||E9||unobserved_E9||ubE9||''Unobserved''||
+||E8 40||unknown_E8 ()||unE8 ()||See [[Distiller Script]]||
+||E9 40||unknown_E9 ()||unE9 ()||See [[Distiller Script]]||
 ||EA||unobserved_EA||ubEA||''Unobserved''||
 ||EB 40||unknown_EB ()||unEB ()||1802 magpie tour||
 ||EC||unobserved_EC||ubEC||''Unobserved''||
