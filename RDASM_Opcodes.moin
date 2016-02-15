@@ -98,12 +98,12 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||99||unobserved_99||ub99||''Unobserved''||
 ||9A||unobserved_9A||ub9A||''Unobserved''||
 ||9B ww ... 40||gui w (...)||gui w (...)||GUI operation W||
-||9C||unobserved_9C||ub9C||''Unobserved''||
+||9C||unobserved_9C||ub9C||''Unobserved'' 40searched||
 ||9D mm ... 40||call_method m (...)||method m (...)||Call a method of the object at the bottom of the stack with the arguments on top||
 ||9E pp pp ... 40||call_subroutine p (...)||sub p (...)||Call a subroutine in the same file.||
 ||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
 ||A0||unknown_A0||unA0||Seen in `10C1` 'bell' with a word and a byte parameter, or one word and three byte parameters||
-||A1||unobserved_A1||ubA1||''Unobserved''||
+||A1||unobserved_A1||ubA1||''Unobserved'', looked for 40searched||
 ||A2 ... 40||unknown_A2 (...)||unA2 (...)||Seen in 1801 with a string parameter, seems to quit the game||
 ||A3 ... 40||unknown_A3 (...)||unA3 (...)||Seen in 1025 Crolna, unA3(0x28)||
 ||A4||unknown_A4 (...)||unA4 (...)||See [[Distiller Script]]. (short,byte)||
@@ -118,8 +118,8 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||AD ... 40||create_at (...)||create (...)||See in 301A. Also used in making skill objects so maybe "at" is a bad name.||
 ||AE ... 40||unknown_AE (...)||unAE (...)||Seen in 1865, 2 parameters, (word, byte.)||
 ||AF||unobserved_AF||ubAF||''Unobserved'' Looked for, not found||
-||B0||unobserved_B0||ubB0||''Unobserved''||
-||B1 ... 40||unknown_B1||unB1||seen with 4 parameters in 1825 starting gator boots||
+||B0||unobserved_B0||ubB0||''Unobserved'' 40searched||
+||B1 ... 40||unknown_B1||unB1||seen with 4 parameters in 1825 starting gator boots, & 1832||
 ||B2||unobserved_B2||ubB2||''Unobserved''||
 ||B3||unobserved_B3||ubB3||''Unobserved''||
 ||B4||unobserved_B4||ubB4||''Unobserved''||
@@ -137,7 +137,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||C0||unobserved_C0||ubC0||''Unobserved''||
 ||C1 ... 40||set_bit (...)||set (...)||setbit(object,whichbit)||
 ||C2 ... 40||clear_bit (...)||clear (...)||clearbit(object,whichbit)||
-||C3||unobserved_C3||ubC3||''Unobserved''||
+||C3 ... 40||unknown_C3 (...)||unC3 (...)||In 1A07, Ascertainment, (48 09, 0x1d, 0x1f4)||
 ||C4 ... 40||test_bit (...)||test (...)||testbit(object,whichbit)||
 ||C5 ... 40||emit_signal (...)||emit (...)||emit(id)||
 ||C6||unobserved_C6||ubC6||''Unobserved''||
@@ -176,7 +176,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E7 ... 40||unknown_E7 (...)||unE7 (...)||Seen in 1801, bad end, single byte parameter.||
 ||E8 40||unknown_E8 ()||unE8 ()||See [[Distiller Script]]||
 ||E9 40||unknown_E9 ()||unE9 ()||See [[Distiller Script]]||
-||EA||unobserved_EA||ubEA||''Unobserved''||
+||EA 40||unknown_EA ()||unEA ()||In 1832.||
 ||EB 40||unknown_EB ()||unEB ()||1802 magpie tour||
 ||EC 40||unknown_EC ()||unEC ()||in 1801||
 ||ED 40||unknown_ED ()||unED ()||Seen in 1801 - bad ending||
