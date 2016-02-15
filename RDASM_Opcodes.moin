@@ -13,7 +13,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
 ||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
-||47||unobserved_47||ub47||''Unobserved.''||
+||47 ii ii||unknown_47 i||un47 i||Seen in 10C1, `47 00 08`||
 ||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
 ||49 xx xx xx xx||unknown_49 x||un49 x||''Undecyphered.''||
 ||4A||add||add||The usual arithmetic operation.||
@@ -73,7 +73,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||80||unobserved_80||ub80||''Unobserved''||
 ||81 pp ll||function (arg0 ... argp) (local0 ... locall) (...)||fun (arg0...argp) (local0...locall) (...)||Starts a function/method context.||
 ||82 vv ... 40||set_local v (...)||setl v (...)||Set a variable.||
-||83||unobserved_83||ub83||''Unobserved''||
+||83 ii ii ... 40||unknown_83 i (...)||un83 i (...)||Seen in `10C1` with an unclear number of parameters.||
 ||84 L... 40 I... 40 R... 40||set_index (L...) (I...) (R...)||seti (L...) (I...) (R...)||Set an item of an array L at index I to new value R.||
 ||85||unobserved_85||ub85||''Unobserved''||
 ||86 ff L... 40 R... 40||set_field f (L...) (R...)||setf f (L...) (R...)||Set L.f = R.||
@@ -84,7 +84,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||8B ... 40||return (...)||ret (...)||Return a value.||
 ||8C ... 40 aa aa|| branch_if (...) LABEL || if (...) LABEL||Conditional branch. (Usually for loops.)||
 ||8D ... 40 aa aa|| branch_if_not (...) LABEL || if_not (...) LABEL|| Negative-conditional branch. (Usual for if statements.)||
-||8E||unobserved_8E||ub8E||''Unobserved''||
+||8E||unknown_8E||un8E||Seen in `187C`, `1864` and may others without any parameters. It may begin a conversation.||
 ||8F||unobserved_8F||ub8F||''Unobserved''||
 ||90 cstring pp pp||conversation_prompt "foo,bar" (...)||prompt "foo,bar" (...)||
 ||91||unobserved_91||ub91||''Unobserved''||
@@ -102,7 +102,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||9D mm ... 40||call_method m (...)||method m (...)||Call a method of the object at the bottom of the stack with the arguments on top||
 ||9E pp pp ... 40||call_subroutine p (...)||sub p (...)||Call a subroutine in the same file.||
 ||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
-||A0||unobserved_A0||ubA0||''Unobserved''||
+||A0||unknown_A0||unA0||Seen in `10C1` 'bell' with a word and a byte parameter, or one word and three byte parameters||
 ||A1||unobserved_A1||ubA1||''Unobserved''||
 ||A2||unobserved_A2||ubA2||''Unobserved''||
 ||A3||unobserved_A3||ubA3||''Unobserved''||
