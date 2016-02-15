@@ -105,19 +105,19 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||A0||unknown_A0||unA0||Seen in `10C1` 'bell' with a word and a byte parameter, or one word and three byte parameters||
 ||A1||unobserved_A1||ubA1||''Unobserved''||
 ||A2||unobserved_A2||ubA2||''Unobserved''||
-||A3||unobserved_A3||ubA3||''Unobserved''||
+||A3 ... 40||unknown_A3 (...)||unA3 (...)||Seen in 1025 Crolna, unA3(0x28)||
 ||A4||unknown_A4 (...)||unA4 (...)||See [[Distiller Script]]. (short,byte)||
-||A5||unobserved_A5||ubA5||''Unobserved''||
+||A5||unobserved_A5||ubA5||''Unobserved'' Looked for, not found||
 ||A6 ... 40||unknown_A6 (...)||unA6 (...)||Seen in `1A21`||
 ||A7 ... 40||delete (...)||del (...)||Deletes an object.||
 ||A8 ... 40||create_prop (...)||createprop (...)||createprop(short,proptype,byte?,byte?)||
-||A9||unobserved_A9||ubA9||''Unobserved''||
-||AA||unobserved_AA||ubAA||''Unobserved''||
-||AB||unobserved_AB||ubAB||''Unobserved''||
+||A9||unobserved_A9||ubA9||''Unobserved'' Looked for, not found||
+||AA||unobserved_AA||ubAA||''Unobserved'' Looked for, not found||
+||AB ... 40||unknown_AB (...)||unAB (...)||Several parameters. Seen in Thersites, 1865, and many other locations in dialogue||
 ||AC ... 40||random_integer (...)||rand (...)||rand(min,max) (value in `[min,max)` )||
-||AD ... 40||create_at (...)||create (...)||See in 301A||
-||AE||unobserved_AE||ubAE||''Unobserved''||
-||AF||unobserved_AF||ubAF||''Unobserved''||
+||AD ... 40||create_at (...)||create (...)||See in 301A. Also used in making skill objects so maybe "at" is a bad name.||
+||AE ... 40||unknown_AE (...)||unAE (...)||Seen in 1865, 2 parameters, (word, byte.)||
+||AF||unobserved_AF||ubAF||''Unobserved'' Looked for, not found||
 ||B0||unobserved_B0||ubB0||''Unobserved''||
 ||B1 ... 40||unknown_B1||unB1||seen with 4 parameters in 1825 starting gator boots||
 ||B2||unobserved_B2||ubB2||''Unobserved''||
