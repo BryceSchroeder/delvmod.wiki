@@ -13,7 +13,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
 ||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
-||47 aa aa||load_word a||ldw a||Load a word from the local address space of the code being executed.||
+||47 aa aa||load_word LABEL||ldw LABEL||Load a word from the local address space of the code being executed.||
 ||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
 ||49 xx xx xx xx||unknown_49 x||un49 x||''Undecyphered.''||
 ||4A||add||add||The usual arithmetic operation.||
@@ -73,7 +73,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||80||unobserved_80||ub80||''Unobserved''||
 ||81 pp ll||function (arg0 ... argp) (local0 ... locall) (...)||fun (arg0...argp) (local0...locall) (...)||Starts a function/method context.||
 ||82 vv ... 40||set_local v (...)||setl v (...)||Set a variable.||
-||83 aa aa ... 40||write_word i (...)||wrw i (...)||Writes a word into the local code/object space (!!). (It will be reset when the game is reloaded.) ||
+||83 aa aa ... 40||write_word LABEL (...)||wrw LABEL (...)||Writes a word into the local code/object space (!!). (It will be reset when the game is reloaded.) ||
 ||84 L... 40 I... 40 R... 40||set_index (L...) (I...) (R...)||seti (L...) (I...) (R...)||Set an item of an array L at index I to new value R.||
 ||85||unobserved_85||ub85||''Unobserved''||
 ||86 ff L... 40 R... 40||set_field f (L...) (R...)||setf f (L...) (R...)||Set L.f = R.||
