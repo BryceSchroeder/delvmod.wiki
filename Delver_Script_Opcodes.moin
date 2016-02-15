@@ -199,3 +199,12 @@ The only other 49.05 sequence:
 }}}
 
 49 sequences are seen, e.g. 49.03 in the bed (100E) or 49.00 in various places.
+
+==== load_word_from_res ====
+||49 rr rr ii ii||load_word_from_res r i||ldwr r i||Loads a word from resource r at offset i||
+ - Cannot directly refer to savedgame resources (tried with E000, journal entry)
+ - But it can load data ultimately stored in the saved game (e.g. player gender 49 05 00 00 10)
+ - Can refer to arbitrary data file resources
+ - when seen in the game it seems to refer to Script Data / Static Data in  the scenario file (03xx, 05xx). 
+ - Resources with these IDs do not exist in the saved game file and the original versions in the scenario file seem to primarily be placeholders
+ - e.g. the player's gender is in 0500:0010 and is a boolean, but 0500:0010 contains only zeroes.
