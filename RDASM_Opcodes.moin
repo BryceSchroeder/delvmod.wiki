@@ -85,7 +85,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||8C ... 40 aa aa|| branch_if (...) LABEL || if (...) LABEL||Conditional branch. (Usually for loops.)||
 ||8D ... 40 aa aa|| branch_if_not (...) LABEL || if_not (...) LABEL|| Negative-conditional branch. (Usual for if statements.)||
 ||8E||unknown_8E||un8E||Seen in `187C`, `1864` and may others without any parameters. It may begin a conversation.||
-||8F||unobserved_8F||ub8F||''Unobserved''||
+||8F||unknown_8F||un8F||Seen in 1862, 1822, 1821 etc. May display a text prompt box.||
 ||90 cstring pp pp||conversation_prompt "foo,bar" (...)||prompt "foo,bar" (...)||
 ||91||unobserved_91||ub91||''Unobserved''||
 ||92||unobserved_92||ub92||''Unobserved''||
