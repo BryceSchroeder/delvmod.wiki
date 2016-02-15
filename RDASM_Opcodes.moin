@@ -104,7 +104,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
 ||A0||unknown_A0||unA0||Seen in `10C1` 'bell' with a word and a byte parameter, or one word and three byte parameters||
 ||A1||unobserved_A1||ubA1||''Unobserved''||
-||A2||unobserved_A2||ubA2||''Unobserved''||
+||A2 ... 40||unknown_A2 (...)||unA2 (...)||Seen in 1801 with a string parameter, seems to quit the game||
 ||A3 ... 40||unknown_A3 (...)||unA3 (...)||Seen in 1025 Crolna, unA3(0x28)||
 ||A4||unknown_A4 (...)||unA4 (...)||See [[Distiller Script]]. (short,byte)||
 ||A5||unobserved_A5||ubA5||''Unobserved'' Looked for, not found||
@@ -173,14 +173,14 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E4||unobserved_E4||ubE4||''Unobserved''||
 ||E5||unobserved_E5||ubE5||''Unobserved''||
 ||E6||unobserved_E6||ubE6||''Unobserved''||
-||E7||unobserved_E7||ubE7||''Unobserved''||
+||E7 ... 40||unknown_E7 (...)||unE7 (...)||Seen in 1801, bad end, single byte parameter.||
 ||E8 40||unknown_E8 ()||unE8 ()||See [[Distiller Script]]||
 ||E9 40||unknown_E9 ()||unE9 ()||See [[Distiller Script]]||
 ||EA||unobserved_EA||ubEA||''Unobserved''||
 ||EB 40||unknown_EB ()||unEB ()||1802 magpie tour||
-||EC||unobserved_EC||ubEC||''Unobserved''||
-||ED||unobserved_ED||ubED||''Unobserved''||
-||EE||unobserved_EE||ubEE||''Unobserved''||
+||EC 40||unknown_EC ()||unEC ()||in 1801||
+||ED 40||unknown_ED ()||unED ()||Seen in 1801 - bad ending||
+||EE ... 40||unknown_EE (...)||unEE (...)||Seen in 1801. Seems to take an indexed resource (3iiirrrr) as parameter||
 ||EF||unobserved_EF||ubEF||''Unobserved''||
 ||F0 ... 40||unknown_F0 (...)||unF0 (...)||1afe, 5 integer parameters||
 ||F1 ... 40||unknown_F1 (...)||unF1||1802, magpie plays tourguide, 1afe, regroup action||
