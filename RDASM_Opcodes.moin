@@ -15,7 +15,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||46||index||idx||Index arrays and tables.||
 ||47 aa aa||load_word LABEL||ldw LABEL||Load a word from the local address space of the code being executed.||
 ||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
-||49 xx xx xx xx||unknown_49 x||un49 x||''Undecyphered.''||
+||49 rr rr ii ii||load_word_from_res r i||ldwr r i||Loads a word from resource r at offset i||
 ||4A||add||add||The usual arithmetic operation.||
 ||4B||subtract||sub||The usual arithmetic operation.||
 ||4C||multiply||mul||The usual arithmetic operation.||
@@ -200,3 +200,12 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||FF||unobserved_FF||ubFF||''Unobserved'' 40check||
 == Opcodes by function ==
 The opcodes are listed here by their category, and only relatively well-characterized opcodes are listed.
+
+==== load_word_from_res ====
+||49 rr rr ii ii||load_word_from_res r i||ldwr r i||Loads a word from resource r at offset i||
+ - Cannot directly refer to savedgame resources (tried with E000, journal entry)
+ - But it can load data ultimately stored in the saved game (e.g. player gender 49 05 00 00 10)
+ - Can refer to arbitrary data file resources
+ - when seen in the game it seems to refer to Script Data / Static Data in  the scenario file (03xx, 05xx). 
+ - Resources with these IDs do not exist in the saved game file and the original versions in the scenario file seem to primarily be placeholders
+ - e.g. the player's gender is in 0500:0010 and is a boolean, but 0500:0010 contains only zeroes.
