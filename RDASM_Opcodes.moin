@@ -38,8 +38,8 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||5D||logical_or||or||Boolean operation.||
 ||5E||logical_not||not||Boolean operation.||
 ||5F||get_length||len||length of object on top of stack.||
-||60||unknown_60||un60||Seen in 10EA, 184A (both potion related?)||
-||61 xx xx||unknown_61||un61 x||Observed in `301A`||
+||60 xx||has_field x||has x||true if the object has the field specified, 0 otherwise. (How does it work with inheritance?)||
+||61 xx xx||unknown_61||un61 x||Observed in `301A`, `102B` (door), ||
 ||62 ff||get_field f||field f||Get a field of a structure.||
 ||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
 ||64 cc||is_type c||type c||Checks type of an object.||
