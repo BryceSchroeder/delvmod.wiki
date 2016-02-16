@@ -1,6 +1,104 @@
 #acl Bryce:read
 
 {{{
+; Door
+object DObj (
+  0x0002: array(15)
+  0x0008: function (self) () (
+    if_not (arg self 
+            field 3
+            byte 2
+            equal) 0x002A
+      'Magically Locked!\n'
+      branch 0x008A
+    0x002A:
+    if_not (arg self 
+            field 3
+            byte 1
+            equal) 0x0052
+      'It is now unlocked.\n'
+      set_field 0x03 (arg self) (byte 1)
+      brach 0x008A
+    'Close it first.\n'
+    0x008A:
+    return (byte 0)
+  )
+  0x008E: function (self) (v0) (
+    set_local v0 (arg self 
+                  field 3)
+    if_not (local v0
+            byte 0
+            equal) 0x00B4
+      set_field 3 (arg self) (byte 4)
+      set_field 1 (arg self) (arg self 
+                              field 1
+                              byte 1
+                              sub)
+      branch 0x0108
+    0x00B4:
+    if_not (local v0
+            byte 1
+            equal) 0x00CC
+      'It is locked.\n'
+      branch 0x0108
+    0x00CC:
+    if_not (local v0
+            byte 2
+            equal) 0x00EE
+      'It is magically locked.\n'
+      branch 0x0108
+    0x00EE:
+    if_not (local v0
+            byte 4
+            equal) 0x0108
+      set_field 3 (arg self) (byte 0)
+      set_field 1 (arg self) (arg self
+                              field 1
+                              byte 1
+                              add)
+    0x0108:
+    return (byte 0)
+  )
+  0x010C: function (self,arg1,arg2) (v0) (
+  )
+)
+; Key
+object DObj (
+  .Field_0027: none
+
+  .Field_0024:  array (1)
+
+  .Use:  function (self) (
+    if_not (global 0x13) 0x0028
+      'Use key on what?\n'
+    0x0028:
+    return (load_word 0x8001)
+    return (load_byte 0)
+  )
+
+  .UseOn: function (self, target) (
+    call_resource 0x0E43 (
+      arg self
+      load_byte 0x1A
+      arg self
+      field 0x03
+      mul
+      arg target
+    )
+    return ( load_byte 0 )
+  )
+
+  .Field_0027:  array (8)
+
+  .Field_0028: array (4)
+
+  .Field_7474: none
+)
+door
+
+
+
+
 door
 02 15 90 01 00 00 00 0F 81 01 00 8D 30 62 03 41 02 54 40 00 2A 4D 61 67 69 63 61 6C 6C 79 20 4C 6F 63 6B 65 64 21 0A 88 00 8A 8D 30 62 03 41 01 54 40 00 52 49 74 20 69 73 20 6E 6F 77 20 75 6E 6C 6F 63 6B 65 64 2E 0A 86 03 30 40 41 00 40 88 00 8A 8D 30 62 03 41 00 54 40 00 78 49 74 20 69 73 20 6E 6F 77 20 6C 6F 63 6B 65 64 2E 0A 86 03 30 40 41 01 40 88 00 8A 43 6C 6F 73 65 20 69 74 20 66 69 72 73 74 2E 2E 2E 0A 8B 41 00 40 81 01 01 82 00 30 62 03 40 8D 00 41 00 54 40 00 B4 86 03 30 40 41 04 40 86 01 30 40 30 62 01 41 01 4B 40 88 01 08 8D 00 41 01 54 40 00 CC 49 74 20 69 73 20 6C 6F 63 6B 65 64 0A 88 01 08 8D 00 41 02 54 40 00 EE 49 74 20 69 73 20 6D 61 67 69 63 61 6C 6C 79 20 6C 6F 63 6B 65 64 0A 88 01 08 8D 00 41 04 54 40 01 08 86 03 30 40 41 00 40 86 01 30 40 30 62 01 41 01 4A 40 8B 41 00 40 81 03 01 E3 30 62 01 30 62 02 43 00 00 01 B2 40 82 00 30 62 03 40 8D 00 41 00 54 40 01 53 59 6F 75 20 63 6F 75 6C 64 20 68 61 76 65 20 73 69 6D 70 6C 79 20 6F 70 65 6E 65 64 20 69 74 2E 2E 2E 0A A7 30 40 88 02 11 8D 00 41 01 54 40 01 D9 8D 30 62 07 41 00 54 40 01 6E 86 07 30 40 30 61 34 00 40 8D 31 30 62 07 51 40 01 AB 54 68 65 20 6C 6F 63 6B 20 69 73 20 6E 6F 77 20 62 61 73 68 65 64 20 6F 66 66 21 0A 86 03 30 40 41 00 40 86 06 30 40 41 00 40 86 07 30 40 41 00 40 88 01 D6 49 74 20 64 6F 65 73 6E 27 74 20 62 75 64 67 65 2E 2E 2E 0A 8D 31 30 62 07 41 02 4D 51 40 01 D6 86 07 30 40 30 62 07 41 01 4B 40 88 02 11 8D 00 41 02 54 40 01 FB 49 74 20 69 73 20 6D 61 67 69 63 61 6C 6C 79 20 6C 6F 63 6B 65 64 0A 88 02 11 49 74 20 69 73 20 61 6C 72 65 61 64 79 20 6F 70 65 6E 2E 2E 2E 0A 8B 41 00 40 A0 07 50 00 FF FF 00 00 50 00 FF FF 00 27 90 2B 00 8E 00 09 90 2B 00 02 00 34 90 2B 00 08 00 35 90 2B 01 0C 00 41 50 00 FF FF FB F9
 
