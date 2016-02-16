@@ -169,7 +169,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E0||unobserved_E0||ubE0||''Unobserved''||
 ||E1 ... 40||magic_aura (...)||aura (...)||whom,color||
 ||E2 ... 40||shoot_effect (...)||shoot (...)||src_x,src_y,dst_x,dst_y,tile_id, ?, ?, optional?||
-||E3||unobserved_E3||ubE3||''Unobserved''||
+||E3 ... 40||unknown_E3||unE3||Door script, bashing down door (self.x,self.y,0x1B2)||
 ||E4||unobserved_E4||ubE4||''Unobserved''||
 ||E5||unobserved_E5||ubE5||''Unobserved''||
 ||E6||unobserved_E6||ubE6||''Unobserved''||
