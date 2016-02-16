@@ -4,17 +4,17 @@ This is a list of opcodes used by [[RDASM]].
 The opcodes are here numerically ordered by the first byte, with missing entries for as-yet unknown or incompletely known opcodes.
 
 ||Binary format||RDASM Name||Mnemonic||Short Description / notes||
-||ii (0 <= i <= 2F)||push_local i||pl i||Push a local variable onto the evaluation stack.||
-||3i||push_argument i||pa i||Push a function argument onto the evaluation stack.||
+||ii (0 <= i <= 2F)||local i||loc i||Push a local variable onto the evaluation stack.||
+||3i||argument i||arg i||Push a function argument onto the evaluation stack.||
 ||40||close||(implicit)||Close an evaluation stack.||
-||41 ii||push_byte ii||pb i||Push an immediate signed byte onto the evaluation stack.||
-||42 ii ii||push_short iiii||ps i||Push an immediate signed short onto the evaluation stack.||
-||43 ww ww ww ww||push_word w||pw w ||Push an immediate word onto the evaluation stack.||
-||44 ... ||push_cstring "s"||pc "s"||Push a null-terminated string onto the evaluation stack.||
-||45 ll ll ...||push_data ...||pd ...||Push data object onto the stack, of length l bytes.||
+||41 ii||load_byte ii||byte i||Push an immediate signed byte onto the evaluation stack.||
+||42 ii ii||load_short iiii||short i||Push an immediate signed short onto the evaluation stack.||
+||43 ww ww ww ww||load_word w||word w ||Push an immediate word onto the evaluation stack.||
+||44 ... ||load_cstring "s"||string "s"||Push a null-terminated string onto the evaluation stack.||
+||45 ll ll ...||load_data ...||data ...||Push data object onto the stack, of length l bytes.||
 ||46||index||idx||Index arrays and tables.||
 ||47 aa aa||load_word LABEL||ldw LABEL||Load a word from the local address space of the code being executed.||
-||48 ii||push_global i||pg i||Push a global variable onto the evaluation stack.||
+||48 ii||global i||glo i||Push a global variable onto the evaluation stack.||
 ||49 rr rr ii ii||load_word_from_res r i||ldwr r i||Loads a word from resource r at offset i||
 ||4A||add||add||The usual arithmetic operation.||
 ||4B||subtract||sub||The usual arithmetic operation.||
@@ -157,7 +157,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||D4||unobserved_D4||ubD4||''Unobserved''||
 ||D5||unobserved_D5||ubD5||''Unobserved''||
 ||D6 ... 40||unknown_D6||unD6||Observed in 180D||
-||D7 ... 40||play_sound2 (...)||snd2 (...)||Difference with D3 unknown.||
+||D7 ... 40||play_sound2 (...)||snd2 (...)||Difference with D3 unknown. Random variations?||
 ||D8||unobserved_D8||ubD8||''Unobserved''||
 ||D9||unobserved_D9||ubD9||''Unobserved''||
 ||DA||unobserved_DA||ubDA||''Unobserved''||
