@@ -173,7 +173,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||E4||unobserved_E4||ubE4||''Unobserved''||
 ||E5||unobserved_E5||ubE5||''Unobserved''||
 ||E6||unobserved_E6||ubE6||''Unobserved''||
-||E7 ... 40||unknown_E7 (...)||unE7 (...)||Seen in 1801, bad end, single byte parameter.||
+||E7 ... 40||unknown_E7 (...)||unE7 (...)||Seen in 1801, bad end, single byte parameter. Seen in 113F Brazier with (1). (flash of light?)||
 ||E8 40||unknown_E8 ()||unE8 ()||See [[Distiller Script]]||
 ||E9 40||unknown_E9 ()||unE9 ()||See [[Distiller Script]]||
 ||EA 40||unknown_EA ()||unEA ()||In 1832.||
