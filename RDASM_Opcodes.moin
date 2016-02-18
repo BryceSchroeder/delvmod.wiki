@@ -116,7 +116,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||AB ... 40||unknown_AB (...)||unAB (...)||Several parameters. Seen in Thersites, 1865, and many other locations in dialogue||
 ||AC ... 40||random_integer (...)||rand (...)||rand(min,max) (value in `[min,max)` )||
 ||AD ... 40||create_at (...)||create (...)||See in 301A. Also used in making skill objects so maybe "at" is a bad name.||
-||AE ... 40||unknown_AE (...)||unAE (...)||Seen in 1865, 2 parameters, (word, byte.)||
+||AE ... 40||unknown_AE (...)||unAE (...)||Seen in 1865, 2 parameters, (word, byte.) In 1CC3, testing for if the player found Omen's reward.||
 ||AF||unobserved_AF||ubAF||''Unobserved'' Looked for, not found||
 ||B0||unobserved_B0||ubB0||''Unobserved'' 40searched||
 ||B1 ... 40||unknown_B1||unB1||seen with 4 parameters in 1825 starting gator boots, & 1832||
