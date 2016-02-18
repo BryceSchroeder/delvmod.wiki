@@ -1,0 +1,20 @@
+This page describes the classes of objects encountered in the scripting system. This information is distinct from what we are calling 'structs' which have fields we access with opcodes 86xx/62xx (set_field, field) and rather refer to the keys seen at the tables at the end of classes in e.g. resources 10xx. 
+
+=== Provisional Names for Classes ===
+||'''Name'''||'''Resource IDs'''||
+||Item||10xx, 11xx||
+||Zone||14xx||
+||SubZone||15xx||
+||Character||18xx||
+||MonsterDeaths||19xx||Unclear what it does besides generating loot.||
+||Skill||1Axx||
+||Room||1Bxx,1Cxx||
+||Unknown1E||1Exx||Only one of these. Method_14 changes zone to 0x92, exit to tree of life map.||
+
+30xx contains default methods. Conjecturally, 10xx-30xx may be set aside for class code.
+
+=== Unknown1E ===
+||'''Key'''||Example values||Name||Type||Notes||
+||6131||none||
+||746E||none||
+||0014||N/A||???||method||Appears to change zone to the conjectural Tree of Life exit port.||
