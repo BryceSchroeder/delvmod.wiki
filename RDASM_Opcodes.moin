@@ -146,7 +146,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||C9||unobserved_C9||ubC9||''Unobserved''||
 ||CA||unobserved_CA||ubCA||''Unobserved''||
 ||CB ... 40||unknown_CB||unCB||two parameters. 109E||
-||CC||unobserved_CC||ubCC||''Unobserved''||
+||CC ... 40||unknown_CC (...)||unCC (...)||Seen in 0987, two parameters <10000002>, 1||
 ||CD||unobserved_CD||ubCD||''Unobserved''||
 ||CE||unobserved_CE||ubCE||''Unobserved''||
 ||CF||unobserved_CF||ubCF||''Unobserved''||
