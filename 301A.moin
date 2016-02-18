@@ -7,6 +7,7 @@ Describe 301A here.
       64 50 
    40 00 96 
 
+   if not (op61(0x3301, arg0)) goto 0x0077
    8D 
       30 
       61 33 01 
@@ -27,6 +28,7 @@ Describe 301A here.
       54 
    40 00 70 
 
+   ; local0 = cast(0x50, new_object(0x1C, 0,0,0, Op61(0x3301, arg0)?, 0,0))
    82 00 
       AD 
          41 1C 
@@ -43,23 +45,26 @@ Describe 301A here.
  
    'You haven't mastered the prerequisites ('
  
+   ; print local0.method02() 
    8A 
-      9D 
-         02 
+      9D 02 
          00 
       40 
    40 
 
    ')\n' 
 
+   ; OpA7 (local0)
    A7 
       00 
    40 
 
+   ; return False
    8B 
       43 50 00 00 00 
    40 
 
+   ; if not (arg0.field04 < 0x00000C0) goto 0x008F
    8D 
       30 
       62 04 
@@ -67,7 +72,25 @@ Describe 301A here.
       4F 
    40 00 8F 
 
-   8B 9F 0E 8A 31 30 61 33 00 40 40 8B 43 50 00 00 01 40 8B 41 00 40
+   ; return call_resource(0x0E8A, ( arg1, Op61(0x3300, arg0?) ) ; How many parameters does E8A take??
+   8B 
+      9F 0E 8A 
+         31 
+         30 
+         61 33 00 
+     40 
+   40 
+
+   ; 0x008F:
+   ; return True
+   8B 
+      43 50 00 00 01 
+   40 
+
+   ; return
+   8B 
+      41 00 
+   40
 }}}
 
 1A0B greater healing
