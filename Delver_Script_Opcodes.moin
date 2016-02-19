@@ -198,6 +198,13 @@ The only other 49.05 sequence:
 
 }}}
 
+==== 61 xx yy ====
+30 61 0C 01/00 - none for people and nonpeople.
+
+30 61 33 00 - prints out the "learned description" of an item, none if it has none.
+
+Seems to retrieve an item (field xx) which is an array and index it with yy. maybe. Why there is an opcode for this specific thing and why it doesn't seem to work with arbitrarily injected arrays is obscure.
+
 49 sequences are seen, e.g. 49.03 in the bed (100E) or 49.00 in various places.
 
 ==== load_word_from_res ====
