@@ -143,7 +143,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||C6||unobserved_C6||ubC6||''Unobserved''||
 ||C7||unobserved_C7||ubC7||''Unobserved''||
 ||C8||unobserved_C8||ubC8||''Unobserved''||
-||C9||unobserved_C9||ubC9||''Unobserved''||
+||C9||unknown_C9||unC9||Seen in 0D01, how much money has the player||
 ||CA||unobserved_CA||ubCA||''Unobserved''||
 ||CB ... 40||unknown_CB||unCB||two parameters. 109E||
 ||CC ... 40||unknown_CC (...)||unCC (...)||Seen in 0987, two parameters <10000002>, 1||
