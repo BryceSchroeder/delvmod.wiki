@@ -4,5 +4,4 @@ It is not possible for the table values to directly be other sorts of atomic val
 
 One might think that the opcode `class_variable x y` i.e. `61xxyy` would work for any table, but it seems to only work with tables that are the dispatch table of objects. Use `index` (`46`) instead to retrieve fields, and suck it up and use it twice to retrieve the integer from inside a wrapping array as described above.
 
-
- 
+Table keys retrieved with `index` can be up to 0x7FFF. This is not a matter of signedness convention (i.e. the table keys are all interpreted as unsigned integers but load_short loads a signed integer - it was verified using load_word). However, many classes, without apparent rhyme or reason, contain `None`-valued entries with keys in violation of this rule. Their significance is extremely obscure.  Sometimes semantically related objects (e.g. farming implements) contain similar keys. One hypothesis is that these `None` entries are as dead as the indistinguishably of a `None` entry from no entry at all using `field` implies, and that they were propagated by copying and pasting (hence why e.g. all farm implements would share some dead values.)
