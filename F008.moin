@@ -9,7 +9,7 @@ Because of confusion relating to the stat list below, it is uncertain which of t
 ||reflex||uint8||One of the three main stats.||
 ||mind||uint8||One of the three main stats.||
 ||armor||uint8||||
-||unknown1||uint8||||
+||unknown1||uint8||probably size||
 ||hp||uint8||||
 ||unknown2||uint32?||Often has single-bit values, might be to do with animation/aspects||
 ||special_flags||uint16||Values remain to be elucidated.||
