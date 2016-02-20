@@ -13,7 +13,7 @@ This page describes the classes of objects encountered in the scripting system. 
 
 30xx contains default methods. Conjecturally, 10xx-30xx may be set aside for class code.
 
-== Item (10xx,11xx)==
+== Item (10xx,11xx) ==
 (Presumably 1000-13FF)
 
 ||''Key''||''Field''||''Description''||
