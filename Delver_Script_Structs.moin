@@ -5,10 +5,11 @@
 ||02||y||||
 ||03||aspect||Current [[Aspect]] of the prop||
 ||04||prop_type||[[List of Prop-Tile Associations]], [[List of Prop Types]] ||
-||05||unknown||||
+||05||this field &0x03FF is prop type, &0xFC00 is aspect. ||||
 ||06||d1|| First persistence data byte||
 ||07||d2|| Second persistence data byte||
 ||08||d3|| d1 and d2 as one 16-bit persistence value ||
+||09||??|| Has not been seen with a value other than 1.||
 
 
 === Cast Opcode (0x63) Working Area ===
