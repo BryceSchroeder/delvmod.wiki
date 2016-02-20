@@ -126,7 +126,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||B5||unobserved_B5||ubB5||''Unobserved''||
 ||B6||unobserved_B6||ubB6||''Unobserved''||
 ||B7||unobserved_B7||ubB7||''Unobserved''||
-||B8||unobserved_B8||ubB8||''Unobserved''||
+||B8 ... 40||get_weight (...)||weight (...)||Gets the weight in 'grains' of an object. parameters(aspect-proptype, 1)||
 ||B9 ... 40||join_party (...)||join (...)||Cause a character to join the party.||
 ||BA||unobserved_B8||ubB8||''Unobserved''||
 ||BB||unobserved_BB||ubBB||''Unobserved''||
