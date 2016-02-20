@@ -2,7 +2,7 @@ A `table` is a toplevel entity that implements an associative array, as distinct
 
 It is not possible for the table values to directly be other sorts of atomic values, e.g. integers or booleans; putting them as table values causes the script to crash. Rather, use a `dref` (i.e. `0x80000000|(resid<<16)|offset`). The interpreter will be in single-direct mode (i.e. direct mode, but it will only look for one entity; a nonstring character such as 00 terminates a string) when it reaches the address pointed to by the `dref`. Null-terminated strings can thus be pointed to directly, but if you want to store an integer you need to wrap it in an array (e.g `90 01 00 00 00 03`, = [3]). This is in fact the reason why scalar class variables like the weight of an object are nonetheless wrapped in arrays. An empty string would be returned if a bare `00 00 00 03` e.g. were at the offset, because the first `00` would be interpreted as a null termination. Likewise a boolean e.g. `true`/`<50000001>` would be returned as the string `"P"` because of the same misinterpretation.
 
-One might think that the opcode `object_table_field x y` i.e. `61xxyy` would work for any table, but it seems to only work with tables that are the dispatch table of objects. Use `index` (`46`) instead to retrieve fields, and suck it up and use it twice to retrieve the integer from inside a wrapping array as described above.
+One might think that the opcode `class_variable x y` i.e. `61xxyy` would work for any table, but it seems to only work with tables that are the dispatch table of objects. Use `index` (`46`) instead to retrieve fields, and suck it up and use it twice to retrieve the integer from inside a wrapping array as described above.
 
 
  
