@@ -44,11 +44,11 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||63 cc||cast_to c||cast c||Cast an object to a type `c`.||
 ||64 cc||is_type c||type c||Checks type of an object.||
 ||65||unobserved_65||ub65||''Unobserved'', has been looked for fairly extensively||
-||66||unobserved_66||ub66||It is unclear if it is observed in 080E||
+||66||unobserved_66||ub66||Not found.||
 ||67||unobserved_67||ub67||Looked for not extensively.||
 ||68||unobserved_68||ub68||''Unobserved''||
 ||69||unobserved_69||ub69||''Unobserved''||
-||6A||unknown_6A||un6A||Undecyphered, seen in an expression in 0E87||
+||6A||unobserved_6A||ub6A||''Unobserved''||
 ||6B||unobserved_69||ub69||''Unobserved''||
 ||6C||unobserved_6C||ub6C||''Unobserved''||
 ||6D||unobserved_6D||ub6D||''Unobserved''||
@@ -88,7 +88,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||8F||unknown_8F||un8F||Seen in 1862, 1822, 1821 etc. May display a text prompt box.||
 ||90 cstring pp pp||conversation_prompt "foo,bar" (...)||prompt "foo,bar" (...)||
 ||91||unobserved_91||ub91||''Unobserved''||
-||92||unobserved_92||ub92||''Unobserved''||
+||92 xx ... 40||unknown_92 x (...)||un92 x (...)||Occurs in 1801 (saved by amulet) and 1CC3 (omen returns player to LKH) with x=0 and None as the only parameter.||
 ||93 ... 40||gui_close (...)||gclose||Close a window.||
 ||94||unobserved_94||ub94||''Unobserved''||
 ||95||unobserved_95||ub95||''Unobserved''||
