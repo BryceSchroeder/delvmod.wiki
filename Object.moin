@@ -13,6 +13,13 @@ This page describes the classes of objects encountered in the scripting system. 
 
 30xx contains default methods. Conjecturally, 10xx-30xx may be set aside for class code.
 
+== Item (10xx,11xx)==
+(Presumably 1000-13FF)
+
+||''Key''||''Field''||''Description''||
+||0024||Weight||Array containing a single integer, the weight in "grains"||
+
+
 === Room ===
 Are 1Cxx and 1Bxx really the same? There is a break in the resource IDs (1BD8, 1BD9, 1C2D, 1C2E...)
 Evidence suggesting they are - eggs seem to refer to them with a common mechanism, and eggs from the same place are in sequence, not separated into types.
