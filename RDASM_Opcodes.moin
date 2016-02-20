@@ -75,7 +75,7 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||82 vv ... 40||set_local v (...)||setl v (...)||Set a variable.||
 ||83 aa aa ... 40||write_word LABEL (...)||wrw LABEL (...)||Writes a word into the local code/object space (!!). (It will be reset when the game is reloaded.) ||
 ||84 L... 40 I... 40 R... 40||set_index (L...) (I...) (R...)||seti (L...) (I...) (R...)||Set an item of an array L at index I to new value R.||
-||85 rr rr ii ii ... 40 ||write_word_to_resource r i (....)||wrwr r i (...)||Writes a word(?) to resource r at index i. For classes at least this does not persist between saves.||
+||85 rr rr ii ii ... 40 ||write_word_to_resource r i (....)||wrwr r i (...)||Writes a word(?) to resource r at index i. For classes at least this does not persist between saves, but neither is it overwritten when reloading from a saved game...||
 ||86 ff L... 40 R... 40||set_field f (L...) (R...)||setf f (L...) (R...)||Set L.f = R.||
 ||87 gg ... 40||set_global g (...)||setg g (...)||Set a global variable.||
 ||88 aa aa||unconditional_branch a||branch a||Go to the local address `a` unconditionally.||
