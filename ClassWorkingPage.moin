@@ -1739,6 +1739,7 @@
 	large city, arch, metal door, windowed door, stone door, oak door, bed, bookshelf, desk, dresser, book, potion, passthrough, glowing crystal, unlit torch, ladder, trapdoor, secret door, secret passage, fountain, pool, wooden door, hole, ruins, key, crate, flatbread, stairs, scroll, grimoire, corpse, well, pail, pail of water, pail of milk, bellows, butter, paper, inkwell, sack, pouch, chest, coffer, lamp, candle, fishing pole, loom, thread, lute, panpipes, lyre, shovel, pitcher, bale of flax, rolling pin, bag of flour, flour, dough, dough, palette, tombstone, lever, sundial, mineshaft, cave, bell, sign, sign, poster, corpse, mushroom steak, urn, urn, urn, bell stand, candlestand, flatbread, distiller, distiller, LandKing Amulet, curtain, secret passage
 
 }}}
+{{{
 ------ 0x1100 ("black disk"):   685 bytes, 13 fields -------
  0x0027: 0x91000050  |  90 01 00 00 00 08 81 01 00 49 74 20 61 70 70 65 61 72
  0x001A: 0x9100009B  |  81 02 04 8D 31 62 04 42 00 B8 54 31 62 06 41 03 54 5C
@@ -2651,7 +2652,6 @@
 	  8:  5000FFFF
 	metal door, bones, corpse, cape, liquid, poison trap, blast trap, map
 
-{{{
     
 
 }}}
