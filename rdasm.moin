@@ -7,9 +7,9 @@ RDASM can operate in two modes, `object` and `direct`. In Direct mode, the outpu
 === Direct Mode ===
 In direct mode, code is output according to its order in the source file. There is no header. Direct mode is specified with the keyword `direct` before any coding source lines, though as direct mode is the default, its usage is optional. 
 
-=== Object Mode ===
-In object mode, the first two bytes of the output are the offset to a dispatch table containing an index of the object's fields, which is generated automatically from the contents of the source file.
-The assembled source is placed after the offset. Finally, the dispatch table is written out. Object mode is specified with the keyword `object` before any coding source lines. Object takes one parameter, optionally, which is the name of a class. 
+=== Class Mode ===
+In class mode, the first two bytes of the output are the offset to a dispatch table containing an index of the object's fields, which is generated automatically from the contents of the source file.
+The assembled source is placed after the offset. Finally, the dispatch table is written out. Class mode is specified with the keyword `class` before any coding source lines. It takes a single parameter, the name of a definition that will be used for associating method/field names with keys.
 
 
 == Top-Level Structures ==
@@ -59,9 +59,9 @@ function (arg1 arg2 argN) (
 }}}
 
 
-== Objects ==
+== Classes ==
 {{{
-object DObj  ; puts the assembler into object mode
+class DObj  ; puts the assembler into class mode
 .Look: function (self) (
   return (
     push_string "You see a hamster."
@@ -103,19 +103,20 @@ define gKarma 0x0C
 {{{
 "This is a null-terminated string (i.e. a CString)"
 'This is a sequence of characters with no termination.'
-{DEADBEEF} ; This is a sequence of binary data with no termination.
+{DEADBEEF} ; This is a sequence of binary data with no termination. 
+           ; There may be spaces or '.' between bytes, e.g. {DEAD.BEEF} or {DE AD BE EF}
 
 0 -3 +42   ; These are decimal integers
 0x2A       ; This is a hex integer
 0b00101010 ; This is a binary integer
 
-<5000FFFF>      ; This is a Delver word literal. The digits are hex. They can optionally have spaces.
-0x1337+0x32     ; Resource 0x1337, offset 0x32 - Assembles to <93370032>
+<5000FFFF>      ; This is a Delver word literal. The digits are hex. 
+0x1337:0x32     ; Resource 0x1337, offset 0x32 - Assembles to <93370032>
 0x1337[3]       ; Resource 0x1337, index 3 (only applicable to resources containing indexable items.)     
                 ; Assembles to <30031337>
 true false None ; These are atoms
-$0x0C           ; Assembles to <20 00 00 0C>
-&0x0C           ; Assembles to <10 00 00 0C>
+$0x0C           ; Assembles to <2000000C> (future)
+&0x0C           ; Assembles to <1000000C> (future)
 
 0x0006@0x40                 ; Assembles to <40400006>
 Characters.Hector@Character ; Assembles to <40400006>, if you include 'cythera'
