@@ -6,7 +6,8 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||Binary format||RDASM Name||Mnemonic||Short Description / notes||
 ||ii (0 <= i <= 2F)||local i||loc i||Push a local variable onto the evaluation stack.||
 ||3i||argument i||arg i||Push a function argument onto the evaluation stack.||
-||40||close||(implicit)||Close an evaluation stack.||
+||40||end||--||Close an evaluation stack.||
+||40 ff ff||then f||Close a stack with an address.||
 ||41 ii||load_byte ii||byte i||Push an immediate signed byte onto the evaluation stack.||
 ||42 ii ii||load_short iiii||short i||Push an immediate signed short onto the evaluation stack.||
 ||43 ww ww ww ww||load_word w||word w ||Push an immediate word onto the evaluation stack.||
