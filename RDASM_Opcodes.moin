@@ -99,9 +99,9 @@ The opcodes are here numerically ordered by the first byte, with missing entries
 ||99||unobserved_99||ub99||''Unobserved''||
 ||9A||unobserved_9A||ub9A||''Unobserved''||
 ||9B ww ... 40||gui w (...)||gui w (...)||GUI operation W||
-||9C||unobserved_9C||ub9C||''Unobserved'' 40searched||
+||9C rr rr ... 40 ... 40 ||call_index r (i...) (p...)||cidx p||Calls a resource r+i with parameters p.||
 ||9D mm ... 40||call_method m (...)||method m (...)||Call a method of the object at the bottom of the stack with the arguments on top||
-||9E pp pp ... 40||call_subroutine p (...)||sub p (...)||Call a subroutine in the same file.||
+||9E pp pp ... 40||call_subroutine p (...)||csub p (...)||Call a subroutine in the same file.||
 ||9F rr rr ... 40||call_resource r (...)||res r (...)||Call a function in a resource.||
 ||A0||unknown_A0||unA0||Seen in `10C1` 'bell' with a word and a byte parameter, or one word and three byte parameters||
 ||A1||unobserved_A1||ubA1||''Unobserved'', looked for 40searched||
