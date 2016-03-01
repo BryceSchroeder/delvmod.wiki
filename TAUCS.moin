@@ -1,0 +1,6 @@
+TAUCS stands for "The Annotated Unofficial Cythera Sources." These are a series of commented [[RDASM]] files obtained by disassembling the script code in [[Cythera Data]], intended for such purposes as bug fixing / maintenance, critical commentary, and resolving questions about the game mechanics.
+
+== List of Available Files == 
+
+||'''Resource'''||'''Description'''||'''Status'''||
+||1A28||Skills: Fetch||Complete||
