@@ -12,6 +12,7 @@ The return value of Iterator.Begin is the first item to be looped over, so GetNe
 === Kinds of Iterators ===
  * 0xA0 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
  * 0xA1 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
+ * 0xC7 is an iterator.
  * 0xC8 goes over an item e.g. dumping out contents of a hole when it is dug. Is type of the argument the only difference with C9?
  * 0xC9 seems to iterate through the contents of containers (the constructor taking the container as argument, e.g. a character to search the inventory)
  * 0xCA iterates through the members of the party. (e.g. when dining.)
