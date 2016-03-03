@@ -1,6 +1,6 @@
 Iterators in the scripting system are implemented as system calls that take a local variable passed by reference as the first parameter. (The syntax is `&Foo` in [[RDASM]]; the binary format is `0x10000000|(local_variable_number + 1)` ) 
 
-=== Iterator Methods ==
+=== Iterator Methods ===
 Rather than being separate system calls, each iterator takes an integer argument that tells it what "method" of the iterator is being invoked:
 ||'''Second Argument'''||'''Interpretation'''||'''Arguments'''||
 ||0||Iterator.Begin||Loop variable reference, method ID, other parameters depending on iterator type.||
@@ -9,7 +9,7 @@ Rather than being separate system calls, each iterator takes an integer argument
 
 The return value of Iterator.Begin is the first item to be looped over, so GetNextItem should be at the end of the loop. GetNextItem puts the next item into the local variable directly, and does not require an assignment. 
 
-== Kinds of Iterators ==
+=== Kinds of Iterators ===
  * 0xA0 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
  * 0xA1 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
  * 0xC8 goes over an item e.g. dumping out contents of a hole when it is dug. Is type of the argument the only difference with C9?
