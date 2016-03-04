@@ -86,7 +86,7 @@ Iterates through the current party members. The meaning of the third constructor
 === LocationIterator (0xCB) ===
 Iterates through all props at a given X,Y location.
 
-=== LocationIterator (0xCC) ===
+=== EquipmentIterator (0xCC) ===
 Iterates through all equipped items of a character.
 
 
