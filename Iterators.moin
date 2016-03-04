@@ -9,9 +9,48 @@ Rather than being separate system calls, each iterator takes an integer argument
 
 The return value of Iterator.Begin is the first item to be looped over, so GetNextItem should be at the end of the loop. GetNextItem puts the next item into the local variable directly, and does not require an assignment. 
 
+=== RangeIterator (0xA0) ===
+{{{
+    loopvar MyLoop ; necessary to allocate extra space for the iterator.
+    setl MyLoop
+      sys System.RangeIterator
+        word &MyLoop
+        byte Iterator.Begin  
+        byte 0      ; Initial value
+        short 300   ; One more than the highest value the loop will reach.
+                    ; i.e. 0 <= MyLoop < 300
+      end
+    end
+}}}
+
+=== ArrayIterator (0xA1) ===
+Iterates over the items in an array. 
+{{{
+    loopvar MyLoop
+    setl MyLoop
+      sys System.ArrayIterator
+        word &MyLoop
+        byte Iterator.Begin
+        loc MyArray
+      end
+    end
+}}}
+
+=== PropListIterator (0xC7) ===
+Iterates over all the entities in the proplist, which will include both the global / characters proplist, every prop in the zone, and everything in inventories.
+
+{{{
+    loopvar MyLoop
+    setl MyLoop
+      sys 0xC7
+        word &MyLoop
+        byte Iterator.Begin
+        loc MyArray
+      end
+    end
+}}}
+
 === Kinds of Iterators ===
- * 0xA0 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
- * 0xA1 seems to be an integer iterator, by default starting at zero, but with at least two parameters possible (start and end?)
  * 0xC7 is an iterator.
  * 0xC8 goes over an item e.g. dumping out contents of a hole when it is dug. Is type of the argument the only difference with C9?
  * 0xC9 seems to iterate through the contents of containers (the constructor taking the container as argument, e.g. a character to search the inventory)
