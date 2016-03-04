@@ -50,12 +50,48 @@ Iterates over all the entities in the proplist, which will include both the glob
     end
 }}}
 
-=== Kinds of Iterators ===
- * 0xC7 is an iterator.
- * 0xC8 goes over an item e.g. dumping out contents of a hole when it is dug. Is type of the argument the only difference with C9?
- * 0xC9 seems to iterate through the contents of containers (the constructor taking the container as argument, e.g. a character to search the inventory)
- * 0xCA iterates through the members of the party. (e.g. when dining.)
- * 0xCB appears to search the local area (Charax loading this distiller, 184F) or something along those lines
- * 0xCC also an iterator
- * 0xCE iterates through enemies of the character argument of its constructor
- * 0xD1 searches the local area (1AF3, detect)
+=== ContainerIterator (0xC8) ===
+Iterates over items in a container (e.g. a crate). It can be applied to a character, in which case it will iterate over all his or her items and inventory, as well as skills / spells, which will be interpreted nonsensically as items.
+
+{{{
+loopvar MyLoop
+    setl MyLoop
+      sys ContainerIterator
+        word &MyLoop
+        byte Iterator.Begin
+        loc MyContainer
+      end
+    end
+}}} 
+
+=== RecursiveContainerIterator (0xC9) ===
+As a ContainerIterator, but it descends recursively through the contents of containers within the container.
+
+
+=== PartyIterator (0xCA) ===
+Iterates through the current party members. The meaning of the third constructor argument is unclear. It's `true` in the whole corpus except for `1827` , `0EA9`, and `0EA2`.
+
+{{{
+    loopvar MyLoop
+    setl MyLoop
+      sys PartyIterator
+        word &MyLoop
+        byte Iterator.Begin
+        word false ; ??
+      end
+    end
+}}}
+
+
+=== LocationIterator (0xCB) ===
+Iterates through all props at a given X,Y location.
+
+=== LocationIterator (0xCC) ===
+Iterates through all equipped items of a character.
+
+
+=== EnemyIterator (0xCE) ===
+Iterates through all enemies a character. Seems to work for all party members, but not for monsters. 
+
+=== NearbyIterator (0xD1) ===
+Iterates through all nearby props around a given X,Y location, within a specified distance. The distance is in terms of squares, but it is apparently properly computed, so e.g. a diagonal square is ~1.4 units away, not 1.
