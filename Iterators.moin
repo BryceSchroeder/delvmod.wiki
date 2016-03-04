@@ -93,5 +93,8 @@ Iterates through all equipped items of a character.
 === EnemyIterator (0xCE) ===
 Iterates through all enemies a character. Seems to work for all party members, but not for monsters. 
 
+=== EffectIterator (0xCF) ===
+Iterates through all characters (and only characters) caught in a recent ShootEffect. 
+
 === NearbyIterator (0xD1) ===
 Iterates through all nearby props around a given X,Y location, within a specified distance. The distance is in terms of squares, but it is apparently properly computed, so e.g. a diagonal square is ~1.4 units away, not 1.
