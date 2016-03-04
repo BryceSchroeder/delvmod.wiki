@@ -39,16 +39,6 @@ Iterates over the items in an array.
 === PropListIterator (0xC7) ===
 Iterates over all the entities in the proplist, which will include both the global / characters proplist, every prop in the zone, and everything in inventories.
 
-{{{
-    loopvar MyLoop
-    setl MyLoop
-      sys 0xC7
-        word &MyLoop
-        byte Iterator.Begin
-        loc MyArray
-      end
-    end
-}}}
 
 === ContainerIterator (0xC8) ===
 Iterates over items in a container (e.g. a crate). It can be applied to a character, in which case it will iterate over all his or her items and inventory, as well as skills / spells, which will be interpreted nonsensically as items.
