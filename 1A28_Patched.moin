@@ -119,6 +119,7 @@ function UseOn(Self, Target) (
         word ColorOfMagic 
     end 
 
+
     ; Play the sound effect. Takes the caster position so that it can
     ; properly do stereo sound. Self is the spell instance itself in this
     ; class, so we have to retrieve the caster from a global variable that
@@ -133,6 +134,19 @@ function UseOn(Self, Target) (
         global Globals.CurrentCharacter
         get_field DObj.y
     end 
+
+    ; Check for an object already in the inventory or container.
+    if
+        arg Target
+        get_field DObj.flags
+        byte 0x10
+        eq
+        arg Target
+        get_field DObj.flags
+        byte 0x08
+        bitwise_and
+        or
+    then AlreadyInInventory
 
     ; If the object flags are not equal to 0 or 1, fail because of the
     ; object's ostensible size/weight.
@@ -150,20 +164,38 @@ function UseOn(Self, Target) (
         or 
     then TooLargeAndHeavy
 
-    ; I added this to prevent it from allowing un-pick-upable objects
-    ; to be fetched, which the original inexplicably did not prevent.
+
+    ; We here exclude non-weighable objects.
     if_not
         arg Target
         has_field 0x24
     then TooSticky
 
-    ; At this point we have, dubiously as it turns out, decided that the 
-    ; object is in fact fetchable. In reality, we are still including many
-    ; objects that cannot appear in the inventory, e.g. doors...
+
+    ; At this point we have decided that the object is in fact fetchable.
+    ; We have to see if it will in fact fit, though, in the player's 
+    ; inventory.
+    if_not
+        sys GetWeight
+            arg Target
+            field DObj.aspect_and_proptype
+            arg Target
+            field DObj.unkn09
+        end
+        sys WeightCapacity
+            global Globals.CurrentCharacter
+        end
+        le
+    then InventoryFull
+    
+
+
+    ; In this branch, we have found that the object will fit in the
+    ; player's inventory.
     set_field DObj.flags
         arg Target
     end 
-        byte 0x10 ; This flag was wrong.
+        byte 0x10
     end 
 
     set_field DObj.x
@@ -175,15 +207,19 @@ function UseOn(Self, Target) (
     set_field DObj.y
         arg Target
     end 
-        byte 1   ; Not sure if this is strictly necessary, but it should
-    end          ; set the location to be the hero[ine]'s inventory just
-                 ; in case.
+        byte 1
+    end 
 
     set_field DObj.container
         arg Target
     end 
         global Globals.CurrentCharacter
     end 
+
+    ; Tell the object it was picked up
+    method Object.PutInside
+        arg Target
+    end
 
     ; We removed something from the window, so we need to tell
     ; the world view to redraw itself (without the object, in this
@@ -193,14 +229,47 @@ function UseOn(Self, Target) (
         byte 1 
     end 
 
-    branch TheEnd
+    branch Success
+
+    
+    ; In this branch the spell is successful but the player's inventory is
+    ; too full, so the item lands at their feet instead.
+    InventoryFull:
+    'The item falls to your feet.\n'
+    set_field DObj.x
+        arg Target
+    end 
+        global Globals.CurrentCharacter
+        get_field DObj.x
+    end 
+
+    set_field DObj.y
+        arg Target
+    end 
+        global Globals.CurrentCharacter
+        get_field DObj.y
+    end 
+    
+    branch Success
+
 
     TooLargeAndHeavy:
     'It is too large and heavy.\n'
     branch TheEnd
 
     TooSticky:
-    'It is too well affixed.\n'
+    'It doesn\'t seem possible to retrieve that.\n'
+    branch TheEnd
+
+    AlreadyInInventory:
+    'It won\'t come free.\n'
+    branch TheEnd
+
+
+    Success:
+    sys RefreshView 
+        byte 1 
+    end 
 
     TheEnd:
     return 
