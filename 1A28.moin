@@ -5,7 +5,6 @@ This is the canonical disassembly of resource `1A28`, The skill/spell ''Fetch'',
 ; Commentator: Bryce Schroeder <bryce.schroeder@gmail.com>
 ; Produced as part of the delv project. 
 ; http://www.ferazelhosting.net/wiki/Cythera
-; File version 2
 
 include Delver.Model
 include Delver.Main
@@ -31,10 +30,9 @@ function Look(Self) (
     end 
 )
 
-; This stores the Level and Prerequisite for skills.
-array AskedAbout( 6     ; Fetch is in spell level 6
-                  none  ; Fetch has no prerequisite.
-)
+; This stores the Level and Prerequisite for skills. Fetch has no
+; prerequisite.
+array AskedAbout( 6 none )
 
 ; Print out a more detailed description of the spell.
 function Examine(Self) (
@@ -143,17 +141,13 @@ function UseOn(Self, Target) (
 
     ; At this point we have, dubiously as it turns out, decided that the 
     ; object is in fact fetchable. In reality, we are still including many
-    ; objects that cannot be picked up or correctly appear in the inventory, 
-    ; e.g. doors and towns...
+    ; objects that cannot appear in the inventory, e.g. doors...
     set_field DObj.flags
         arg Target
     end 
-        byte 9 ; This is wrong.
+        byte PropFlags.InInventory
     end 
 
-    ; Tell the scripts of the fetched object that it is inside the caster.
-    ; Note that this does _not_ put it inside the caster on the prop list,
-    ; hence why it does not appear there.
     set_field DObj.container
         arg Target
     end 
@@ -184,4 +178,5 @@ class_field 0x000B none
 class_field 0x0695 none
 
 class_field 0x0696 none
+
 }}}
