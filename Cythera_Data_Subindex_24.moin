@@ -1,4 +1,5 @@
-Encrypted binary data of unknown significance.
+Monster classes. The __init__ method is called with (self, prop), self being identified as 'something (48/16)' and 'goat' for prop, as an example.
+Field001D is called when the monster dies. It is not called if the character has a field001D, only if the monster class has it.
 
 {{{
  ---- SUBINDEX 24 ---- 
