@@ -1,6 +1,6 @@
 F008 Stores monster stats. Like the other F0xx resources, it probably stores data for the world model.
 
-There are 128 16-byte records. 
+There are 128 16-byte records.
 
 Because of confusion relating to the stat list below, it is uncertain which of the main stats is which.
 
@@ -17,17 +17,20 @@ Because of confusion relating to the stat list below, it is uncertain which of t
 ||corpse_type||uint16||aspect-prop of the corpse to leave.||
 
 {{{
-Bird (8E50, second entry - only 4 frames) F008 entry 21
+Bird (8E50, second entry - only 4 frames) F008 entry 
 01 1C 04 00 01 03 00 00 00 00 50 02 00 59 00 00
 
-Goat (8E51, top half) entry 22
+Goat (8E51, top half) 16
 04 0F 05 01 03 06 00 00 10 00 40 00 00 5A 08 5A
 
-LandCrab (8E51, lower half) entry 23
+LandCrab (8E51, lower half) entry 
 0C 0E 07 0A 08 0F 03 00 00 00 40 11 00 5B 04 D2
 
-RatLizard (8E52, upper half) entry 24
+RatLizard (8E52, upper half) entry 
 05 0D 04 00 06 09 03 00 00 08 40 40 00 5C 00 00
+
+Ghoul - 28 ("undead")
+13 0D 08 02 0C 1E 01 00 00 00 80 00 01 20 0D 1A
 }}}
 
 
@@ -421,4 +424,14 @@ Health: 100 Damage: 1 Armor: 0
 Special: Can Fly
 Immortal
 
+}}}
+
+
+{{{
+Slime.
+06 06 01 00 04 0F 03 00 40 08 22 10 00 73 00 00
+
+Index position 1A (0x10 * 0x1A)
+Script with the "smells bad" comment: 191A
+Prop/item: 0x073
 }}}
