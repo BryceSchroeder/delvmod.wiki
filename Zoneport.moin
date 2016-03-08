@@ -1,3 +1,8 @@
+Zoneports are indices into the table in 0xF00C. Each table entry is four bytes:
+||'''Field'''||'''Type'''||
+||Map ID||uint8||
+||Position||xy24||
+
 Selax's list of zoneports
 
 {{{
