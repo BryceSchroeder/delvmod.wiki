@@ -1,4 +1,19 @@
 Working notes.
+{{{
+Aspect seems to be the egg type.
+Flags, aspect, PT, D3
+kosha.
+0x42 8 0x142 0x0204 - room script 1C42
+0x42 8 0x13A 0x0205 - room script 1C3A (room scripts start at 1B00)
+overworld.
+0x42 0 0x000 0x1414 - egg with titans in it
+0x42 0 0x003 0x0146 - egg with polyp in it
+omen's test
+0x42 1 0x09E  0x0000 - teleporter egg
+0x42 1 0x09B  0x0000 
+}}}
+
+-----
 
 Egg in odemia 566, 
 
