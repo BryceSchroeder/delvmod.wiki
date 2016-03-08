@@ -10,3 +10,5 @@ Each schedule entry, of which there are a variable number per the preceding data
 ||Script tie-in?||`uint16`||
 ||Level||`uint8`||
 ||Position||`xy24`||
+
+Multiple entries for the same time probably represent random choices.
