@@ -1,0 +1,17 @@
+Stuff gandreas has said.
+
+{{{
+Top that off with the fact that my time is spent doing that as well as tech support to everybody (and the scripting system isn't simple - how well do you know how to do object-oriented programming (using a combination of generic functions with a limited mix-in architecture) in a multi-threaded environment?) I'm not busy making the game better.
+}}}
+
+{{{
+Tue Nov 5 13:50:23 1996
+    Besides voting, got "conditional schedules" working - this allows me to have someone say "Meet me at the graveyard at midnight" and then, and only then, will that person be at the graveyard at midnight. Basically, entire populations can behave differently based on external state. I'm also amazed at the number of people reading this, since not even altavista knows about it... 
+}}}
+In Odemia.
+
+
+{{{
+Wed Dec 18 14:48:04 1996
+    Found another nasty bug in the scripting compiler - if a "for" loop was used twice in the same file but in different routines with different number of local variables, it would overwrite one of those variable or hose the loop. I can now throw attack something from a distance and it correctly knows to throw my spear at it... 
+}}}
