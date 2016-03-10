@@ -11,6 +11,9 @@ The Delver engine provided a fairly rich world model, and was designed to be the
 == Concepts ==
 
 There are a number of different areas in the engine, but the two major ones are the renderer and the object system. There is also a scheduler, and a planning system, as well as a file & memory system (which won't be discussed).
+
+''B:'' The file system is [[Delver Archive|well-understood.]]
+
 == Renderer ==
 
 The most visible thing, of course, is the renderer. It is the thing responsible for drawing what you see in the map view. There are two basic components that works with - "ground tiles", and props - both of which are composed of 32x32 pixel tiles. Ground tiles form the grid that the world lives on. Props are everything else - from doors to food to monsters.
