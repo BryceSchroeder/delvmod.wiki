@@ -2,7 +2,12 @@
 
 == Introduction ==
 
-The Delver engine provided a fairly rich world model, and was designed to be the last "tile based" RPG that I'd ever want to write. In many ways, it was modelled after Ultima 6, both in terms of its capabilities (though it exceeded those) as well as the the "look and feel" of the world it could produce. The engine also had performance contraints (it needed to run on 68K machines, and run in about 10-12 meg of memory)
+The Delver engine provided a fairly rich world model, and was designed to be the last "tile based" RPG that I'd ever want to write. In many ways, it was modelled after Ultima 6, both in terms of its capabilities (though it exceeded those) as well as the the "look and feel" of the world it could produce. The engine also had performance constraints (it needed to run on 68K machines, and run in about 10-12 meg of memory)
+
+''B:'' The visual resemblance between the 1990 game ''Ultima VI'' and Cythera is strikingly obvious, including details such as the florid red dirt and choice in graphical perspective. The resemblance to the tile-based ''Ultima'' games runs deeper than the appearance - many capabilities of the Delver engine are clearly designed to support an ''Ultima''-like RPG, and Cythera is designed to showcase these capabilities. (The town of Odemia particularly stands out as a sort of Delver-Engine "sampler," illustrating the engine's capabilities with NPC schedules and interactivity.)
+
+''B:'' Glenn started writing Cythera in September of 1995. (It was not picked up by Ambrosia until later in its development.) At the time, Apple's computer line was already dominated by PowerPCs, although a substantial installed base of 680x0 based Macs existed. The decision to target these computers would clearly prove problematical for the development of Delver, and, by extension, Cythera - directly in terms of the time spent preparing a 68k version, and indirectly in terms of the optimization choices the decision engendered. 
+
 == Concepts ==
 
 There are a number of different areas in the engine, but the two major ones are the renderer and the object system. There is also a scheduler, and a planning system, as well as a file & memory system (which won't be discussed).
@@ -108,7 +113,7 @@ As a result, there was then the concept of a task list. A good example would be 
 These tasks were actually handled in the scripting system, and there was a list of pending tasks to be performed (with a special signal that would be handled in the scripting system when it happened). This would allow somebody to "flag down" a waitress and order food. That food order would result in several tasks being queued up - first coming over and taking that order, then going to the kitchen to get the food, and then returning with it and giving it to the player. Afterwards, they would return to their (semi-random) series of tasks.
 
 Schedules added a lot of depth and interest to the game - making it feel like the NPCs had a life of their own. When the task list was added on top of that, they actually felt like they did something with that life instead of just sit around or wander aimlessly.
-Conculsions
+== Conculsions ==
 
 There was a lot of power and flexibility that eventually ended up in the Delver engine, due to the ubiquitous use of the scripting system to handle behavior of both the in-game items, as well as the UI. The rendering system was capable, but in the end would suffer due to the large granularity of the underlying grid system (which was a side effect of the original design of a "tile based game"). Also, the flat, 2D nature of the world limiting as well (though that did allow for a simple "layer" system for objects that mostly worked well).
 
