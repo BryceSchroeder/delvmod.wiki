@@ -81,4 +81,11 @@ Plaintext asw:
 
 len:11011/27
 (terminating - running into CVCT - 20 bytes long)
+
+
+InputSprocket CH - first FVCT
+compresse dlength? 7714
+offset 0x0000002C
+no inteligible strings seen even early - so not lzw...
+
 }}}
