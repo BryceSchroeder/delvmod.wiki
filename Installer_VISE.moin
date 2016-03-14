@@ -1,0 +1,68 @@
+Installer VISE was used to package Cythera into a self-extracting installer. 
+{{{
+Data fork:
++0x00, magic number 'SVCT'
++0x28, address of table of entries, 0x0067D500 in case of cythera installer
+
+Entry format:
+4 Character signature
+    Seen: 'PACK' (a combination of files constituting an install item?), 
+          'FVCT' (a file),   
+          'DVCT' (a directory)
+           
+
+'FVCT' entry:
+'FVCT' signature
+uint32 = 0
+uint32 = 8 # flags?
+uint32 = 1
+uint32[6] = 0
+uint32 = 1
+char[4] = mac file type code
+char[4] = mac creator code
+
+01 00 
+00 44 01 31 
+00 00 
+B2 A0 34 89 
+B2 A0 34 89 
+00 00 00 20 <-- could be compressed length (or maybe coincidence)
+00 00 00 17 
+00 00 00 00 
+00 00 00 00 
+48 EE 7A 92 
+00 00 00 0C 
+00 00 B3 F6 
+00 02 00 01 
+
+00 67 D4 E0 <-- offset?
+00 00 00 
+
+00 00 00 00 
+
+00 03 22 00 
+
+00 00 02 00 
+
+00 00 00 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8E A0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 43 79 74 68 65 72 61 20 57 65 62 20 53 69 74 65 20 28 4E 53 29
+
+
+
+
+If that's its offset, here is the data there:
+C7        BA        C7        AA        C2        08        EA        6D        D8        EA        9F        A9        20       
+1100.0111 1011.1010 1100.0111 1010.1010 1100.0010 0000.1000 1110.1010 0110.1101 1101.1000 1110.1010 1001.1111 1010.1001 0010.0000
+9F        20        20        B2        9B        1F        E0        E0        42        9B        5E        76        BF 
+1001.1111 0010.0000 0010.0000 1011.0010 1001.1011 0001.1111 1110.0000 1110.0000 0100.0010 1001.1011 0101.1110 0111.0110 1011.1111
+9F        30        44        B0        C7        C7
+1001.1111 0011.0000 0100.0100 1011.0000 1100.0111 1100.1111
+
+Plaintext:
+68        74        74        70        3A        2F        2F        77        77        77        2E        41        6D
+0110.1000 0111.0100 0111.0100 0111.0000 0011.1010 0010.1111 0010.1111 0111.0111 0111.0111 0111.0111 0010.1110 0100.0001 0110.1101
+62        72        6F        73        69        61        53        57        2E        63        6F        6D        2F  
+0110.0010 0111.0010 0110.1111 0111.0011 0110.1001 0110.0001 0101.0011 0101.0111 0010.1110 0110.0011 0110.1111 0110.1101 0010.1111
+0D
+0000.1101
+
+(terminating - running into CVCT - 20 bytes long)
