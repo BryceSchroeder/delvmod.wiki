@@ -6,5 +6,7 @@ TAUCS stands for "The Annotated Unofficial Cythera Sources." These are a series 
 ||[[0201]]||Data: Character Names||Complete||
 ||[[1091]]||Item Classes: Fishing Pole||Complete||
 ||[[1175]]||Item Classes: Strange Device||Compiles||
+||[[184E]]||Character Classes: Pheres||Compiles||
+||[[1852]]||Character Classes: Palaestra||Compiles||
 ||[[1853]]||Character Classes: Tros||Compiles||
 ||[[1A28]]||Skill Classes: Fetch||Complete||
