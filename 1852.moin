@@ -1,7 +1,10 @@
 The character Palaestra, whose scripting code is here because DDASM can't correctly decompile it.
 
 {{{
-// DDASM 0.2.3
+; Character Objects: Palaestra (0x1852)
+; The Annotated Unofficial Cythera Sources (TAUCS 1.0.4)
+; Commentator: Bryce Schroeder <bryce.schroeder@gmail.com>
+; Produced as part of the delv project. 
 include Delver.Model
 include Delver.Main
 include Cythera
