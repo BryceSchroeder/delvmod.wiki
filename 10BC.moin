@@ -1,4 +1,4 @@
-This is the item class for the sundial, notable for showing how to get the time to the nearest minute.
+This is the item class for the sundial.
 
 {{{
 ; Item Objects: Sundial (0x10BC)
