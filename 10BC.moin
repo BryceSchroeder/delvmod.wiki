@@ -15,6 +15,9 @@ resource 0x10BC
 field_order (0x04EB, 0x0008, 0x0009, 0x04EB, 0x04EB, 0x04EB, 0x0029)
 class Object
 
+; This array has the aspect of the sundial indexed by the 24-hour-time hour.
+; It isn't known if the very presence of this array is sufficient to make an
+; object behave in this way, or if it also needs some flag set on the tiles.
 array AspectByHour(0, 0, 0, 0, 0, 0,
                    1, 1, 2, 2, 3, 4, 
                    5, 6, 7, 7, 8, 8, 
