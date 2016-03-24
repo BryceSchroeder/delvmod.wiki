@@ -5,7 +5,7 @@ List of globals, as used e.g. by the ''global XX' opcode, and global-setting com
 ||0x01|| -- ||prints "morning" (probably time of day)||
 ||0x02|| -- || Player character (name?) ||||
 ||0x03|| -- || prints "???"||
-||0x04|| -- || printed "38572" (keeps adding 11 each movement) - time of day?||0E47||
+||0x04|| Minute = (global4 & 0xFFF) / 68 || printed "38572" (keeps adding 11 each movement) - time of day?||0E47||
 ||0x05||-- ||The player character (as a Character?). Seems to be used without casting e.g. with GetSkill ||Unknown||
 ||0x06|| number of persons in party, counting the PC; used for e.g. meal costs || print "5"||
 ||0x07|| -- seems to be the same as 0x06, but used in different resources. || prints "5" ||
