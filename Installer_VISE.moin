@@ -136,6 +136,82 @@ B2 A0 34 89 often the same number twice, but not always. B23235BD occurs in disp
 
 }}}
 
+
+
+Oh look, the manual has a struct (different version of installer vise though)
+IVISE8.4UsersGuide.pdf
+
+{{{
+struct ArcFileType {
+Str32 af_Name; // File Name
+Str32 af_Internal1; // Internal Use Only
+unsigned long af_CreateDate; // Modificaton Date of File
+unsigned long af_ModDate; // Modificaton Date of File
+long af_DirID; // Directory ID
+long af_Internal2; // Internal Use Only
+long af_Internal3; // Internal Use Only
+short af_Internal4; // Internal Use Only
+short af_vRefNum; // Volume Reference Number
+long af_CompDataFork; // Size of compressed data fork
+long af_CompResFork; // Size of compressed resource fork
+long af_unCompDataFork; // Size of uncompressed data fork
+long af_unCompResFork; // Size of un compressed resource fork
+long af_SegNumber; // Segment Number file is in
+long af_Internal5; // Internal Use Only
+long af_Internal6; // Internal Use Only
+long af_Internal7; // Internal Use Only
+unsigned long af_CRC; // Checksum
+FInfo af_FInfo; // FileInfo
+long af_Flags; // special location flags and replace flags
+long af_ExtractFlags[2]; // gestalt calls bit flags (Gestalts to
+call before installing this file)
+long af_Internal8; // Internal Use Only
+Handle af_ActionName; // Handle to name Action Item name
+unsigned long af_CodePreActionFlags; // external code to call doing the
+action of an Action Item - after the search
+unsigned long af_CodeBeforeFlags; // external code to call before installing
+flags
+unsigned long af_CodeAfterFlags; // external code to call after installing
+flags
+short af_FatBinaryFlags; // when to install fat binary (see FAT
+BINARY FLAGS above)
+unsigned short af_UniqueID; // a unique number used by the installer
+unsigned short af_MergeIntoID; // UniqueID of file to merge into
+unsigned short af_InstallIfID; // Install this file if Install Action
+item/fails succeeds
+unsigned long af_Version; // 4 bytes 1st part, 2nd & 3rd parts, development
+stage, prerelease version
+unsigned char af_InstallWhen; // Install if Succeeds or Fails
+unsigned char af_Directory; // File is a directory (if nonZero)
+unsigned char af_Internal9; // Internal Use Only
+unsigned char af_Internal10; // Internal Use Only
+unsigned char af_InstallDisk; // disk the uncomp. file is supposed to be
+on 0 = compressed
+unsigned char af_Locked; // file - locked - from ioFlAttrib
+unsigned long af_LanguageBits[2]; // PopMenu Value for "Language" Country
+Code (1...37)
+unsigned long af_RegionBits[2]; // PopMenu Value for "Region" Country Code
+(1...62)
+unsigned char af_Internal11; // Internal Use Only
+long af_PackageFlags[kMaxPackFlags]; // package flags
+long af_DirectiveFlags[kNumDirectiveLongs]; // Build directive
+flags
+unsigned long af_PathID; // Which folder is it in
+unsigned char af_FileGroup; // File Group for Web Installer purposes
+long af_LongNameIndex; // Internal Use Only
+unsigned char af_InstallToDomain; // FindFolder() Domain constant used for
+OSX
+long af_UnixPrivBits; // Internal UNIX flags; rwx rwx rwx &
+symbolic link
+long af_UnixUserBits; // Internal UNIX flags; set user to
+wheel, root, etc.
+};
+typedef struct ArcFileType ArcFileType;
+typedef ArcFileType *ArcFilePtr;
+}}}
+
+--- data ---
+
 Cythera web site IE
 {{{
 Compressed
