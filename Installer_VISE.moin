@@ -210,6 +210,8 @@ typedef struct ArcFileType ArcFileType;
 typedef ArcFileType *ArcFilePtr;
 }}}
 
+That struct isn't directly applicable (the name format for example is different) to the binary data on disk, and clearly the field order is different. But the fields are probably basically the same. It identifies a checksum as CRC, as an unsigned long.   It is known that mutating the installer causes per-file checksums to fail (with no incorrect expanded output being produced to disk - will have to pull it out of memory presumably to do mutation experiments). Or can the checksum be disabled? They would probably want that feature for testing. 
+
 --- data ---
 
 Cythera web site IE
@@ -247,4 +249,53 @@ C7 BA C7 61 C2 C1 64 35 EA DA 5E E0 E0 DA 93 EA 76 6D EA 5E C9 BF 33 EA 3E B0 3B
 
 Plaintext
 5B 49 6E 74 65 72 6E 65 74 53 68 6F 72 74 63 75 74 5D 0D 0A 55 52 4C 3D 68 74 74 70 3A 2F 2F 77 77 77 2E 61 6D 62 72 6F 73 69 61 73 77 2E 63 6F 6D 2F 0D 0A
+}}}
+
+
+
+Decoding based on the struct in the manual
+{{{
+
+Having another go. Netscape http://www.delver.com/\r
+{{{
+46 56 43 54  FVCT signature
+00 00 00 00 
+00 00 00 08 
+00 00 00 01 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00
+00 00 sometimes not 0, unknown 
+00 01 often 1. unknown 
+55 52 4C 20 mac type code 
+4D 4F 53 53 mac creator code
+01 00 seen 0500 as well 
+00 44 01 31    seen -1 as well
+00 00 
+B2 A0 34 89 high entropy block. 
+B2 A0 34 89 often the same number twice, but not always. B23235BD occurs in disparate contexts 
+
+00 00 00 20 compressed length?
+00 00 00 17 uncompressed length of data fork alone(definitely)
+
+00 00 00 00 likely resource fork compressed length
+00 00 00 00 definitely uncompressed length of resource fork alone
+
+48 EE 7A 92 high entropy block - this is a crc-32, same as python's binascii.crc32, of uncompressed data fork (+res fork? needs to be checked)
+
+00 00 00 0C value 2 also seen
+
+00 00 B3 F6 valuex b3f5, b3f6, b3f4 and b3f3 occur sequentially in four files, but 0xb3fb precedes them
+
+
+00 02 00 01 
+00 67 D4 E0 data fork offset in file (verified with sequential files - matches lengths)
+
+00 00 00 00 not apparently the resource fork offset, oddly enough - probably it just follows the data fork immediately? should check with sequential resforkiferous files.
+00 00 00 00 
+
+03 22 00 00 00 02 00 00 00 00 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8E A0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 43 79 74 68 65 72 61 20 57 65 62 20 53 69 74 65 20 28 4E 53 29
 }}}
