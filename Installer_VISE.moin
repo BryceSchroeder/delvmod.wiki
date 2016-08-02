@@ -89,3 +89,49 @@ offset 0x0000002C
 no inteligible strings seen even early - so not lzw...
 
 }}}
+
+
+Having another go.
+{{{
+46 56 43 54  FVCT signature
+00 00 00 00 
+00 00 00 08 
+00 00 00 01 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00
+00 00 sometimes not 0, unknown 
+00 01 often 1. unknown 
+55 52 4C 20 mac type code 
+4D 4F 53 53 mac creator code
+01 00 seen 0500 as well 
+00 44 01 31    seen -1 as well
+00 00 
+B2 A0 34 89 high entropy block. 
+B2 A0 34 89 often the same number twice, but not always. B23235BD occurs in disparate contexts 
+
+00 00 00 20 compressed length?
+00 00 00 17 uncompressed length of data fork alone(definitely)
+
+00 00 00 00 likely resource fork compressed length
+00 00 00 00 definitely uncompressed length of resource fork alone
+
+48 EE 7A 92 high entropy block
+
+00 00 00 0C value 2 also seen
+
+00 00 B3 F6 valuex b3f5, b3f6, b3f4 and b3f3 occur sequentially in four files, but 0xb3fb precedes them
+
+
+00 02 00 01 
+00 67 D4 E0 data fork offset in file (verified with sequential files - matches lengths)
+
+00 00 00 00 not apparently the resource fork offset, oddly enough - probably it just follows the data fork immediately? should check with sequential resforkiferous files.
+00 00 00 00 
+
+03 22 00 00 00 02 00 00 00 00 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8E A0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 43 79 74 68 65 72 61 20 57 65 62 20 53 69 74 65 20 28 4E 53 29
+
+}}}
