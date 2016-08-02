@@ -2,7 +2,7 @@ Installer VISE was used to package Cythera into a self-extracting installer.
 {{{
 Data fork:
 +0x00, magic number 'SVCT'
-+0x28, address of table of entries, 0x0067D500 in case of cythera installer
++0x24-0x28, address of table of entries, 0x0067D500 in case of cythera installer
 
 Entry format:
 4 Character signature
