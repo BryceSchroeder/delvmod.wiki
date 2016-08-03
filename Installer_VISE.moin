@@ -1,4 +1,57 @@
 Installer VISE was used to package Cythera into a self-extracting installer. 
+
+
+{{{
+Pairs of bytes are swapped in the archive and encoded with a substitution cipher of some sort. At least all the URLs seem to use the same cypher. It is not clear yet if any other files do.
+cy pt asc
+30 6D m
+33 5D ]
+35 5B [
+3B 52 R *
+3E 0A \n *
+42 76 v ?
+44 3D = *
+4F 57 W
+5E 72 r
+64 49 I
+6D 68 h +
+76 6F o
+7F 41 A
+8B 4C L *
+93 53 S
+9B 2E . ?
+9C 69 i
+9F 2F /
+A9 3A :
+B0 0D \r *
+B2 64 d
+BC 62 b
+BF 63 c
+C9 75 u
+D8 70 p 
+DA 6E n
+E0 65 e
+E9 55 U *
+EA 74 t +
+F6 61 a
+
+}}}
+BA C7 4D C7 79 C2 6D EA EA D8 A9 9F 9F 20 20 20 9B 7F 30 BC 5E 76 07 
+?  ?  ?  ?  ?  ?  h  t  t  p  :  /  /  w  w  w  .  A  m  b  r  o  s
+9C F6 93 4F 9B BF 76 30 9F B0 D8 C7 C7
+i  a  S  W  .  c  o  m  /  \r p  ?  ?
+
+
+
+
+BA C7  B6 C7  A7 C2  35 64  DA EA  E0 5E  DA E0  EA 93  6D 76  5E EA
+?  ?   ?  ?   ?  ?   [  I   n  t   e  r   n  e   t  S   h  o   r  t
+BF C9  EA 33  B0 3E  E9 3B  8B 44  6D EA  EA D8  A9 9F  9F 20  20 20
+c  u   t  ]   \r \n  U  R   L  =   h  t   t  p   :  /   /  w   w  w
+9B B2  E0 1F  42 E0  5E 9B  BF 76  30 9F  B0 3E  C7 C7
+.  d   e  l   v  e   r  .   c  o   m  /   \r \n  ?  ?
+
+
 {{{
 Data fork:
 +0x00, magic number 'SVCT'
