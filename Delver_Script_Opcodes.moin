@@ -139,14 +139,14 @@ What is going on with 080E and 1802, with nested functions...
 080c
 Spell: sleep
 {{{
-8D 
-   9F 0E A1 
-      30    62 0B 
-      41 02 
-      41 04 
-   40 
+8D
+   9F 0E A1
+      30    62 0B
+      41 02
+      41 04
+   40
 40 00 98               ; if CastSpell(caster.field0B, spell_level=2, spell_mana_cost=4): ask on whom, else:  end
-}}} 
+}}}
 4 is the cost of this spell. its level is 2.
 
 
@@ -181,14 +181,15 @@ P0 - function call parameter 1; P1 - parameter 2; etc.
 
 If true, player character is male
 {{{
-  8D 
-    49 05 00 00 10 
+  8D
+    49 05 00 00 10
   40 01 FF
 }}}
 This predicate only occurs as such. It would be interesting to find any other examples of 0x49. The sequence after it is also very puzzling. You would think this would either be a property of the player character or more likely a global variable, but apparently not.
 
 The only other 49.05 sequence:
-{{{   Curing Alaric
+{{{
+  Curing Alaric
 82 05
   49 05 01 01 10
   48 05
@@ -212,6 +213,6 @@ Seems to retrieve an item (field xx) which is an array and index it with yy. may
  - Cannot directly refer to savedgame resources (tried with E000, journal entry)
  - But it can load data ultimately stored in the saved game (e.g. player gender 49 05 00 00 10)
  - Can refer to arbitrary data file resources
- - when seen in the game it seems to refer to Script Data / Static Data in  the scenario file (03xx, 05xx). 
+ - when seen in the game it seems to refer to Script Data / Static Data in  the scenario file (03xx, 05xx).
  - Resources with these IDs do not exist in the saved game file and the original versions in the scenario file seem to primarily be placeholders
  - e.g. the player's gender is in 0500:0010 and is a boolean, but 0500:0010 contains only zeroes.

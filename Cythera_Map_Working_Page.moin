@@ -4,7 +4,8 @@ The 10,11 bytes:
 XX YY  - length of pattern repeat to fill with (at least 1,2,4,8 are valid values)
 
 
-Headers  {{{
+Headers
+{{{
 8000  00 20 00 20 00 00 00 00 00 00 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 8001  01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 8002  00 40 00 40 00 00 00 10 00 10 04 08 00 05 00 05 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00
@@ -60,7 +61,7 @@ Notes
 {{{
 Header, Charax house:
 00 10 00 10   00 00   00 02 00 02   04 04   00 4A 00 4A 00 4A 00 4A   00 00 00 00   00 00 00 00   00 00 00 00
-                    
+
 02 might represent the number of roofs, or rather twice the number of roofs?
 
 Header, Harpy cave aboveground:
@@ -78,7 +79,7 @@ Two disappearing stone roofs, one nondisappearing trellis
 
 North shore vineyard header:
 00 40 00 20   00 00   00 03 00 03   08 04   00 50 00 50 00 50 00 50   00 00 00 00   00 00 00 00   00 00 00 00
-Two trellises, three square terraces 
+Two trellises, three square terraces
 
 Catamarca:
 00 40 00 40   00 00   00 1A 00 1A   08 08   00 0A 00 0A 00 0A 00 0A   00 00 00 00   00 00 00 00   00 00 00 00
@@ -94,7 +95,7 @@ Ruffian encampment:
 4 rectangular roofs
 
 
-Perhaps the visiblity regions are manual? 
+Perhaps the visiblity regions are manual?
 
 Perhaps roofs are defined more programmatically than expected? (If so, why would Charax' house have so much data? It should only need like 12 bytes)
 
@@ -105,7 +106,7 @@ The reason there is twice as much data as apparently needed is that the roof can
 }}}
 
 {{{
-8011  | 00F6 - red ground. 0034 - grass. 000D - ocean.| 010D brick wall 
+8011  | 00F6 - red ground. 0034 - grass. 000D - ocean.| 010D brick wall
 
 020: 0: 1? (or 0), bottom layer, first tile
 030: 0: 2 (or 1) bottom layer, first tile
@@ -141,7 +142,7 @@ available. There does not appear to be complete redundancy with respect to roofs
 00B:04->05: Caused a mangled building to appear directly below (+4 Y) the house off the map. Its dimensions are 7wide,4 high.
 00B:04->03: No effect visible.
 
-It does not seem like the information to retrieve the roof geometries and positions is encoded here. Or it is encoded strangely in bitfields. 
+It does not seem like the information to retrieve the roof geometries and positions is encoded here. Or it is encoded strangely in bitfields.
 
 00A-00B might set up a grid/multiplier but why 00B:04->03 had no effect is not well-explained by this hypothesis
 Also, we can't explain with this why there are no roof coordinates, or how roofs might be separated...
