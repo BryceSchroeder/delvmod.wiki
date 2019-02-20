@@ -3,7 +3,7 @@ These resources are very heterogeneous and low-entropy. Their purpose, if indeed
 
 [Narthex](Narthex) used to become confused by some of these resources, thinking they are encrypted when they are in fact not. This is because their resource IDs lead to a degenerate case of the random number generator, causing all bytes 00 to be converted to the same value. Namely: F004, F00C, F014. Thus the entropy doesn't appear to change and Narthex defaults to guessing (wrongly) it is encrypted. 
 
-Resources [F013](Composed-Tile), [F010](F010), [F008](F008), [F004](F004), [F002](F002) and [F000](F000) have their own articles. 
+Resources [F013](Composed-Tile), [F010](F010), [F009](F009), [F008](F008), [F004](F004), [F002](F002) and [F000](F000) have their own articles. 
 
 
 
@@ -16,7 +16,7 @@ Index 4, ID F004 Length: 5786 bytes      Contains tile names.
 Index 5, ID F005 Length: 16 bytes          Possibly five 3-byte records followed by a null terminator.
 Index 7, ID F007 Length: 167 bytes       A two-byte integer, 0x21 (=33), followed by 33 five-byte records. 
 Index 8, ID F008 Length: 2048 bytes      Contains monster stats
-Index 9, ID F009 Length: 16384 bytes       Appears to be 1024 16-byte records, of which the first 64 are populated.
+Index 9, ID F009 Length: 16384 bytes       Global props
 Index 10, ID F00A Length: 1024 bytes       All zeros.
 Index 11, ID F00B Length: 5448 bytes       681 8-byte records, no visible length or terminator, some of which (not including the last) are zeros.
 Index 12, ID F00C Length: 4096 bytes       Slim evidence favors 2-byte records. Very high entropy. The last nonzero record is the 382nd of 2048. Might have Tile IDs.
