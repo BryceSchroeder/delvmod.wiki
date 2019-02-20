@@ -1,4 +1,0 @@
-A fat binary executable (i.e. it contains both 68k and PPC code for wide compatibility with the macintoshes of its day). It was written in C++. 
-
-== Resource Fork ==
- * TILE resource. Interestingly, Cythera contains one [[Delver Compressed Graphics]] file in its application resource fork. Normally, of course, these are found in the data fork in a [[Delver Archive]]. The resource is a sprite/tile type (32x512) and contains some unused interface elements. The resource may be a relict of an era before Glenn decided that the Resource Manager "had too many limitations" and was too slow to for Delver.
